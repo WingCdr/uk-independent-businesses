@@ -1,12 +1,20 @@
 # Independent businesses in Lincolnshire
 
-21,271 independent, owner-run businesses across 699 towns and villages in Lincolnshire, from [Independents Only](https://independentsonly.com/county/lincolnshire), the UK search engine that lists only independent businesses. No chains or franchises: every listing is checked against more than 21,000 chain and franchise brands, and nobody can pay to rank higher.
+20,357 independent, owner-run businesses across 678 towns and villages in Lincolnshire, from [Independents Only](https://independentsonly.com/county/lincolnshire), the UK search engine that lists only independent businesses. No chains or franchises: every listing is checked against more than 21,000 chain and franchise brands, and nobody can pay to rank higher.
 
-Browse them all: **[Lincolnshire on Independents Only](https://independentsonly.com/county/lincolnshire)**
+Browse them all: **[Lincolnshire on Independents Only](https://independentsonly.com/county/lincolnshire)** · Data: [`data/businesses/lincolnshire.csv`](../data/businesses/lincolnshire.csv)
 
 ## The most independent towns in Lincolnshire
 
-The Indie Index ranks each town by the share of its shops, cafés, pubs, restaurants, salons and places to stay that aren't chains. The rankings are updated every week, so they live on the site: **[the most independent towns in Lincolnshire](https://independentsonly.com/indie-index/region/lincolnshire)**. [How it's worked out](https://independentsonly.com/indie-index/method)
+From the [Indie Index](https://independentsonly.com/indie-index), the share of each town's shops, cafés, pubs, salons and places to stay that aren't chains:
+
+1. [Woodhall Spa](https://independentsonly.com/indie-index/woodhall-spa-lincolnshire): 91.5% independent (37 of 1,188 UK towns)
+2. [Alford](https://independentsonly.com/indie-index/alford-lincolnshire): 85.9% independent (196 of 1,188 UK towns)
+3. [Market Rasen](https://independentsonly.com/indie-index/market-rasen-lincolnshire): 85.4% independent (220 of 1,188 UK towns)
+4. [Barton upon Humber](https://independentsonly.com/indie-index/barton-upon-humber-lincolnshire): 85.1% independent (236 of 1,188 UK towns)
+5. [Mablethorpe](https://independentsonly.com/indie-index/mablethorpe-lincolnshire): 83.3% independent (322 of 1,188 UK towns)
+
+[How it's worked out](https://independentsonly.com/indie-index/method)
 
 ## Every town, A to Z
 
@@ -16,7 +24,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Aberdeen](https://independentsonly.com/in/aberdeen-lincolnshire) | 1 | beauty salon (1) |
 | [Aby](https://independentsonly.com/in/aby-lincolnshire) | 1 | therapist or counsellor (1) |
 | [Aisthorpe](https://independentsonly.com/in/aisthorpe-lincolnshire) | 4 | driving instructor (1); mechanic (1); plumber (1); surveyor or engineer (1) |
-| [Alford](https://independentsonly.com/in/alford-lincolnshire) | 154 | beauty salons (8); holiday lets (7); restaurants (7); pubs (6); B&Bs (5) |
+| [Alford](https://independentsonly.com/in/alford-lincolnshire) | 150 | beauty salons (8); holiday lets (7); restaurants (7); B&Bs (5); hairdressers (5) |
 | [Algarkirk](https://independentsonly.com/in/algarkirk-lincolnshire) | 2 | business consultant (1); greengrocer (1) |
 | [Allington](https://independentsonly.com/in/allington-lincolnshire) | 2 | marketing agency (1); plumber (1) |
 | [Althorpe](https://independentsonly.com/in/althorpe-lincolnshire) | 3 | architect (1); marketing agency (1); plumber (1) |
@@ -26,12 +34,11 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Anderby](https://independentsonly.com/in/anderby-lincolnshire) | 1 | campsite (1) |
 | [Anwick](https://independentsonly.com/in/anwick-lincolnshire) | 1 | restaurant (1) |
 | [Ashby cum Fenby](https://independentsonly.com/in/ashby-cum-fenby-lincolnshire) | 3 | hotel (1); IT or software company (1); plumber (1) |
-| [Ashby de la Launde](https://independentsonly.com/in/ashby-de-la-launde-lincolnshire) | 1 | nursery or childminder (1) |
 | [Ashington End](https://independentsonly.com/in/ashington-end-lincolnshire) | 2 | car dealer (1); removals firm (1) |
 | [Asterby](https://independentsonly.com/in/asterby-lincolnshire) | 1 | art gallery or art shop (1) |
 | [Aswarby](https://independentsonly.com/in/aswarby-lincolnshire) | 1 | pub (1) |
 | [Aswarby and Swarby](https://independentsonly.com/in/aswarby-and-swarby-lincolnshire) | 1 | caterer (1) |
-| [Aubourn](https://independentsonly.com/in/aubourn-lincolnshire) | 2 | accountant (1); builder (1) |
+| [Aubourn](https://independentsonly.com/in/aubourn-lincolnshire) | 1 | accountant (1) |
 | [Aunby](https://independentsonly.com/in/aunby-lincolnshire) | 3 | hotels (2); surveyor or engineer (1) |
 | [Aylesby](https://independentsonly.com/in/aylesby-lincolnshire) | 2 | business consultant (1); holiday let (1) |
 | [Bamburgh](https://independentsonly.com/in/bamburgh-lincolnshire) | 1 | restaurant (1) |
@@ -41,15 +48,14 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Barnetby](https://independentsonly.com/in/barnetby-lincolnshire) | 32 | mechanics (3); pet shops (3); cafés (2); plumbers (2); restaurants (2) |
 | [Barnetby le Wold](https://independentsonly.com/in/barnetby-le-wold-lincolnshire) | 3 | bike shop (1); electrician (1); garden centre (1) |
 | [Barrow Haven](https://independentsonly.com/in/barrow-haven-lincolnshire) | 3 | business consultants (2); builder (1) |
-| [Barrow upon Humber](https://independentsonly.com/in/barrow-upon-humber-lincolnshire) | 35 | pubs (3); nurseries and childminders (2); convenience stores and newsagents (2); gyms and fitness studios (2); gardeners and landscapers (2) |
-| [Barrow-upon-Humber](https://independentsonly.com/in/barrow-upon-humber-lincolnshire) | 26 | beauty salons (3); architects (2); business consultants (2); event and wedding planners (2); financial advisers and mortgage brokers (2) |
+| [Barrow upon Humber](https://independentsonly.com/in/barrow-upon-humber-lincolnshire) | 34 | pubs (3); nurseries and childminders (2); gyms and fitness studios (2); gardeners and landscapers (2); mechanics (2) |
+| [Barrow-upon-Humber](https://independentsonly.com/in/barrow-upon-humber-lincolnshire) | 25 | beauty salons (3); architects (2); event and wedding planners (2); financial advisers and mortgage brokers (2); photographers (2) |
 | [Barrowby](https://independentsonly.com/in/barrowby-lincolnshire) | 3 | business consultant (1); gym or fitness studio (1); therapist or counsellor (1) |
-| [Barton on Humber](https://independentsonly.com/in/barton-on-humber-lincolnshire) | 1 | surveyor or engineer (1) |
-| [Barton upon Humber](https://independentsonly.com/in/barton-upon-humber-lincolnshire) | 121 | beauty salons (9); hairdressers (9); bars (7); mechanics (7); restaurants (7) |
+| [Barton upon Humber](https://independentsonly.com/in/barton-upon-humber-lincolnshire) | 118 | hairdressers (9); beauty salons (8); mechanics (7); restaurants (7); bars (6) |
 | [Barton-on-Humber](https://independentsonly.com/in/barton-on-humber-lincolnshire) | 1 | accountant (1) |
-| [Barton-upon-Humber](https://independentsonly.com/in/barton-upon-humber-lincolnshire) | 76 | beauty salons (8); business consultants (4); hairdressers (4); computer and phone repairs (3); electricians (3) |
+| [Barton-upon-Humber](https://independentsonly.com/in/barton-upon-humber-lincolnshire) | 76 | beauty salons (8); hairdressers (4); restaurants (4); business consultants (3); computer and phone repairs (3) |
 | [Bassingham](https://independentsonly.com/in/bassingham-lincolnshire) | 10 | nurseries and childminders (2); bakery (1); brewery or winery (1); convenience store or newsagent (1); riding school or livery (1) |
-| [Baston](https://independentsonly.com/in/baston-lincolnshire) | 9 | beauty salon (1); campsite (1); gardener or landscaper (1); gift shop (1); hotel (1) |
+| [Baston](https://independentsonly.com/in/baston-lincolnshire) | 8 | beauty salon (1); campsite (1); gardener or landscaper (1); gift shop (1); hotel (1) |
 | [Baumber](https://independentsonly.com/in/baumber-lincolnshire) | 3 | business consultants (2); B&B (1) |
 | [Beckingham](https://independentsonly.com/in/beckingham-lincolnshire) | 3 | florist (1); mechanic (1); pet shop (1) |
 | [Beesby With Saleby](https://independentsonly.com/in/beesby-with-saleby-lincolnshire) | 1 | holiday let (1) |
@@ -59,7 +65,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Benington](https://independentsonly.com/in/benington-lincolnshire) | 2 | bar (1); car dealer (1) |
 | [Benniworth](https://independentsonly.com/in/benniworth-lincolnshire) | 2 | business consultant (1); marketing agency (1) |
 | [Besthorpe](https://independentsonly.com/in/besthorpe-lincolnshire) | 1 | antiques shop (1) |
-| [Bicker](https://independentsonly.com/in/bicker-lincolnshire) | 6 | electricians (2); clothes shop (1); design agency (1); plumber (1); PR and communications agency (1) |
+| [Bicker](https://independentsonly.com/in/bicker-lincolnshire) | 5 | clothes shop (1); design agency (1); electrician (1); plumber (1); PR and communications agency (1) |
 | [Billingborough](https://independentsonly.com/in/billingborough-lincolnshire) | 3 | business consultant (1); marketing agency (1); tutor (1) |
 | [Billingham](https://independentsonly.com/in/billingham-lincolnshire) | 1 | roofer (1) |
 | [Billinghay](https://independentsonly.com/in/billinghay-lincolnshire) | 13 | pet shops (3); design agencies (2); bar (1); business consultant (1); riding school or livery (1) |
@@ -75,19 +81,19 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Bolton](https://independentsonly.com/in/bolton-lincolnshire) | 3 | beauty salon (1); deli (1); mechanic (1) |
 | [Bonby](https://independentsonly.com/in/bonby-lincolnshire) | 1 | photographer (1) |
 | [Boothby Pagnell](https://independentsonly.com/in/boothby-pagnell-lincolnshire) | 1 | pet shop (1) |
-| [Boston](https://independentsonly.com/in/boston-lincolnshire) | 1,073 | beauty salons (79); mechanics (77); restaurants (55); hairdressers (41); takeaways (35) |
+| [Boston](https://independentsonly.com/in/boston-lincolnshire) | 1,042 | beauty salons (77); mechanics (73); restaurants (54); hairdressers (41); takeaways (32) |
 | [Boston Lincolnshire](https://independentsonly.com/in/boston-lincolnshire-lincolnshire) | 1 | upholsterer (1) |
+| [Boston Lincs](https://independentsonly.com/in/boston-lincs-lincolnshire) | 1 | carpenter or joiner (1) |
 | [Boston, Lincolnshire](https://independentsonly.com/in/boston-lincolnshire-lincolnshire) | 2 | computer or phone repair (1); taxi or minicab (1) |
 | [Boston, Lincs](https://independentsonly.com/in/boston-lincs-lincolnshire) | 1 | financial adviser or mortgage broker (1) |
-| [Boston,Lincs](https://independentsonly.com/in/boston-lincs-lincolnshire) | 1 | carpenter or joiner (1) |
-| [Bottesford](https://independentsonly.com/in/bottesford-lincolnshire) | 4 | builders (2); electrician (1); surveyor or engineer (1) |
+| [Bottesford](https://independentsonly.com/in/bottesford-lincolnshire) | 3 | builder (1); electrician (1); surveyor or engineer (1) |
 | [Bottesford Moor](https://independentsonly.com/in/bottesford-moor-lincolnshire) | 1 | pet shop (1) |
 | [Bottesford, North Lincolnshire](https://independentsonly.com/in/bottesford-north-lincolnshire-lincolnshire) | 1 | mechanic (1) |
 | [Boughton](https://independentsonly.com/in/boughton-lincolnshire) | 1 | tutor (1) |
-| [Bourne](https://independentsonly.com/in/bourne-lincolnshire) | 444 | beauty salons (27); mechanics (21); business consultants (20); furniture and kitchen shops (14); pet shops (14) |
+| [Bourne](https://independentsonly.com/in/bourne-lincolnshire) | 436 | beauty salons (27); mechanics (21); business consultants (17); pet shops (14); event and wedding planners (13) |
 | [Bourne, Lincolnshire](https://independentsonly.com/in/bourne-lincolnshire-lincolnshire) | 2 | painter and decorator (1); physiotherapist (1) |
 | [Bracebridge](https://independentsonly.com/in/bracebridge-lincolnshire) | 2 | nursery or childminder (1); handyman (1) |
-| [Bracebridge Heath](https://independentsonly.com/in/bracebridge-heath-lincolnshire) | 20 | pet shops (3); photographers (3); event and wedding planners (2); accountant (1); bar (1) |
+| [Bracebridge Heath](https://independentsonly.com/in/bracebridge-heath-lincolnshire) | 18 | pet shops (3); photographers (3); event and wedding planners (2); accountant (1); bar (1) |
 | [Brackenborough Lawn](https://independentsonly.com/in/brackenborough-lawn-lincolnshire) | 1 | nursery or childminder (1) |
 | [Branston](https://independentsonly.com/in/branston-lincolnshire) | 16 | business consultants (2); builder (1); carpenter or joiner (1); nursery or childminder (1); driving instructor (1) |
 | [Branston Booths](https://independentsonly.com/in/branston-booths-lincolnshire) | 3 | beauty salon (1); IT or software company (1); pet shop (1) |
@@ -97,7 +103,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Brattleby](https://independentsonly.com/in/brattleby-lincolnshire) | 1 | gym or fitness studio (1) |
 | [Brauncewell Village](https://independentsonly.com/in/brauncewell-village-lincolnshire) | 1 | pet shop (1) |
 | [Bridgnorth](https://independentsonly.com/in/bridgnorth-lincolnshire) | 1 | car dealer (1) |
-| [Brigg](https://independentsonly.com/in/brigg-lincolnshire) | 333 | beauty salons (21); restaurants (17); hairdressers (14); cafés (13); clothes shops (13) |
+| [Brigg](https://independentsonly.com/in/brigg-lincolnshire) | 328 | beauty salons (21); restaurants (17); hairdressers (14); mechanics (14); clothes shops (13) |
 | [Brighowgate](https://independentsonly.com/in/brighowgate-lincolnshire) | 1 | café (1) |
 | [Brigsley](https://independentsonly.com/in/brigsley-lincolnshire) | 2 | business consultant (1); plasterer (1) |
 | [Brinkhill](https://independentsonly.com/in/brinkhill-lincolnshire) | 2 | builder (1); therapist or counsellor (1) |
@@ -112,7 +118,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Bucknall](https://independentsonly.com/in/bucknall-lincolnshire) | 1 | gardener or landscaper (1) |
 | [Bullington](https://independentsonly.com/in/bullington-lincolnshire) | 1 | gym or fitness studio (1) |
 | [Buntingford](https://independentsonly.com/in/buntingford-lincolnshire) | 1 | caterer (1) |
-| [Burgh le Marsh](https://independentsonly.com/in/burgh-le-marsh-lincolnshire) | 29 | campsites (7); holiday lets (5); garden centres (2); antiques shop (1); B&B (1) |
+| [Burgh le Marsh](https://independentsonly.com/in/burgh-le-marsh-lincolnshire) | 28 | campsites (6); holiday lets (5); garden centres (2); antiques shop (1); B&B (1) |
 | [Burgh-le-Marsh](https://independentsonly.com/in/burgh-le-marsh-lincolnshire) | 2 | campsite (1); gym or fitness studio (1) |
 | [Burringham](https://independentsonly.com/in/burringham-lincolnshire) | 1 | tool or self-storage hire (1) |
 | [Burton](https://independentsonly.com/in/burton-lincolnshire) | 2 | handyman (1); skip hire or rubbish clearance (1) |
@@ -127,36 +133,35 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Careby](https://independentsonly.com/in/careby-lincolnshire) | 1 | mechanic (1) |
 | [Carlby](https://independentsonly.com/in/carlby-lincolnshire) | 3 | business consultants (2); gardener or landscaper (1) |
 | [Carlton le Moorland](https://independentsonly.com/in/carlton-le-moorland-lincolnshire) | 1 | campsite (1) |
-| [Carlton Scroop](https://independentsonly.com/in/carlton-scroop-lincolnshire) | 2 | business consultant (1); hotel (1) |
+| [Carlton Scroop](https://independentsonly.com/in/carlton-scroop-lincolnshire) | 2 | builder (1); hotel (1) |
 | [Carlton-le-Moorland](https://independentsonly.com/in/carlton-le-moorland-lincolnshire) | 1 | pet shop (1) |
 | [Carrington](https://independentsonly.com/in/carrington-lincolnshire) | 1 | builder (1) |
-| [Castle Bytham](https://independentsonly.com/in/castle-bytham-lincolnshire) | 7 | builders (2); convenience store or newsagent (1); electrician (1); event or wedding planner (1); gift shop (1) |
+| [Castle Bytham](https://independentsonly.com/in/castle-bytham-lincolnshire) | 6 | builder (1); convenience store or newsagent (1); electrician (1); event or wedding planner (1); gift shop (1) |
 | [Castleford](https://independentsonly.com/in/castleford-lincolnshire) | 1 | beauty salon (1) |
-| [Castlethorpe](https://independentsonly.com/in/castlethorpe-lincolnshire) | 1 | PR and communications agency (1) |
-| [Caythorpe](https://independentsonly.com/in/caythorpe-lincolnshire) | 7 | art gallery or art shop (1); bar (1); builder (1); business consultant (1); financial adviser or mortgage broker (1) |
+| [Castlethorpe](https://independentsonly.com/in/castlethorpe-lincolnshire) | 1 | bookshop (1) |
+| [Caythorpe](https://independentsonly.com/in/caythorpe-lincolnshire) | 6 | art gallery or art shop (1); bar (1); builder (1); business consultant (1); financial adviser or mortgage broker (1) |
 | [Chapel Hill](https://independentsonly.com/in/chapel-hill-lincolnshire) | 1 | pet shop (1) |
 | [Chapel St Leonards](https://independentsonly.com/in/chapel-st-leonards-lincolnshire) | 21 | campsites (7); riding schools and liveries (2); holiday lets (2); hotels (2); beauty salon (1) |
 | [Cheadle](https://independentsonly.com/in/cheadle-lincolnshire) | 2 | restaurant (1); travel agent (1) |
 | [Cheddar](https://independentsonly.com/in/cheddar-lincolnshire) | 1 | hairdresser (1) |
-| [Cherry Willingham](https://independentsonly.com/in/cherry-willingham-lincolnshire) | 4 | business consultant (1); cleaner (1); estate agent (1); gardener or landscaper (1) |
+| [Cherry Willingham](https://independentsonly.com/in/cherry-willingham-lincolnshire) | 4 | builder (1); cleaner (1); estate agent (1); gardener or landscaper (1) |
 | [Chorley](https://independentsonly.com/in/chorley-lincolnshire) | 1 | surveyor or engineer (1) |
 | [Claxby](https://independentsonly.com/in/claxby-lincolnshire) | 1 | sports or outdoor shop (1) |
 | [Claylake](https://independentsonly.com/in/claylake-lincolnshire) | 1 | event or wedding planner (1) |
 | [Claypole](https://independentsonly.com/in/claypole-lincolnshire) | 2 | marketing agency (1); tool or self-storage hire (1) |
 | [Claythorpe](https://independentsonly.com/in/claythorpe-lincolnshire) | 1 | holiday let (1) |
 | [Cleatham](https://independentsonly.com/in/cleatham-lincolnshire) | 1 | mechanic (1) |
-| [Cleethorpes](https://independentsonly.com/in/cleethorpes-lincolnshire) | 590 | beauty salons (50); restaurants (49); bars (28); clothes shops (28); hairdressers (26) |
+| [Cleethorpes](https://independentsonly.com/in/cleethorpes-lincolnshire) | 575 | beauty salons (49); restaurants (49); bars (28); hairdressers (26); clothes shops (24) |
 | [Cleethorpes, North East Lincolnshire](https://independentsonly.com/in/cleethorpes-north-east-lincolnshire-lincolnshire) | 1 | restaurant (1) |
 | [Coleby](https://independentsonly.com/in/coleby-lincolnshire) | 2 | business consultant (1); gardener or landscaper (1) |
-| [Colsterworth](https://independentsonly.com/in/colsterworth-lincolnshire) | 11 | tool hire and self-storage firms (3); business consultants (2); B&B (1); carpenter or joiner (1); computer or phone repair (1) |
-| [Coningsby](https://independentsonly.com/in/coningsby-lincolnshire) | 22 | beauty salons (2); financial advisers and mortgage brokers (2); mechanics (2); bookshop (1); café (1) |
+| [Colsterworth](https://independentsonly.com/in/colsterworth-lincolnshire) | 11 | tool hire and self-storage firms (3); business consultants (2); B&B (1); carpenter or joiner (1); event or wedding planner (1) |
+| [Coningsby](https://independentsonly.com/in/coningsby-lincolnshire) | 21 | beauty salons (2); financial advisers and mortgage brokers (2); bookshop (1); café (1); campsite (1) |
 | [Conisholme](https://independentsonly.com/in/conisholme-lincolnshire) | 1 | café (1) |
 | [Corby Glen](https://independentsonly.com/in/corby-glen-lincolnshire) | 5 | financial advisers and mortgage brokers (2); beauty salon (1); builder (1); gift shop (1) |
 | [Covenham St Mary](https://independentsonly.com/in/covenham-st-mary-lincolnshire) | 2 | builder (1); holiday let (1) |
-| [Cranwell](https://independentsonly.com/in/cranwell-lincolnshire) | 1 | recruitment or HR firm (1) |
 | [Cranwell Village](https://independentsonly.com/in/cranwell-village-lincolnshire) | 2 | business consultant (1); recruitment or HR firm (1) |
-| [Croft](https://independentsonly.com/in/croft-lincolnshire) | 4 | business consultant (1); campsite (1); gym or fitness studio (1); IT or software company (1) |
-| [Crowland](https://independentsonly.com/in/crowland-lincolnshire) | 22 | gardeners and landscapers (3); antiques shops (2); business consultants (2); mechanics (2); barber (1) |
+| [Croft](https://independentsonly.com/in/croft-lincolnshire) | 4 | builder (1); campsite (1); gym or fitness studio (1); IT or software company (1) |
+| [Crowland](https://independentsonly.com/in/crowland-lincolnshire) | 21 | gardeners and landscapers (3); business consultants (2); mechanics (2); antiques shop (1); barber (1) |
 | [Crowle](https://independentsonly.com/in/crowle-lincolnshire) | 8 | business consultant (1); riding school or livery (1); garden centre (1); gardener or landscaper (1); gift shop (1) |
 | [Croxton](https://independentsonly.com/in/croxton-lincolnshire) | 1 | travel agent (1) |
 | [Darlington](https://independentsonly.com/in/darlington-lincolnshire) | 1 | surveyor or engineer (1) |
@@ -164,10 +169,8 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Deeping St Nicholas](https://independentsonly.com/in/deeping-st-nicholas-lincolnshire) | 9 | mechanics (2); carpenter or joiner (1); clothes shop (1); dry cleaner or launderette (1); hardware shop (1) |
 | [Denton](https://independentsonly.com/in/denton-lincolnshire) | 1 | pet shop (1) |
 | [Derby](https://independentsonly.com/in/derby-lincolnshire) | 1 | mechanic (1) |
-| [Dn31 2Tg](https://independentsonly.com/in/dn31-2tg-lincolnshire) | 1 | mechanic (1) |
 | [Doddington](https://independentsonly.com/in/doddington-lincolnshire) | 2 | furniture or kitchen shop (1); mechanic (1) |
 | [Dogdyke](https://independentsonly.com/in/dogdyke-lincolnshire) | 2 | beauty salon (1); bike shop (1) |
-| [Doncaster](https://independentsonly.com/in/doncaster-lincolnshire) | 206 | beauty salons (20); mechanics (14); pubs (10); cafés (8); clothes shops (7) |
 | [Donington](https://independentsonly.com/in/donington-lincolnshire) | 9 | beauty salons (2); nursery or childminder (1); cleaner (1); electrician (1); florist (1) |
 | [Donington on Bain](https://independentsonly.com/in/donington-on-bain-lincolnshire) | 6 | bar (1); beauty salon (1); B&B (1); gym or fitness studio (1); mechanic (1) |
 | [Dorrington](https://independentsonly.com/in/dorrington-lincolnshire) | 2 | builder (1); gardener or landscaper (1) |
@@ -191,35 +194,34 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Easton on the Hill](https://independentsonly.com/in/easton-on-the-hill-lincolnshire) | 1 | interior designer (1) |
 | [Eastville](https://independentsonly.com/in/eastville-lincolnshire) | 1 | riding school or livery (1) |
 | [Edenham](https://independentsonly.com/in/edenham-lincolnshire) | 1 | beauty salon (1) |
-| [Elland](https://independentsonly.com/in/elland-lincolnshire) | 1 | estate agent (1) |
+| [Elland](https://independentsonly.com/in/elland-lincolnshire) | 1 | roofer (1) |
 | [Elsham](https://independentsonly.com/in/elsham-lincolnshire) | 2 | café (1); event or wedding planner (1) |
 | [Elsham Wolds](https://independentsonly.com/in/elsham-wolds-lincolnshire) | 3 | builder (1); tiler or flooring fitter (1); vet (1) |
 | [Enterprise Park](https://independentsonly.com/in/enterprise-park-lincolnshire) | 4 | architect (1); pet shop (1); security and alarm firm (1); video or audio production company (1) |
-| [Epworth](https://independentsonly.com/in/epworth-lincolnshire) | 38 | clothes shops (3); pet shops (3); business consultants (2); computer and phone repairs (2); gyms and fitness studios (2) |
+| [Epworth](https://independentsonly.com/in/epworth-lincolnshire) | 37 | clothes shops (3); business consultants (2); computer and phone repairs (2); gyms and fitness studios (2); funeral directors (2) |
 | [Essendine](https://independentsonly.com/in/essendine-lincolnshire) | 1 | driving instructor (1) |
 | [Fairfield Industrial Estate](https://independentsonly.com/in/fairfield-industrial-estate-lincolnshire) | 1 | art gallery or art shop (1) |
 | [Faldingworth](https://independentsonly.com/in/faldingworth-lincolnshire) | 2 | accountant (1); computer or phone repair (1) |
 | [Farlesthorpe](https://independentsonly.com/in/farlesthorpe-lincolnshire) | 1 | plasterer (1) |
 | [Fenton](https://independentsonly.com/in/fenton-lincolnshire) | 3 | bar (1); event or wedding planner (1); tool or self-storage hire (1) |
-| [Finningley](https://independentsonly.com/in/finningley-lincolnshire) | 1 | marketing agency (1) |
 | [Firsby](https://independentsonly.com/in/firsby-lincolnshire) | 1 | upholsterer (1) |
-| [Fishtoft](https://independentsonly.com/in/fishtoft-lincolnshire) | 13 | beauty salons (2); antiques shop (1); butcher (1); campsite (1); hairdresser (1) |
+| [Fishtoft](https://independentsonly.com/in/fishtoft-lincolnshire) | 11 | antiques shop (1); beauty salon (1); butcher (1); campsite (1); hairdresser (1) |
 | [Fiskerton](https://independentsonly.com/in/fiskerton-lincolnshire) | 1 | mechanic (1) |
-| [Fleet](https://independentsonly.com/in/fleet-lincolnshire) | 11 | business consultants (4); beauty salons (2); campsites (2); gym or fitness studio (1); mechanic (1) |
+| [Fleet](https://independentsonly.com/in/fleet-lincolnshire) | 11 | business consultants (3); beauty salons (2); campsites (2); gym or fitness studio (1); mechanic (1) |
 | [Folkingham](https://independentsonly.com/in/folkingham-lincolnshire) | 2 | riding school or livery (1); mechanic (1) |
 | [Fosdyke Bridge](https://independentsonly.com/in/fosdyke-bridge-lincolnshire) | 1 | business consultant (1) |
-| [Frampton Fen](https://independentsonly.com/in/frampton-fen-lincolnshire) | 4 | business consultant (1); car dealer (1); mechanic (1); pub (1) |
+| [Frampton Fen](https://independentsonly.com/in/frampton-fen-lincolnshire) | 3 | car dealers (2); mechanic (1) |
 | [Frampton on Severn](https://independentsonly.com/in/frampton-on-severn-lincolnshire) | 1 | mechanic (1) |
 | [Frampton West](https://independentsonly.com/in/frampton-west-lincolnshire) | 1 | architect (1) |
-| [Freiston](https://independentsonly.com/in/freiston-lincolnshire) | 13 | computer and phone repairs (2); beauty salon (1); builder (1); campsite (1); cleaner (1) |
+| [Freiston](https://independentsonly.com/in/freiston-lincolnshire) | 12 | computer and phone repairs (2); beauty salon (1); builder (1); campsite (1); cleaner (1) |
 | [Friskney](https://independentsonly.com/in/friskney-lincolnshire) | 15 | holiday lets (3); mechanics (2); accountant (1); carpenter or joiner (1); riding school or livery (1) |
-| [Frith Bank](https://independentsonly.com/in/frith-bank-lincolnshire) | 2 | restaurant (1); surveyor or engineer (1) |
+| [Frith Bank](https://independentsonly.com/in/frith-bank-lincolnshire) | 1 | surveyor or engineer (1) |
 | [Frithville](https://independentsonly.com/in/frithville-lincolnshire) | 6 | builder (1); business consultant (1); gardener or landscaper (1); hardware shop (1); mechanic (1) |
 | [Frithville and Westville](https://independentsonly.com/in/frithville-and-westville-lincolnshire) | 1 | car dealer (1) |
 | [Fulbeck](https://independentsonly.com/in/fulbeck-lincolnshire) | 3 | convenience store or newsagent (1); gardener or landscaper (1); maker or artist (1) |
 | [Fulnetby](https://independentsonly.com/in/fulnetby-lincolnshire) | 1 | pet shop (1) |
 | [Fulstow](https://independentsonly.com/in/fulstow-lincolnshire) | 3 | driving instructor (1); hotel (1); photographer (1) |
-| [Gainsborough](https://independentsonly.com/in/gainsborough-lincolnshire) | 653 | beauty salons (49); hairdressers (29); gyms and fitness studios (28); pubs (27); mechanics (26) |
+| [Gainsborough](https://independentsonly.com/in/gainsborough-lincolnshire) | 636 | beauty salons (48); hairdressers (29); pubs (27); gyms and fitness studios (26); mechanics (24) |
 | [Gainsborough, Lincolnshire](https://independentsonly.com/in/gainsborough-lincolnshire-lincolnshire) | 1 | PR and communications agency (1) |
 | [Garthorpe](https://independentsonly.com/in/garthorpe-lincolnshire) | 1 | caterer (1) |
 | [Gedney](https://independentsonly.com/in/gedney-lincolnshire) | 5 | electrician (1); garden centre (1); hardware shop (1); restaurant (1); therapist or counsellor (1) |
@@ -233,22 +235,20 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Glentham](https://independentsonly.com/in/glentham-lincolnshire) | 2 | event or wedding planner (1); PR and communications agency (1) |
 | [Glentworth](https://independentsonly.com/in/glentworth-lincolnshire) | 2 | builder (1); marketing agency (1) |
 | [Gonerby Hill Foot](https://independentsonly.com/in/gonerby-hill-foot-lincolnshire) | 6 | bar (1); driving instructor (1); gardener or landscaper (1); mechanic (1); music shop (1) |
-| [Gonerby Moor](https://independentsonly.com/in/gonerby-moor-lincolnshire) | 1 | garden centre (1) |
 | [Gorton](https://independentsonly.com/in/gorton-lincolnshire) | 1 | butcher (1) |
-| [Gosberton](https://independentsonly.com/in/gosberton-lincolnshire) | 15 | garden centres (2); business consultant (1); campsite (1); caterer (1); nursery or childminder (1) |
+| [Gosberton](https://independentsonly.com/in/gosberton-lincolnshire) | 14 | garden centres (2); business consultant (1); caterer (1); nursery or childminder (1); design agency (1) |
 | [Gosberton Clough](https://independentsonly.com/in/gosberton-clough-lincolnshire) | 1 | caterer (1) |
 | [Goulsby](https://independentsonly.com/in/goulsby-lincolnshire) | 1 | furniture or kitchen shop (1) |
-| [Goxhill](https://independentsonly.com/in/goxhill-lincolnshire) | 11 | business consultants (3); mechanics (2); beauty salon (1); campsite (1); car dealer (1) |
+| [Goxhill](https://independentsonly.com/in/goxhill-lincolnshire) | 10 | business consultants (3); mechanics (2); beauty salon (1); car dealer (1); riding school or livery (1) |
 | [Grainthorpe](https://independentsonly.com/in/grainthorpe-lincolnshire) | 3 | car dealer (1); event or wedding planner (1); hotel (1) |
 | [Grange-de-Lings](https://independentsonly.com/in/grange-de-lings-lincolnshire) | 2 | builder (1); marketing agency (1) |
-| [Grantham](https://independentsonly.com/in/grantham-lincolnshire) | 1,288 | beauty salons (73); mechanics (60); business consultants (55); restaurants (47); hairdressers (39) |
+| [Grantham](https://independentsonly.com/in/grantham-lincolnshire) | 1,241 | beauty salons (71); mechanics (59); business consultants (49); restaurants (45); hairdressers (39) |
 | [Grantham Lincs](https://independentsonly.com/in/grantham-lincs-lincolnshire) | 1 | tiler or flooring fitter (1) |
-| [Grantham, Lincolnshire](https://independentsonly.com/in/grantham-lincolnshire-lincolnshire) | 1 | beauty salon (1) |
 | [Grantham, Lincs](https://independentsonly.com/in/grantham-lincs-lincolnshire) | 1 | electrician (1) |
 | [Grasby](https://independentsonly.com/in/grasby-lincolnshire) | 2 | B&B (1); pub (1) |
 | [Great Carlton](https://independentsonly.com/in/great-carlton-lincolnshire) | 3 | campsite (1); restaurant (1); surveyor or engineer (1) |
 | [Great Casterton](https://independentsonly.com/in/great-casterton-lincolnshire) | 1 | business consultant (1) |
-| [Great Doddington](https://independentsonly.com/in/great-doddington-lincolnshire) | 10 | beauty salon (1); bike shop (1); business consultant (1); campsite (1); convenience store or newsagent (1) |
+| [Great Doddington](https://independentsonly.com/in/great-doddington-lincolnshire) | 8 | business consultant (1); campsite (1); convenience store or newsagent (1); riding school or livery (1); event or wedding planner (1) |
 | [Great Hale](https://independentsonly.com/in/great-hale-lincolnshire) | 3 | business consultant (1); gardener or landscaper (1); therapist or counsellor (1) |
 | [Great Hale Fen](https://independentsonly.com/in/great-hale-fen-lincolnshire) | 1 | surveyor or engineer (1) |
 | [Great Missenden](https://independentsonly.com/in/great-missenden-lincolnshire) | 1 | plumber (1) |
@@ -260,7 +260,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Greetwell](https://independentsonly.com/in/greetwell-lincolnshire) | 1 | carpenter or joiner (1) |
 | [Greetwell Hall](https://independentsonly.com/in/greetwell-hall-lincolnshire) | 1 | business consultant (1) |
 | [Grimoldby](https://independentsonly.com/in/grimoldby-lincolnshire) | 1 | art gallery or art shop (1) |
-| [Grimsby](https://independentsonly.com/in/grimsby-lincolnshire) | 2,019 | beauty salons (158); mechanics (118); restaurants (102); business consultants (74); pet shops (72) |
+| [Grimsby](https://independentsonly.com/in/grimsby-lincolnshire) | 1,961 | beauty salons (156); mechanics (114); restaurants (101); pet shops (71); gyms and fitness studios (68) |
 | [Grimsby, North East Lincolnshire](https://independentsonly.com/in/grimsby-north-east-lincolnshire-lincolnshire) | 1 | mechanic (1) |
 | [Grimsthorpe](https://independentsonly.com/in/grimsthorpe-lincolnshire) | 2 | business consultant (1); gardener or landscaper (1) |
 | [Gunby](https://independentsonly.com/in/gunby-lincolnshire) | 1 | bar (1) |
@@ -294,46 +294,42 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [High Street](https://independentsonly.com/in/high-street-lincolnshire) | 1 | restaurant (1) |
 | [Hoe Hill](https://independentsonly.com/in/hoe-hill-lincolnshire) | 21 | business consultants (3); computer and phone repairs (3); cafés (2); car dealers (2); beauty salon (1) |
 | [Hogsthorpe](https://independentsonly.com/in/hogsthorpe-lincolnshire) | 3 | bar (1); carpenter or joiner (1); printer (1) |
-| [Holbeach](https://independentsonly.com/in/holbeach-lincolnshire) | 36 | beauty salons (2); B&Bs (2); butchers (2); estate agents (2); event and wedding planners (2) |
+| [Holbeach](https://independentsonly.com/in/holbeach-lincolnshire) | 34 | beauty salons (2); B&Bs (2); butchers (2); estate agents (2); event and wedding planners (2) |
 | [Holbeach Drove](https://independentsonly.com/in/holbeach-drove-lincolnshire) | 3 | business consultant (1); nursery or childminder (1); pet shop (1) |
 | [Holbeach Fen](https://independentsonly.com/in/holbeach-fen-lincolnshire) | 1 | florist (1) |
 | [Holbeach Hurn](https://independentsonly.com/in/holbeach-hurn-lincolnshire) | 3 | business consultant (1); gardener or landscaper (1); therapist or counsellor (1) |
 | [Holbeach St Johns](https://independentsonly.com/in/holbeach-st-johns-lincolnshire) | 2 | event or wedding planner (1); tiler or flooring fitter (1) |
 | [Holbeach St Marks](https://independentsonly.com/in/holbeach-st-marks-lincolnshire) | 5 | business consultant (1); caterer (1); nursery or childminder (1); maker or artist (1); marketing agency (1) |
 | [Holbeach, Spolding](https://independentsonly.com/in/holbeach-spolding-lincolnshire) | 1 | tutor (1) |
-| [Holdingham](https://independentsonly.com/in/holdingham-lincolnshire) | 1 | café (1) |
 | [Holland Fen](https://independentsonly.com/in/holland-fen-lincolnshire) | 1 | accountant (1) |
-| [Holme](https://independentsonly.com/in/holme-lincolnshire) | 13 | business consultants (2); mechanics (2); driving instructor (1); gardener or landscaper (1); maker or artist (1) |
-| [Holton le Clay](https://independentsonly.com/in/holton-le-clay-lincolnshire) | 5 | nurseries and childminders (2); beauty salon (1); furniture or kitchen shop (1); sports or outdoor shop (1) |
+| [Holme](https://independentsonly.com/in/holme-lincolnshire) | 12 | business consultants (2); mechanics (2); driving instructor (1); gardener or landscaper (1); maker or artist (1) |
+| [Holton le Clay](https://independentsonly.com/in/holton-le-clay-lincolnshire) | 4 | nurseries and childminders (2); beauty salon (1); sports or outdoor shop (1) |
 | [Holwell](https://independentsonly.com/in/holwell-lincolnshire) | 1 | furniture or kitchen shop (1) |
-| [Horncastle](https://independentsonly.com/in/horncastle-lincolnshire) | 246 | antiques shops (11); business consultants (11); pubs (11); restaurants (11); beauty salons (10) |
+| [Horncastle](https://independentsonly.com/in/horncastle-lincolnshire) | 242 | antiques shops (11); beauty salons (10); business consultants (10); clothes shops (10); pubs (10) |
 | [Horsington](https://independentsonly.com/in/horsington-lincolnshire) | 3 | art gallery or art shop (1); gardener or landscaper (1); hotel (1) |
 | [Horsington, Woodhall Spa](https://independentsonly.com/in/horsington-woodhall-spa-lincolnshire) | 1 | sports or outdoor shop (1) |
 | [Hough-on-the-Hill](https://independentsonly.com/in/hough-on-the-hill-lincolnshire) | 2 | convenience store or newsagent (1); electrician (1) |
 | [Howsham](https://independentsonly.com/in/howsham-lincolnshire) | 2 | gym or fitness studio (1); gardener or landscaper (1) |
-| [Hull](https://independentsonly.com/in/hull-lincolnshire) | 3 | gym or fitness studio (1); restaurant (1); tattoo studio (1) |
-| [Humberston](https://independentsonly.com/in/humberston-lincolnshire) | 22 | mechanics (5); beauty salons (2); business consultants (2); gardeners and landscapers (2); window and door specialists (2) |
+| [Humberston](https://independentsonly.com/in/humberston-lincolnshire) | 21 | mechanics (5); business consultants (2); window and door specialists (2); beauty salon (1); carpenter or joiner (1) |
 | [Huntingdon](https://independentsonly.com/in/huntingdon-lincolnshire) | 1 | carpenter or joiner (1) |
 | [Huttoft](https://independentsonly.com/in/huttoft-lincolnshire) | 1 | gardener or landscaper (1) |
 | [Ilkeston](https://independentsonly.com/in/ilkeston-lincolnshire) | 3 | beauty salon (1); printer (1); tiler or flooring fitter (1) |
-| [Immingham](https://independentsonly.com/in/immingham-lincolnshire) | 160 | mechanics (18); pet shops (10); beauty salons (9); business consultants (6); pubs (6) |
-| [Immingham Dock](https://independentsonly.com/in/immingham-dock-lincolnshire) | 1 | garden centre (1) |
+| [Immingham](https://independentsonly.com/in/immingham-lincolnshire) | 155 | mechanics (18); pet shops (10); beauty salons (9); restaurants (6); travel agents (6) |
 | [Ingham](https://independentsonly.com/in/ingham-lincolnshire) | 5 | animal rescue (1); business consultant (1); convenience store or newsagent (1); financial adviser or mortgage broker (1); physiotherapist (1) |
 | [Ingham Lincoln](https://independentsonly.com/in/ingham-lincoln-lincolnshire) | 1 | jeweller (1) |
-| [Ingoldmells](https://independentsonly.com/in/ingoldmells-lincolnshire) | 20 | campsites (5); business consultants (2); pubs (2); bar (1); builder (1) |
+| [Ingoldmells](https://independentsonly.com/in/ingoldmells-lincolnshire) | 19 | campsites (5); business consultants (2); bar (1); builder (1); event or wedding planner (1) |
 | [Ingoldmells, Skegness](https://independentsonly.com/in/ingoldmells-skegness-lincolnshire) | 1 | mechanic (1) |
 | [Ingoldsby](https://independentsonly.com/in/ingoldsby-lincolnshire) | 1 | builder (1) |
 | [Irby in the Marsh](https://independentsonly.com/in/irby-in-the-marsh-lincolnshire) | 1 | electrician (1) |
 | [Irby upon Humber](https://independentsonly.com/in/irby-upon-humber-lincolnshire) | 1 | cleaner (1) |
 | [Keadby](https://independentsonly.com/in/keadby-lincolnshire) | 3 | business consultant (1); cleaner (1); painter and decorator (1) |
 | [Keal Cotes](https://independentsonly.com/in/keal-cotes-lincolnshire) | 2 | business consultant (1); pet shop (1) |
-| [Keelby](https://independentsonly.com/in/keelby-lincolnshire) | 7 | campsite (1); electrician (1); mechanic (1); pet shop (1); restaurant (1) |
+| [Keelby](https://independentsonly.com/in/keelby-lincolnshire) | 6 | electrician (1); mechanic (1); pet shop (1); restaurant (1); skip hire or rubbish clearance (1) |
 | [Keisby](https://independentsonly.com/in/keisby-lincolnshire) | 1 | builder (1) |
 | [Kettlethorpe](https://independentsonly.com/in/kettlethorpe-lincolnshire) | 2 | car dealer (1); garden centre (1) |
 | [Kexby](https://independentsonly.com/in/kexby-lincolnshire) | 2 | builder (1); gardener or landscaper (1) |
 | [Kingerby](https://independentsonly.com/in/kingerby-lincolnshire) | 1 | business consultant (1) |
-| [Kingston upon Hull](https://independentsonly.com/in/kingston-upon-hull-lincolnshire) | 1 | car dealer (1) |
-| [Kirby Underwood](https://independentsonly.com/in/kirby-underwood-lincolnshire) | 2 | estate agent (1); gardener or landscaper (1) |
+| [Kirby Underwood](https://independentsonly.com/in/kirby-underwood-lincolnshire) | 2 | gardener or landscaper (1); handyman (1) |
 | [Kirkby on Bain](https://independentsonly.com/in/kirkby-on-bain-lincolnshire) | 2 | campsite (1); toy shop (1) |
 | [Kirmington](https://independentsonly.com/in/kirmington-lincolnshire) | 3 | B&B (1); electronics or TV shop (1); IT or software company (1) |
 | [Kirmond le Mire](https://independentsonly.com/in/kirmond-le-mire-lincolnshire) | 1 | pet shop (1) |
@@ -357,10 +353,10 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Legsby](https://independentsonly.com/in/legsby-lincolnshire) | 1 | plumber (1) |
 | [Leicester](https://independentsonly.com/in/leicester-lincolnshire) | 1 | gardener or landscaper (1) |
 | [Leicestershire](https://independentsonly.com/in/leicestershire-lincolnshire) | 1 | tutor (1) |
-| [Leverton](https://independentsonly.com/in/leverton-lincolnshire) | 5 | car dealer (1); carpenter or joiner (1); financial adviser or mortgage broker (1); mechanic (1); pet shop (1) |
+| [Leverton](https://independentsonly.com/in/leverton-lincolnshire) | 4 | car dealer (1); carpenter or joiner (1); financial adviser or mortgage broker (1); pet shop (1) |
 | [Lewes](https://independentsonly.com/in/lewes-lincolnshire) | 1 | beauty salon (1) |
 | [Linc's](https://independentsonly.com/in/lincs-lincolnshire) | 1 | pet shop (1) |
-| [Lincoln](https://independentsonly.com/in/lincoln-lincolnshire) | 3,833 | beauty salons (262); mechanics (182); restaurants (167); business consultants (162); gyms and fitness studios (130) |
+| [Lincoln](https://independentsonly.com/in/lincoln-lincolnshire) | 3,711 | beauty salons (255); mechanics (175); restaurants (157); business consultants (142); gyms and fitness studios (128) |
 | [Lincoln Lincolnshire](https://independentsonly.com/in/lincoln-lincolnshire-lincolnshire) | 1 | recruitment or HR firm (1) |
 | [Lincoln, Lincolnshire](https://independentsonly.com/in/lincoln-lincolnshire-lincolnshire) | 2 | bar (1); mechanic (1) |
 | [Lincoln, West Midlands](https://independentsonly.com/in/lincoln-west-midlands-lincolnshire) | 1 | beauty salon (1) |
@@ -368,17 +364,17 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Lingdale](https://independentsonly.com/in/lingdale-lincolnshire) | 1 | gardener or landscaper (1) |
 | [Linwood](https://independentsonly.com/in/linwood-lincolnshire) | 1 | cleaner (1) |
 | [Liskeard](https://independentsonly.com/in/liskeard-lincolnshire) | 2 | mechanic (1); surveyor or engineer (1) |
-| [Little Bytham](https://independentsonly.com/in/little-bytham-lincolnshire) | 5 | builder (1); business consultant (1); mechanic (1); pet shop (1); recruitment or HR firm (1) |
+| [Little Bytham](https://independentsonly.com/in/little-bytham-lincolnshire) | 5 | business consultant (1); cleaner (1); mechanic (1); pet shop (1); recruitment or HR firm (1) |
 | [Little Carlton](https://independentsonly.com/in/little-carlton-lincolnshire) | 2 | B&B (1); electronics or TV shop (1) |
 | [Little Hale Fen](https://independentsonly.com/in/little-hale-fen-lincolnshire) | 1 | IT or software company (1) |
 | [Little Ponton](https://independentsonly.com/in/little-ponton-lincolnshire) | 1 | cleaner (1) |
 | [Little Steeping](https://independentsonly.com/in/little-steeping-lincolnshire) | 1 | builder (1) |
 | [Liverpool](https://independentsonly.com/in/liverpool-lincolnshire) | 2 | computer or phone repair (1); restaurant (1) |
 | [Liversedge](https://independentsonly.com/in/liversedge-lincolnshire) | 1 | tutor (1) |
-| [Long Bennington](https://independentsonly.com/in/long-bennington-lincolnshire) | 10 | mechanics (3); builders (2); nursery or childminder (1); marketing agency (1); plumber (1) |
+| [Long Bennington](https://independentsonly.com/in/long-bennington-lincolnshire) | 9 | mechanics (3); builder (1); nursery or childminder (1); marketing agency (1); plumber (1) |
 | [Long Sutton](https://independentsonly.com/in/long-sutton-lincolnshire) | 23 | estate agents (3); gift shops (3); beauty salons (2); carpenters and joiners (2); garden centres (2) |
 | [Lound](https://independentsonly.com/in/lound-lincolnshire) | 1 | gardener or landscaper (1) |
-| [Louth](https://independentsonly.com/in/louth-lincolnshire) | 691 | beauty salons (49); mechanics (39); restaurants (28); business consultants (25); clothes shops (23) |
+| [Louth](https://independentsonly.com/in/louth-lincolnshire) | 670 | beauty salons (49); mechanics (36); restaurants (26); business consultants (22); clothes shops (22) |
 | [Low Burnham](https://independentsonly.com/in/low-burnham-lincolnshire) | 1 | beauty salon (1) |
 | [Low Fulney](https://independentsonly.com/in/low-fulney-lincolnshire) | 1 | tool or self-storage hire (1) |
 | [Low Toynton](https://independentsonly.com/in/low-toynton-lincolnshire) | 1 | mechanic (1) |
@@ -387,7 +383,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Lusby](https://independentsonly.com/in/lusby-lincolnshire) | 1 | business consultant (1) |
 | [Lutton](https://independentsonly.com/in/lutton-lincolnshire) | 3 | bar (1); computer or phone repair (1); pet shop (1) |
 | [Lutton Garnsgate](https://independentsonly.com/in/lutton-garnsgate-lincolnshire) | 1 | builder (1) |
-| [Mablethorpe](https://independentsonly.com/in/mablethorpe-lincolnshire) | 267 | restaurants (21); cafés (20); holiday lets (16); campsites (12); bars (11) |
+| [Mablethorpe](https://independentsonly.com/in/mablethorpe-lincolnshire) | 261 | restaurants (20); cafés (19); holiday lets (16); campsites (12); bars (11) |
 | [Mablethorpe Lincolnshire](https://independentsonly.com/in/mablethorpe-lincolnshire-lincolnshire) | 1 | mechanic (1) |
 | [Maltby le Marsh](https://independentsonly.com/in/maltby-le-marsh-lincolnshire) | 1 | surveyor or engineer (1) |
 | [Maltby-le-Marsh](https://independentsonly.com/in/maltby-le-marsh-lincolnshire) | 1 | garden centre (1) |
@@ -398,14 +394,14 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Manthorpe](https://independentsonly.com/in/manthorpe-lincolnshire) | 2 | hardware shop (1); IT or software company (1) |
 | [March](https://independentsonly.com/in/march-lincolnshire) | 2 | barber (1); beauty salon (1) |
 | [Mareham on the Hill](https://independentsonly.com/in/mareham-on-the-hill-lincolnshire) | 1 | hotel (1) |
-| [Market Deeping](https://independentsonly.com/in/market-deeping-lincolnshire) | 38 | business consultants (6); solicitors (3); dry cleaners and launderettes (2); estate agents (2); PR and communications agencies (2) |
-| [Market Rasen](https://independentsonly.com/in/market-rasen-lincolnshire) | 355 | pubs (20); cafés (18); pet shops (16); business consultants (13); mechanics (13) |
+| [Market Deeping](https://independentsonly.com/in/market-deeping-lincolnshire) | 37 | business consultants (5); solicitors (3); electricians (2); estate agents (2); PR and communications agencies (2) |
+| [Market Rasen](https://independentsonly.com/in/market-rasen-lincolnshire) | 347 | pubs (19); cafés (18); pet shops (15); mechanics (13); beauty salons (11) |
 | [Market Rasen, Lincoln](https://independentsonly.com/in/market-rasen-lincoln-lincolnshire) | 1 | therapist or counsellor (1) |
 | [Market Stainton](https://independentsonly.com/in/market-stainton-lincolnshire) | 1 | business consultant (1) |
 | [Markfield](https://independentsonly.com/in/markfield-lincolnshire) | 1 | business consultant (1) |
 | [Marshchapel](https://independentsonly.com/in/marshchapel-lincolnshire) | 3 | B&B (1); butcher (1); estate agent (1) |
 | [Marston](https://independentsonly.com/in/marston-lincolnshire) | 6 | business consultants (2); B&B (1); builder (1); IT or software company (1); pub (1) |
-| [Martin](https://independentsonly.com/in/martin-lincolnshire) | 3 | B&B (1); business consultant (1); hairdresser (1) |
+| [Martin](https://independentsonly.com/in/martin-lincolnshire) | 3 | business consultant (1); riding school or livery (1); hairdresser (1) |
 | [Martin Dales](https://independentsonly.com/in/martin-dales-lincolnshire) | 1 | builder (1) |
 | [Marton](https://independentsonly.com/in/marton-lincolnshire) | 3 | driving instructor (1); dry cleaner or launderette (1); plumber (1) |
 | [Matlock](https://independentsonly.com/in/matlock-lincolnshire) | 1 | bar (1) |
@@ -414,7 +410,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Melton Mowbray](https://independentsonly.com/in/melton-mowbray-lincolnshire) | 2 | convenience store or newsagent (1); gym or fitness studio (1) |
 | [Melton Ross](https://independentsonly.com/in/melton-ross-lincolnshire) | 3 | art gallery or art shop (1); brewery or winery (1); event or wedding planner (1) |
 | [Messingham](https://independentsonly.com/in/messingham-lincolnshire) | 6 | B&B (1); nursery or childminder (1); interior designer (1); pet shop (1); photographer (1) |
-| [Metheringham](https://independentsonly.com/in/metheringham-lincolnshire) | 38 | pet shops (3); business consultants (2); campsites (2); florists (2); furniture and kitchen shops (2) |
+| [Metheringham](https://independentsonly.com/in/metheringham-lincolnshire) | 36 | pet shops (3); business consultants (2); florists (2); furniture and kitchen shops (2); surveyors and engineers (2) |
 | [Middle Rasen](https://independentsonly.com/in/middle-rasen-lincolnshire) | 5 | accountant (1); beauty salon (1); business consultant (1); mechanic (1); pet shop (1) |
 | [Middlewich](https://independentsonly.com/in/middlewich-lincolnshire) | 1 | pet shop (1) |
 | [Miningsby](https://independentsonly.com/in/miningsby-lincolnshire) | 1 | pet shop (1) |
@@ -424,22 +420,19 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Moortown](https://independentsonly.com/in/moortown-lincolnshire) | 1 | campsite (1) |
 | [Morton](https://independentsonly.com/in/morton-lincolnshire) | 15 | surveyors and engineers (2); therapists and counsellors (2); bakery (1); builder (1); business consultant (1) |
 | [Moulton Chapel](https://independentsonly.com/in/moulton-chapel-lincolnshire) | 4 | builder (1); estate agent (1); mechanic (1); pet shop (1) |
-| [Moulton Seas End](https://independentsonly.com/in/moulton-seas-end-lincolnshire) | 4 | business consultants (2); handyman (1); surveyor or engineer (1) |
+| [Moulton Seas End](https://independentsonly.com/in/moulton-seas-end-lincolnshire) | 4 | builder (1); business consultant (1); handyman (1); surveyor or engineer (1) |
 | [Moulton St Michael](https://independentsonly.com/in/moulton-st-michael-lincolnshire) | 2 | accountant (1); gardener or landscaper (1) |
 | [Muckton](https://independentsonly.com/in/muckton-lincolnshire) | 2 | gardener or landscaper (1); music shop (1) |
 | [Navenby](https://independentsonly.com/in/navenby-lincolnshire) | 17 | mechanics (3); tool hire and self-storage firms (2); barber (1); B&B (1); nursery or childminder (1) |
 | [Neatishead](https://independentsonly.com/in/neatishead-lincolnshire) | 1 | pub (1) |
-| [Nettleham](https://independentsonly.com/in/nettleham-lincolnshire) | 24 | beauty salons (2); nurseries and childminders (2); event and wedding planners (2); mechanics (2); pet shops (2) |
+| [Nettleham](https://independentsonly.com/in/nettleham-lincolnshire) | 23 | beauty salons (2); nurseries and childminders (2); event and wedding planners (2); mechanics (2); pet shops (2) |
 | [Nettleton](https://independentsonly.com/in/nettleton-lincolnshire) | 3 | nursery or childminder (1); driving instructor (1); printer (1) |
 | [Nettleton Top](https://independentsonly.com/in/nettleton-top-lincolnshire) | 1 | plumber (1) |
 | [New Barnetby](https://independentsonly.com/in/new-barnetby-lincolnshire) | 1 | café (1) |
 | [New Holland](https://independentsonly.com/in/new-holland-lincolnshire) | 1 | bar (1) |
 | [New Waltham](https://independentsonly.com/in/new-waltham-lincolnshire) | 13 | clothes shops (2); marketing agencies (2); beauty salon (1); nursery or childminder (1); electrician (1) |
 | [New York](https://independentsonly.com/in/new-york-lincolnshire) | 3 | financial adviser or mortgage broker (1); mechanic (1); pet shop (1) |
-| [Newark](https://independentsonly.com/in/newark-lincolnshire) | 91 | business consultants (9); beauty salons (6); event and wedding planners (6); mechanics (6); marketing agencies (4) |
 | [Newark upon Trent](https://independentsonly.com/in/newark-upon-trent-lincolnshire) | 2 | riding school or livery (1); gym or fitness studio (1) |
-| [Newark, Nottingham](https://independentsonly.com/in/newark-nottingham-lincolnshire) | 1 | builder (1) |
-| [Newark-on-Trent](https://independentsonly.com/in/newark-on-trent-lincolnshire) | 12 | marketing agencies (3); tool hire and self-storage firms (2); builder (1); riding school or livery (1); event or wedding planner (1) |
 | [Newtoft](https://independentsonly.com/in/newtoft-lincolnshire) | 3 | beauty salon (1); mechanic (1); restaurant (1) |
 | [Newton on Trent](https://independentsonly.com/in/newton-on-trent-lincolnshire) | 1 | estate agent (1) |
 | [Newton-on-Trent](https://independentsonly.com/in/newton-on-trent-lincolnshire) | 1 | beauty salon (1) |
@@ -448,9 +441,9 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Normanby by Spital](https://independentsonly.com/in/normanby-by-spital-lincolnshire) | 1 | gym or fitness studio (1) |
 | [North Coates](https://independentsonly.com/in/north-coates-lincolnshire) | 1 | carpenter or joiner (1) |
 | [North Cotes](https://independentsonly.com/in/north-cotes-lincolnshire) | 1 | photographer (1) |
-| [North East Lincolnshire](https://independentsonly.com/in/north-east-lincolnshire-lincolnshire) | 74 | mechanics (16); business consultants (5); car dealers (4); hotels (4); surveyors and engineers (4) |
-| [North Greetwell](https://independentsonly.com/in/north-greetwell-lincolnshire) | 2 | business consultant (1); gardener or landscaper (1) |
-| [North Hykeham](https://independentsonly.com/in/north-hykeham-lincolnshire) | 41 | surveyors and engineers (3); window and door specialists (3); clothes shops (2); dry cleaners and launderettes (2); gyms and fitness studios (2) |
+| [North East Lincolnshire](https://independentsonly.com/in/north-east-lincolnshire-lincolnshire) | 73 | mechanics (16); business consultants (5); car dealers (4); hotels (4); surveyors and engineers (4) |
+| [North Greetwell](https://independentsonly.com/in/north-greetwell-lincolnshire) | 1 | business consultant (1) |
+| [North Hykeham](https://independentsonly.com/in/north-hykeham-lincolnshire) | 40 | surveyors and engineers (3); window and door specialists (3); clothes shops (2); dry cleaners and launderettes (2); gyms and fitness studios (2) |
 | [North Kelsey](https://independentsonly.com/in/north-kelsey-lincolnshire) | 4 | electronics or TV shop (1); estate agent (1); mechanic (1); plumber (1) |
 | [North Kesteven](https://independentsonly.com/in/north-kesteven-lincolnshire) | 1 | mechanic (1) |
 | [North Killingholme](https://independentsonly.com/in/north-killingholme-lincolnshire) | 10 | builders (3); tool hire and self-storage firms (2); B&B (1); business consultant (1); electrician (1) |
@@ -459,8 +452,8 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [North Lincs](https://independentsonly.com/in/north-lincs-lincolnshire) | 1 | marketing agency (1) |
 | [North Ormsby](https://independentsonly.com/in/north-ormsby-lincolnshire) | 1 | window and door specialist (1) |
 | [North Rauceby](https://independentsonly.com/in/north-rauceby-lincolnshire) | 2 | mechanic (1); restaurant (1) |
-| [North Scarle](https://independentsonly.com/in/north-scarle-lincolnshire) | 14 | beauty salons (3); architect (1); bakery (1); clothes shop (1); convenience store or newsagent (1) |
-| [North Somercotes](https://independentsonly.com/in/north-somercotes-lincolnshire) | 18 | campsites (3); clothes shops (2); animal rescue (1); beauty salon (1); B&B (1) |
+| [North Scarle](https://independentsonly.com/in/north-scarle-lincolnshire) | 14 | beauty salons (2); architect (1); bakery (1); clothes shop (1); convenience store or newsagent (1) |
+| [North Somercotes](https://independentsonly.com/in/north-somercotes-lincolnshire) | 17 | campsites (3); clothes shops (2); animal rescue (1); beauty salon (1); B&B (1) |
 | [North Thoresby](https://independentsonly.com/in/north-thoresby-lincolnshire) | 3 | architect (1); carpenter or joiner (1); marketing agency (1) |
 | [North Willingham](https://independentsonly.com/in/north-willingham-lincolnshire) | 2 | accountant (1); gardener or landscaper (1) |
 | [Northampton](https://independentsonly.com/in/northampton-lincolnshire) | 2 | hairdresser (1); sports or outdoor shop (1) |
@@ -481,16 +474,16 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Oulton](https://independentsonly.com/in/oulton-lincolnshire) | 1 | bar (1) |
 | [Owmby by Spital](https://independentsonly.com/in/owmby-by-spital-lincolnshire) | 1 | business consultant (1) |
 | [Partney](https://independentsonly.com/in/partney-lincolnshire) | 2 | gardener or landscaper (1); skip hire or rubbish clearance (1) |
-| [Pinchbeck](https://independentsonly.com/in/pinchbeck-lincolnshire) | 45 | business consultants (6); mechanics (5); beauty salons (4); surveyors and engineers (3); clothes shops (2) |
+| [Pinchbeck](https://independentsonly.com/in/pinchbeck-lincolnshire) | 45 | business consultants (5); mechanics (5); beauty salons (4); surveyors and engineers (3); clothes shops (2) |
 | [Pinchbeck West](https://independentsonly.com/in/pinchbeck-west-lincolnshire) | 21 | tool hire and self-storage firms (4); business consultants (3); riding schools and liveries (2); gardeners and landscapers (2); pet shops (2) |
 | [Pode Hole](https://independentsonly.com/in/pode-hole-lincolnshire) | 3 | builder (1); butcher (1); chimney sweep (1) |
 | [Potter Hanworth](https://independentsonly.com/in/potter-hanworth-lincolnshire) | 1 | hotel (1) |
 | [Potterhanworth](https://independentsonly.com/in/potterhanworth-lincolnshire) | 2 | architect (1); printer (1) |
 | [Pudsey](https://independentsonly.com/in/pudsey-lincolnshire) | 1 | mechanic (1) |
-| [Quadring](https://independentsonly.com/in/quadring-lincolnshire) | 4 | animal rescue (1); builder (1); nursery or childminder (1); convenience store or newsagent (1) |
+| [Quadring](https://independentsonly.com/in/quadring-lincolnshire) | 4 | animal rescue (1); nursery or childminder (1); cleaner (1); convenience store or newsagent (1) |
 | [Quarrington](https://independentsonly.com/in/quarrington-lincolnshire) | 3 | beauty salon (1); plumber (1); skip hire or rubbish clearance (1) |
 | [Raithby](https://independentsonly.com/in/raithby-lincolnshire) | 1 | pub (1) |
-| [Ranby](https://independentsonly.com/in/ranby-lincolnshire) | 1 | business consultant (1) |
+| [Ranby](https://independentsonly.com/in/ranby-lincolnshire) | 1 | removals firm (1) |
 | [Rand](https://independentsonly.com/in/rand-lincolnshire) | 1 | nursery or childminder (1) |
 | [Reading](https://independentsonly.com/in/reading-lincolnshire) | 1 | business consultant (1) |
 | [Redbourne](https://independentsonly.com/in/redbourne-lincolnshire) | 1 | IT or software company (1) |
@@ -505,16 +498,16 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Rothwell](https://independentsonly.com/in/rothwell-lincolnshire) | 3 | gardener or landscaper (1); pub (1); surveyor or engineer (1) |
 | [Rowston](https://independentsonly.com/in/rowston-lincolnshire) | 1 | therapist or counsellor (1) |
 | [Roxby](https://independentsonly.com/in/roxby-lincolnshire) | 1 | nursery or childminder (1) |
-| [Ruskington](https://independentsonly.com/in/ruskington-lincolnshire) | 19 | mechanics (2); pet shops (2); art gallery or art shop (1); barber (1); builder (1) |
+| [Ruskington](https://independentsonly.com/in/ruskington-lincolnshire) | 18 | mechanics (2); pet shops (2); art gallery or art shop (1); barber (1); builder (1) |
 | [S. Humberside](https://independentsonly.com/in/s-humberside-lincolnshire) | 1 | electronics or TV shop (1) |
 | [Saltfleet](https://independentsonly.com/in/saltfleet-lincolnshire) | 1 | taxi or minicab (1) |
-| [Saltfleetby](https://independentsonly.com/in/saltfleetby-lincolnshire) | 3 | gift shop (1); printer (1); restaurant (1) |
-| [Saltfleetby St Clement](https://independentsonly.com/in/saltfleetby-st-clement-lincolnshire) | 4 | removals firms (2); carpenter or joiner (1); printer (1) |
+| [Saltfleetby](https://independentsonly.com/in/saltfleetby-lincolnshire) | 2 | gift shop (1); printer (1) |
+| [Saltfleetby St Clement](https://independentsonly.com/in/saltfleetby-st-clement-lincolnshire) | 3 | removals firms (2); printer (1) |
 | [Sandilands](https://independentsonly.com/in/sandilands-lincolnshire) | 1 | builder (1) |
 | [Sandtoft](https://independentsonly.com/in/sandtoft-lincolnshire) | 2 | recruitment or HR firm (1); surveyor or engineer (1) |
 | [Saracen's Head](https://independentsonly.com/in/saracens-head-lincolnshire) | 2 | hairdresser (1); mechanic (1) |
 | [Saxby All Saints](https://independentsonly.com/in/saxby-all-saints-lincolnshire) | 2 | gardener or landscaper (1); marketing agency (1) |
-| [Saxilby](https://independentsonly.com/in/saxilby-lincolnshire) | 35 | mechanics (4); surveyors and engineers (4); cafés (3); business consultants (2); car dealers (2) |
+| [Saxilby](https://independentsonly.com/in/saxilby-lincolnshire) | 34 | mechanics (4); surveyors and engineers (4); cafés (3); business consultants (2); car dealers (2) |
 | [Saxilby Enterprise Park, Lincoln](https://independentsonly.com/in/saxilby-enterprise-park-lincoln-lincolnshire) | 1 | furniture or kitchen shop (1) |
 | [Scamblesby](https://independentsonly.com/in/scamblesby-lincolnshire) | 4 | gym or fitness studio (1); hairdresser (1); hotel (1); pub (1) |
 | [Scampton](https://independentsonly.com/in/scampton-lincolnshire) | 2 | estate agent (1); pet shop (1) |
@@ -528,7 +521,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Scotterthorpe](https://independentsonly.com/in/scotterthorpe-lincolnshire) | 3 | builder (1); pet shop (1); solicitor (1) |
 | [Scotton](https://independentsonly.com/in/scotton-lincolnshire) | 1 | beauty salon (1) |
 | [Scredington](https://independentsonly.com/in/scredington-lincolnshire) | 1 | clothes shop (1) |
-| [Scunthorpe](https://independentsonly.com/in/scunthorpe-lincolnshire) | 1,583 | mechanics (116); beauty salons (112); restaurants (89); hairdressers (62); business consultants (55) |
+| [Scunthorpe](https://independentsonly.com/in/scunthorpe-lincolnshire) | 1,524 | mechanics (112); beauty salons (107); restaurants (85); hairdressers (60); gyms and fitness studios (52) |
 | [Seahouses](https://independentsonly.com/in/seahouses-lincolnshire) | 1 | B&B (1) |
 | [Searby](https://independentsonly.com/in/searby-lincolnshire) | 1 | chimney sweep (1) |
 | [Seaton](https://independentsonly.com/in/seaton-lincolnshire) | 1 | sports or outdoor shop (1) |
@@ -538,21 +531,21 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Shrewsbury](https://independentsonly.com/in/shrewsbury-lincolnshire) | 1 | car dealer (1) |
 | [Sibsey](https://independentsonly.com/in/sibsey-lincolnshire) | 3 | electronics or TV shop (1); gardener or landscaper (1); pub (1) |
 | [Silk Willoughby](https://independentsonly.com/in/silk-willoughby-lincolnshire) | 1 | butcher (1) |
-| [Skegness](https://independentsonly.com/in/skegness-lincolnshire) | 1,008 | hotels (97); cafés (65); beauty salons (56); holiday lets (55); restaurants (53) |
+| [Skegness](https://independentsonly.com/in/skegness-lincolnshire) | 981 | hotels (95); cafés (64); beauty salons (55); holiday lets (54); restaurants (48) |
 | [Skellingthorpe](https://independentsonly.com/in/skellingthorpe-lincolnshire) | 22 | gardeners and landscapers (3); car dealers (2); mechanics (2); beauty salon (1); builder (1) |
 | [Skendleby](https://independentsonly.com/in/skendleby-lincolnshire) | 2 | caterer (1); holiday let (1) |
 | [Skidbrooke](https://independentsonly.com/in/skidbrooke-lincolnshire) | 1 | gardener or landscaper (1) |
 | [Skillington](https://independentsonly.com/in/skillington-lincolnshire) | 3 | plumber (1); pub (1); surveyor or engineer (1) |
 | [Skipton](https://independentsonly.com/in/skipton-lincolnshire) | 1 | printer (1) |
-| [Sleaford](https://independentsonly.com/in/sleaford-lincolnshire) | 710 | beauty salons (56); mechanics (45); restaurants (31); hairdressers (29); pet shops (27) |
-| [Sleaford,Lincs](https://independentsonly.com/in/sleaford-lincs-lincolnshire) | 1 | beauty salon (1) |
+| [Sleaford](https://independentsonly.com/in/sleaford-lincolnshire) | 689 | beauty salons (53); mechanics (44); restaurants (29); hairdressers (27); pet shops (25) |
+| [Sleaford Lincs](https://independentsonly.com/in/sleaford-lincs-lincolnshire) | 1 | beauty salon (1) |
 | [Snitterby](https://independentsonly.com/in/snitterby-lincolnshire) | 1 | cleaner (1) |
 | [Snitterby Carr](https://independentsonly.com/in/snitterby-carr-lincolnshire) | 1 | builder (1) |
 | [South Cockerington](https://independentsonly.com/in/south-cockerington-lincolnshire) | 3 | gardener or landscaper (1); pet shop (1); printer (1) |
 | [South Ferriby](https://independentsonly.com/in/south-ferriby-lincolnshire) | 1 | restaurant (1) |
 | [South Humberside](https://independentsonly.com/in/south-humberside-lincolnshire) | 1 | takeaway (1) |
 | [South Humbeside](https://independentsonly.com/in/south-humbeside-lincolnshire) | 1 | IT or software company (1) |
-| [South Hykeham](https://independentsonly.com/in/south-hykeham-lincolnshire) | 16 | mechanics (6); beauty salons (3); car dealers (2); builder (1); event or wedding planner (1) |
+| [South Hykeham](https://independentsonly.com/in/south-hykeham-lincolnshire) | 15 | mechanics (5); beauty salons (3); car dealers (2); builder (1); event or wedding planner (1) |
 | [South Kelsey](https://independentsonly.com/in/south-kelsey-lincolnshire) | 3 | business consultant (1); nursery or childminder (1); mechanic (1) |
 | [South Kesteven](https://independentsonly.com/in/south-kesteven-lincolnshire) | 2 | gym or fitness studio (1); restaurant (1) |
 | [South Killingholme](https://independentsonly.com/in/south-killingholme-lincolnshire) | 3 | guest house (1); recruitment or HR firm (1); tool or self-storage hire (1) |
@@ -560,37 +553,34 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [South Ormsby](https://independentsonly.com/in/south-ormsby-lincolnshire) | 3 | furniture or kitchen shop (1); guest house (1); pub (1) |
 | [South Reston](https://independentsonly.com/in/south-reston-lincolnshire) | 4 | campsite (1); gardener or landscaper (1); mechanic (1); upholsterer (1) |
 | [South Witham](https://independentsonly.com/in/south-witham-lincolnshire) | 10 | business consultant (1); car dealer (1); clothes shop (1); electrician (1); garden centre (1) |
-| [Southwell](https://independentsonly.com/in/southwell-lincolnshire) | 1 | marketing agency (1) |
 | [Spailding](https://independentsonly.com/in/spailding-lincolnshire) | 1 | locksmith (1) |
-| [Spalding](https://independentsonly.com/in/spalding-lincolnshire) | 1,368 | beauty salons (106); mechanics (73); restaurants (58); business consultants (53); hairdressers (51) |
+| [Spalding](https://independentsonly.com/in/spalding-lincolnshire) | 1,327 | beauty salons (99); mechanics (74); restaurants (56); hairdressers (50); business consultants (43) |
 | [Spalding /Holbeach](https://independentsonly.com/in/spalding-holbeach-lincolnshire) | 1 | electrician (1) |
-| [Spalding Lincolnshire](https://independentsonly.com/in/spalding-lincolnshire-lincolnshire) | 1 | beauty salon (1) |
 | [Spalding Marsh](https://independentsonly.com/in/spalding-marsh-lincolnshire) | 1 | bike shop (1) |
 | [Spennymoor](https://independentsonly.com/in/spennymoor-lincolnshire) | 1 | bar (1) |
-| [Spilsby](https://independentsonly.com/in/spilsby-lincolnshire) | 166 | mechanics (12); pet shops (12); beauty salons (8); restaurants (7); clothes shops (6) |
+| [Spilsby](https://independentsonly.com/in/spilsby-lincolnshire) | 164 | mechanics (12); pet shops (12); beauty salons (8); restaurants (7); pubs (6) |
 | [Splanding](https://independentsonly.com/in/splanding-lincolnshire) | 1 | tiler or flooring fitter (1) |
 | [St Albans](https://independentsonly.com/in/st-albans-lincolnshire) | 5 | architects (2); financial adviser or mortgage broker (1); printer (1); recruitment or HR firm (1) |
 | [St Martins](https://independentsonly.com/in/st-martins-lincolnshire) | 3 | art gallery or art shop (1); builder (1); business consultant (1) |
 | [Stafford](https://independentsonly.com/in/stafford-lincolnshire) | 3 | business consultant (1); computer or phone repair (1); pet shop (1) |
 | [Stainfield](https://independentsonly.com/in/stainfield-lincolnshire) | 1 | builder (1) |
 | [Stainton by Langworth](https://independentsonly.com/in/stainton-by-langworth-lincolnshire) | 1 | caterer (1) |
-| [Stallingborough](https://independentsonly.com/in/stallingborough-lincolnshire) | 12 | mechanics (3); business consultants (2); beauty salon (1); builder (1); driving instructor (1) |
-| [Stamford](https://independentsonly.com/in/stamford-lincolnshire) | 887 | beauty salons (59); restaurants (42); business consultants (33); clothes shops (32); cafés (31) |
+| [Stallingborough](https://independentsonly.com/in/stallingborough-lincolnshire) | 11 | mechanics (3); builder (1); business consultant (1); driving instructor (1); physiotherapist (1) |
+| [Stamford](https://independentsonly.com/in/stamford-lincolnshire) | 860 | beauty salons (57); restaurants (41); cafés (31); clothes shops (30); hairdressers (30) |
 | [Stapleford](https://independentsonly.com/in/stapleford-lincolnshire) | 1 | riding school or livery (1) |
-| [Stewton](https://independentsonly.com/in/stewton-lincolnshire) | 2 | design agency (1); gym or fitness studio (1) |
+| [Stewton](https://independentsonly.com/in/stewton-lincolnshire) | 1 | design agency (1) |
 | [Stickford](https://independentsonly.com/in/stickford-lincolnshire) | 1 | mechanic (1) |
 | [Stickney](https://independentsonly.com/in/stickney-lincolnshire) | 20 | mechanics (5); business consultants (2); campsites (2); antiques shop (1); builder (1) |
 | [Stixwould](https://independentsonly.com/in/stixwould-lincolnshire) | 2 | business consultant (1); gardener or landscaper (1) |
 | [Stockport](https://independentsonly.com/in/stockport-lincolnshire) | 1 | beauty salon (1) |
 | [Stoke Rochford](https://independentsonly.com/in/stoke-rochford-lincolnshire) | 5 | business consultant (1); cleaner (1); gardener or landscaper (1); hardware shop (1); hotel (1) |
-| [Stow Longa](https://independentsonly.com/in/stow-longa-lincolnshire) | 1 | estate agent (1) |
-| [Strubby](https://independentsonly.com/in/strubby-lincolnshire) | 1 | gardener or landscaper (1) |
+| [Stow Longa](https://independentsonly.com/in/stow-longa-lincolnshire) | 1 | builder (1) |
 | [Sturton by Stow](https://independentsonly.com/in/sturton-by-stow-lincolnshire) | 4 | bike shop (1); gardener or landscaper (1); plumber (1); tiler or flooring fitter (1) |
 | [Sturton le Steeple](https://independentsonly.com/in/sturton-le-steeple-lincolnshire) | 1 | computer or phone repair (1) |
 | [Sucnthorpe](https://independentsonly.com/in/sucnthorpe-lincolnshire) | 1 | furniture or kitchen shop (1) |
 | [Sudbrooke](https://independentsonly.com/in/sudbrooke-lincolnshire) | 2 | beauty salon (1); estate agent (1) |
 | [Surfleet](https://independentsonly.com/in/surfleet-lincolnshire) | 8 | gardeners and landscapers (2); shoe shops (2); business consultant (1); driving instructor (1); mechanic (1) |
-| [Sutterton](https://independentsonly.com/in/sutterton-lincolnshire) | 22 | mechanics (6); garden centres (2); pet shops (2); bakery (1); café (1) |
+| [Sutterton](https://independentsonly.com/in/sutterton-lincolnshire) | 22 | mechanics (6); gardeners and landscapers (2); pet shops (2); bakery (1); café (1) |
 | [Sutton Bridge](https://independentsonly.com/in/sutton-bridge-lincolnshire) | 13 | bakery (1); business consultant (1); cleaner (1); clothes shop (1); design agency (1) |
 | [Sutton Crosses](https://independentsonly.com/in/sutton-crosses-lincolnshire) | 2 | guest house (1); restaurant (1) |
 | [Sutton on Sea](https://independentsonly.com/in/sutton-on-sea-lincolnshire) | 7 | campsites (2); clothes shop (1); holiday let (1); pet shop (1); solicitor (1) |
@@ -611,7 +601,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Tattershall Thorpe](https://independentsonly.com/in/tattershall-thorpe-lincolnshire) | 1 | pub (1) |
 | [Taunton](https://independentsonly.com/in/taunton-lincolnshire) | 1 | business consultant (1) |
 | [Tealby](https://independentsonly.com/in/tealby-lincolnshire) | 4 | café (1); gift shop (1); recruitment or HR firm (1); surveyor or engineer (1) |
-| [Tetney](https://independentsonly.com/in/tetney-lincolnshire) | 20 | business consultants (2); holiday lets (2); mechanics (2); pubs (2); tool hire and self-storage firms (2) |
+| [Tetney](https://independentsonly.com/in/tetney-lincolnshire) | 20 | builders (2); holiday lets (2); mechanics (2); pubs (2); tool hire and self-storage firms (2) |
 | [Thealby](https://independentsonly.com/in/thealby-lincolnshire) | 2 | sports or outdoor shop (1); surveyor or engineer (1) |
 | [Theddlethorpe](https://independentsonly.com/in/theddlethorpe-lincolnshire) | 1 | riding school or livery (1) |
 | [Theddlethorpe St Helen](https://independentsonly.com/in/theddlethorpe-st-helen-lincolnshire) | 2 | business consultant (1); campsite (1) |
@@ -622,33 +612,30 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Thorpe on the Hill](https://independentsonly.com/in/thorpe-on-the-hill-lincolnshire) | 10 | pet shops (2); builder (1); business consultant (1); café (1); deli (1) |
 | [Thorpe St Peter](https://independentsonly.com/in/thorpe-st-peter-lincolnshire) | 2 | deli (1); holiday let (1) |
 | [Threekingham](https://independentsonly.com/in/threekingham-lincolnshire) | 1 | art gallery or art shop (1) |
-| [Thurlby](https://independentsonly.com/in/thurlby-lincolnshire) | 10 | pet shops (2); business consultant (1); carpenter or joiner (1); nursery or childminder (1); chimney sweep (1) |
+| [Thurlby](https://independentsonly.com/in/thurlby-lincolnshire) | 9 | business consultant (1); carpenter or joiner (1); nursery or childminder (1); chimney sweep (1); furniture or kitchen shop (1) |
 | [Timberland](https://independentsonly.com/in/timberland-lincolnshire) | 1 | B&B (1) |
 | [Toft next Newton](https://independentsonly.com/in/toft-next-newton-lincolnshire) | 1 | hairdresser (1) |
 | [Torksey](https://independentsonly.com/in/torksey-lincolnshire) | 2 | holiday let (1); restaurant (1) |
-| [Town Centre](https://independentsonly.com/in/town-centre-lincolnshire) | 1 | travel agent (1) |
 | [Toynton All Saints](https://independentsonly.com/in/toynton-all-saints-lincolnshire) | 3 | business consultant (1); pet shop (1); photographer (1) |
-| [Trusthorpe](https://independentsonly.com/in/trusthorpe-lincolnshire) | 4 | business consultant (1); campsite (1); cleaner (1); plumber (1) |
+| [Trusthorpe](https://independentsonly.com/in/trusthorpe-lincolnshire) | 3 | business consultant (1); campsite (1); plumber (1) |
 | [Tumby Woodside](https://independentsonly.com/in/tumby-woodside-lincolnshire) | 1 | holiday let (1) |
 | [Tumby Woodside, Boston](https://independentsonly.com/in/tumby-woodside-boston-lincolnshire) | 1 | builder (1) |
 | [Twickenham](https://independentsonly.com/in/twickenham-lincolnshire) | 1 | surveyor or engineer (1) |
 | [Tydd St Mary](https://independentsonly.com/in/tydd-st-mary-lincolnshire) | 3 | business consultant (1); clothes shop (1); marketing agency (1) |
-| [Ulceby](https://independentsonly.com/in/ulceby-lincolnshire) | 57 | clothes shops (4); tutors (4); beauty salons (3); cafés (3); pet shops (3) |
+| [Ulceby](https://independentsonly.com/in/ulceby-lincolnshire) | 56 | tutors (4); beauty salons (3); cafés (3); clothes shops (3); marketing agencies (3) |
 | [Unit W1, Havenside Fishtoft Road, Boston, United Kingdom, PE21 0AH](https://independentsonly.com/in/unit-w1-havenside-fishtoft-road-boston-united-kingdom-pe21-0ah-lincolnshire) | 1 | furniture or kitchen shop (1) |
 | [Upper Denton](https://independentsonly.com/in/upper-denton-lincolnshire) | 1 | art gallery or art shop (1) |
 | [Usk](https://independentsonly.com/in/usk-lincolnshire) | 1 | mechanic (1) |
 | [Waddingham](https://independentsonly.com/in/waddingham-lincolnshire) | 3 | business consultant (1); financial adviser or mortgage broker (1); plumber (1) |
 | [Waddington](https://independentsonly.com/in/waddington-lincolnshire) | 8 | bakery (1); builder (1); driving instructor (1); entertainer, DJ or musician (1); gardener or landscaper (1) |
-| [Wainfleet](https://independentsonly.com/in/wainfleet-lincolnshire) | 1 | convenience store or newsagent (1) |
 | [Wainfleet All Saints](https://independentsonly.com/in/wainfleet-all-saints-lincolnshire) | 5 | antiques shop (1); architect (1); carpenter or joiner (1); holiday let (1); marketing agency (1) |
 | [Wainfleet St Mary](https://independentsonly.com/in/wainfleet-st-mary-lincolnshire) | 2 | driving instructor (1); furniture or kitchen shop (1) |
-| [Walcot](https://independentsonly.com/in/walcot-lincolnshire) | 1 | holiday let (1) |
 | [Waltham](https://independentsonly.com/in/waltham-lincolnshire) | 1 | café (1) |
 | [Waltham Cross](https://independentsonly.com/in/waltham-cross-lincolnshire) | 1 | beauty salon (1) |
 | [Waltham on the Wolds](https://independentsonly.com/in/waltham-on-the-wolds-lincolnshire) | 9 | gardeners and landscapers (2); architect (1); clothes shop (1); computer or phone repair (1); event or wedding planner (1) |
 | [Washingborough](https://independentsonly.com/in/washingborough-lincolnshire) | 10 | business consultants (2); café (1); clothes shop (1); gym or fitness studio (1); hardware shop (1) |
 | [Washingbourgh](https://independentsonly.com/in/washingbourgh-lincolnshire) | 1 | driving instructor (1) |
-| [Welbourn](https://independentsonly.com/in/welbourn-lincolnshire) | 3 | gardener or landscaper (1); holiday let (1); mechanic (1) |
+| [Welbourn](https://independentsonly.com/in/welbourn-lincolnshire) | 3 | car dealer (1); gardener or landscaper (1); holiday let (1) |
 | [Welby Grange](https://independentsonly.com/in/welby-grange-lincolnshire) | 1 | accountant (1) |
 | [Welby Warren](https://independentsonly.com/in/welby-warren-lincolnshire) | 1 | vet (1) |
 | [Well](https://independentsonly.com/in/well-lincolnshire) | 2 | builder (1); hotel (1) |
@@ -674,7 +661,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Whisby Moor](https://independentsonly.com/in/whisby-moor-lincolnshire) | 1 | butcher (1) |
 | [Whitby](https://independentsonly.com/in/whitby-lincolnshire) | 1 | hotel (1) |
 | [Whitton](https://independentsonly.com/in/whitton-lincolnshire) | 1 | builder (1) |
-| [Wickenby](https://independentsonly.com/in/wickenby-lincolnshire) | 2 | gardener or landscaper (1); tutor (1) |
+| [Wickenby](https://independentsonly.com/in/wickenby-lincolnshire) | 1 | tutor (1) |
 | [Wildsworth](https://independentsonly.com/in/wildsworth-lincolnshire) | 1 | gardener or landscaper (1) |
 | [Willingham by Stow](https://independentsonly.com/in/willingham-by-stow-lincolnshire) | 4 | cleaner (1); estate agent (1); gardener or landscaper (1); jeweller (1) |
 | [Willoughby on the Wolds](https://independentsonly.com/in/willoughby-on-the-wolds-lincolnshire) | 2 | gardener or landscaper (1); video or audio production company (1) |
@@ -691,7 +678,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Witham Town](https://independentsonly.com/in/witham-town-lincolnshire) | 1 | cleaner (1) |
 | [Wood Enderby](https://independentsonly.com/in/wood-enderby-lincolnshire) | 1 | financial adviser or mortgage broker (1) |
 | [Woodbridge](https://independentsonly.com/in/woodbridge-lincolnshire) | 1 | B&B (1) |
-| [Woodhall Spa](https://independentsonly.com/in/woodhall-spa-lincolnshire) | 145 | beauty salons (11); hotels (8); cafés (7); campsites (7); restaurants (7) |
+| [Woodhall Spa](https://independentsonly.com/in/woodhall-spa-lincolnshire) | 143 | beauty salons (10); hotels (8); cafés (7); campsites (7); restaurants (7) |
 | [Woodthorpe](https://independentsonly.com/in/woodthorpe-lincolnshire) | 1 | pet shop (1) |
 | [Woolsthorpe](https://independentsonly.com/in/woolsthorpe-lincolnshire) | 1 | mechanic (1) |
 | [Woolsthorpe by Colsterworth](https://independentsonly.com/in/woolsthorpe-by-colsterworth-lincolnshire) | 1 | event or wedding planner (1) |
@@ -703,7 +690,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Wrangle](https://independentsonly.com/in/wrangle-lincolnshire) | 11 | accountant (1); animal rescue (1); bookshop (1); car dealer (1); carpenter or joiner (1) |
 | [Wrangle Lowground](https://independentsonly.com/in/wrangle-lowground-lincolnshire) | 1 | business consultant (1) |
 | [Wrangle, Boston](https://independentsonly.com/in/wrangle-boston-lincolnshire) | 1 | café (1) |
-| [Wrawby](https://independentsonly.com/in/wrawby-lincolnshire) | 5 | pet shops (2); business consultant (1); caterer (1); roofer (1) |
+| [Wrawby](https://independentsonly.com/in/wrawby-lincolnshire) | 4 | pet shops (2); business consultant (1); caterer (1) |
 | [Wroot](https://independentsonly.com/in/wroot-lincolnshire) | 1 | builder (1) |
 | [Wyberton](https://independentsonly.com/in/wyberton-lincolnshire) | 7 | business consultant (1); driving instructor (1); greengrocer (1); marketing agency (1); pet shop (1) |
 | [Wyberton Fen](https://independentsonly.com/in/wyberton-fen-lincolnshire) | 4 | business consultant (1); nursery or childminder (1); pub (1); recruitment or HR firm (1) |
@@ -711,5 +698,3 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Yeoman Way](https://independentsonly.com/in/yeoman-way-lincolnshire) | 1 | financial adviser or mortgage broker (1) |
 | [Yeovil](https://independentsonly.com/in/yeovil-lincolnshire) | 1 | recruitment or HR firm (1) |
 | [York](https://independentsonly.com/in/york-lincolnshire) | 1 | convenience store or newsagent (1) |
-
-Figures: Independents Only (https://independentsonly.com/figures), CC BY 4.0. Contains business location data © Overture Maps Foundation (CDLA Permissive 2.0). Updated 21 November 2026.

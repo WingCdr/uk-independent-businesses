@@ -1,12 +1,20 @@
 # Independent businesses in Northamptonshire
 
-14,933 independent, owner-run businesses across 390 towns and villages in Northamptonshire, from [Independents Only](https://independentsonly.com/county/northamptonshire), the UK search engine that lists only independent businesses. No chains or franchises: every listing is checked against more than 21,000 chain and franchise brands, and nobody can pay to rank higher.
+14,427 independent, owner-run businesses across 387 towns and villages in Northamptonshire, from [Independents Only](https://independentsonly.com/county/northamptonshire), the UK search engine that lists only independent businesses. No chains or franchises: every listing is checked against more than 21,000 chain and franchise brands, and nobody can pay to rank higher.
 
-Browse them all: **[Northamptonshire on Independents Only](https://independentsonly.com/county/northamptonshire)**
+Browse them all: **[Northamptonshire on Independents Only](https://independentsonly.com/county/northamptonshire)** · Data: [`data/businesses/northamptonshire.csv`](../data/businesses/northamptonshire.csv)
 
 ## The most independent towns in Northamptonshire
 
-The Indie Index ranks each town by the share of its shops, cafés, pubs, restaurants, salons and places to stay that aren't chains. The rankings are updated every week, so they live on the site: **[the most independent towns in Northamptonshire](https://independentsonly.com/indie-index/region/northamptonshire)**. [How it's worked out](https://independentsonly.com/indie-index/method)
+From the [Indie Index](https://independentsonly.com/indie-index), the share of each town's shops, cafés, pubs, salons and places to stay that aren't chains:
+
+1. [Brackley](https://independentsonly.com/indie-index/brackley-northamptonshire): 81.7% independent (408 of 1,188 UK towns)
+2. [Wellingborough](https://independentsonly.com/indie-index/wellingborough-northamptonshire): 77.5% independent (684 of 1,188 UK towns)
+3. [Towcester](https://independentsonly.com/indie-index/towcester-northamptonshire): 77.1% independent (718 of 1,188 UK towns)
+4. [Kettering](https://independentsonly.com/indie-index/kettering-northamptonshire): 76.1% independent (774 of 1,188 UK towns)
+5. [Northampton](https://independentsonly.com/indie-index/northampton-northamptonshire): 74.5% independent (867 of 1,188 UK towns)
+
+[How it's worked out](https://independentsonly.com/indie-index/method)
 
 ## Every town, A to Z
 
@@ -18,7 +26,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Apethorpe](https://independentsonly.com/in/apethorpe-northamptonshire) | 1 | photographer (1) |
 | [Arthingworth](https://independentsonly.com/in/arthingworth-northamptonshire) | 1 | mechanic (1) |
 | [Ashbourne](https://independentsonly.com/in/ashbourne-northamptonshire) | 1 | music shop (1) |
-| [Ashley](https://independentsonly.com/in/ashley-northamptonshire) | 2 | business consultant (1); furniture or kitchen shop (1) |
+| [Ashley](https://independentsonly.com/in/ashley-northamptonshire) | 1 | business consultant (1) |
 | [Ashton](https://independentsonly.com/in/ashton-northamptonshire) | 3 | builder (1); electrician (1); furniture or kitchen shop (1) |
 | [Ashton-under-Lyne](https://independentsonly.com/in/ashton-under-lyne-northamptonshire) | 1 | solicitor (1) |
 | [Astcote](https://independentsonly.com/in/astcote-northamptonshire) | 4 | bakery (1); financial adviser or mortgage broker (1); gym or fitness studio (1); pet shop (1) |
@@ -34,19 +42,19 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Blaby](https://independentsonly.com/in/blaby-northamptonshire) | 1 | business consultant (1) |
 | [Blakemere](https://independentsonly.com/in/blakemere-northamptonshire) | 1 | B&B (1) |
 | [Blakesley](https://independentsonly.com/in/blakesley-northamptonshire) | 2 | nursery or childminder (1); marketing agency (1) |
-| [Blisworth](https://independentsonly.com/in/blisworth-northamptonshire) | 37 | mechanics (5); marketing agencies (4); builders (3); business consultants (3); event and wedding planners (3) |
-| [Boughton](https://independentsonly.com/in/boughton-northamptonshire) | 94 | business consultants (10); surveyors and engineers (8); computer and phone repairs (7); marketing agencies (7); financial advisers and mortgage brokers (6) |
+| [Blisworth](https://independentsonly.com/in/blisworth-northamptonshire) | 34 | mechanics (5); marketing agencies (4); event and wedding planners (3); builders (2); business consultants (2) |
+| [Boughton](https://independentsonly.com/in/boughton-northamptonshire) | 91 | business consultants (10); marketing agencies (7); computer and phone repairs (6); financial advisers and mortgage brokers (6); surveyors and engineers (6) |
 | [Bozeat](https://independentsonly.com/in/bozeat-northamptonshire) | 5 | beauty salon (1); car dealer (1); computer or phone repair (1); design agency (1); marketing agency (1) |
-| [Brackley](https://independentsonly.com/in/brackley-northamptonshire) | 489 | mechanics (35); beauty salons (34); business consultants (22); restaurants (17); event and wedding planners (15) |
+| [Brackley](https://independentsonly.com/in/brackley-northamptonshire) | 474 | mechanics (35); beauty salons (33); business consultants (17); restaurants (16); event and wedding planners (15) |
 | [Brackley Hatch](https://independentsonly.com/in/brackley-hatch-northamptonshire) | 1 | pet shop (1) |
 | [Bracknell](https://independentsonly.com/in/bracknell-northamptonshire) | 1 | builder (1) |
 | [Bradden](https://independentsonly.com/in/bradden-northamptonshire) | 1 | art gallery or art shop (1) |
 | [Brafield-on-the-Green](https://independentsonly.com/in/brafield-on-the-green-northamptonshire) | 1 | business consultant (1) |
-| [Brampton Ash](https://independentsonly.com/in/brampton-ash-northamptonshire) | 3 | beauty salons (2); business consultant (1) |
+| [Brampton Ash](https://independentsonly.com/in/brampton-ash-northamptonshire) | 2 | beauty salon (1); business consultant (1) |
 | [Braunston](https://independentsonly.com/in/braunston-northamptonshire) | 10 | business consultants (2); marketing agencies (2); accountant (1); beauty salon (1); estate agent (1) |
 | [Bridlington](https://independentsonly.com/in/bridlington-northamptonshire) | 1 | estate agent (1) |
-| [Brigstock](https://independentsonly.com/in/brigstock-northamptonshire) | 11 | business consultants (3); surveyors and engineers (2); architect (1); event or wedding planner (1); gym or fitness studio (1) |
-| [Brixworth](https://independentsonly.com/in/brixworth-northamptonshire) | 33 | IT and software companies (3); architects (2); hotels (2); mechanics (2); pet shops (2) |
+| [Brigstock](https://independentsonly.com/in/brigstock-northamptonshire) | 11 | business consultants (3); architect (1); event or wedding planner (1); gym or fitness studio (1); IT or software company (1) |
+| [Brixworth](https://independentsonly.com/in/brixworth-northamptonshire) | 32 | IT and software companies (3); architects (2); hotels (2); mechanics (2); solicitors (2) |
 | [Brockhall](https://independentsonly.com/in/brockhall-northamptonshire) | 1 | pet shop (1) |
 | [Bromyard](https://independentsonly.com/in/bromyard-northamptonshire) | 1 | restaurant (1) |
 | [Broughton](https://independentsonly.com/in/broughton-northamptonshire) | 1 | estate agent (1) |
@@ -75,18 +83,18 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Chester](https://independentsonly.com/in/chester-northamptonshire) | 1 | car dealer (1) |
 | [Chichester](https://independentsonly.com/in/chichester-northamptonshire) | 2 | furniture or kitchen shop (1); mechanic (1) |
 | [Chipping Norton](https://independentsonly.com/in/chipping-norton-northamptonshire) | 1 | IT or software company (1) |
-| [Chipping Warden](https://independentsonly.com/in/chipping-warden-northamptonshire) | 12 | antiques shop (1); builder (1); business consultant (1); butcher (1); campsite (1) |
+| [Chipping Warden](https://independentsonly.com/in/chipping-warden-northamptonshire) | 11 | antiques shop (1); builder (1); business consultant (1); campsite (1); event or wedding planner (1) |
 | [Church Brampton](https://independentsonly.com/in/church-brampton-northamptonshire) | 2 | builder (1); gym or fitness studio (1) |
 | [Church Stowe](https://independentsonly.com/in/church-stowe-northamptonshire) | 2 | business consultant (1); car dealer (1) |
 | [Clickers Drive](https://independentsonly.com/in/clickers-drive-northamptonshire) | 1 | design agency (1) |
 | [Clipston](https://independentsonly.com/in/clipston-northamptonshire) | 2 | architect (1); business consultant (1) |
 | [Coalville](https://independentsonly.com/in/coalville-northamptonshire) | 3 | accountant (1); estate agent (1); mechanic (1) |
 | [Cogenhoe](https://independentsonly.com/in/cogenhoe-northamptonshire) | 12 | business consultants (3); nurseries and childminders (2); car dealer (1); furniture or kitchen shop (1); gift shop (1) |
-| [Colchester](https://independentsonly.com/in/colchester-northamptonshire) | 1 | electronics or TV shop (1) |
+| [Colchester](https://independentsonly.com/in/colchester-northamptonshire) | 1 | electrician (1) |
 | [Cold Ashby](https://independentsonly.com/in/cold-ashby-northamptonshire) | 1 | window and door specialist (1) |
 | [Collingtree](https://independentsonly.com/in/collingtree-northamptonshire) | 4 | business consultants (2); beauty salon (1); carpenter or joiner (1) |
-| [Corby](https://independentsonly.com/in/corby-northamptonshire) | 908 | beauty salons (93); mechanics (73); restaurants (44); business consultants (38); hairdressers (32) |
-| [Corby Glen](https://independentsonly.com/in/corby-glen-northamptonshire) | 131 | mechanics (16); business consultants (9); cleaners (8); builders (5); computer and phone repairs (5) |
+| [Corby](https://independentsonly.com/in/corby-northamptonshire) | 884 | beauty salons (92); mechanics (72); restaurants (44); business consultants (31); hairdressers (31) |
+| [Corby Glen](https://independentsonly.com/in/corby-glen-northamptonshire) | 127 | mechanics (16); business consultants (8); cleaners (7); builders (5); computer and phone repairs (5) |
 | [Cosgrove](https://independentsonly.com/in/cosgrove-northamptonshire) | 10 | art gallery or art shop (1); builder (1); business consultant (1); campsite (1); nursery or childminder (1) |
 | [Cosgrove, Milton Keynes](https://independentsonly.com/in/cosgrove-milton-keynes-northamptonshire) | 2 | beauty salon (1); gardener or landscaper (1) |
 | [Cotterstock](https://independentsonly.com/in/cotterstock-northamptonshire) | 2 | electrician (1); gardener or landscaper (1) |
@@ -97,17 +105,17 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Cranford](https://independentsonly.com/in/cranford-northamptonshire) | 1 | travel agent (1) |
 | [Cransley](https://independentsonly.com/in/cransley-northamptonshire) | 2 | architect (1); garden centre (1) |
 | [Creaton](https://independentsonly.com/in/creaton-northamptonshire) | 5 | surveyors and engineers (2); business consultant (1); cleaner (1); tool or self-storage hire (1) |
-| [Crick](https://independentsonly.com/in/crick-northamptonshire) | 22 | cafés (3); electricians (2); mechanics (2); pet shops (2); travel agents (2) |
+| [Crick](https://independentsonly.com/in/crick-northamptonshire) | 21 | cafés (3); electricians (2); mechanics (2); pet shops (2); travel agents (2) |
 | [Croughton](https://independentsonly.com/in/croughton-northamptonshire) | 15 | event and wedding planners (2); gyms and fitness studios (2); mechanics (2); caterer (1); cleaner (1) |
 | [Crowfield](https://independentsonly.com/in/crowfield-northamptonshire) | 2 | event or wedding planner (1); surveyor or engineer (1) |
 | [Culworth](https://independentsonly.com/in/culworth-northamptonshire) | 6 | mechanics (2); accountant (1); convenience store or newsagent (1); driving instructor (1); estate agent (1) |
 | [Darlington](https://independentsonly.com/in/darlington-northamptonshire) | 1 | photographer (1) |
-| [Daventry](https://independentsonly.com/in/daventry-northamptonshire) | 806 | mechanics (55); business consultants (54); beauty salons (43); surveyors and engineers (28); gyms and fitness studios (26) |
+| [Daventry](https://independentsonly.com/in/daventry-northamptonshire) | 794 | mechanics (56); business consultants (51); beauty salons (41); surveyors and engineers (27); gyms and fitness studios (26) |
 | [Daventry Rail Freight Terminal](https://independentsonly.com/in/daventry-rail-freight-terminal-northamptonshire) | 1 | recruitment or HR firm (1) |
-| [Deanshanger](https://independentsonly.com/in/deanshanger-northamptonshire) | 10 | painters and decorators (2); accountant (1); business consultant (1); caterer (1); estate agent (1) |
+| [Deanshanger](https://independentsonly.com/in/deanshanger-northamptonshire) | 9 | accountant (1); business consultant (1); caterer (1); painter and decorator (1); estate agent (1) |
 | [Delapre Abbey](https://independentsonly.com/in/delapre-abbey-northamptonshire) | 3 | garden centre (1); surveyor or engineer (1); takeaway (1) |
 | [Denford](https://independentsonly.com/in/denford-northamptonshire) | 2 | computer or phone repair (1); surveyor or engineer (1) |
-| [Desborough](https://independentsonly.com/in/desborough-northamptonshire) | 35 | galleries and art shops (2); nurseries and childminders (2); tool hire and self-storage firms (2); accountant (1); animal rescue (1) |
+| [Desborough](https://independentsonly.com/in/desborough-northamptonshire) | 33 | nurseries and childminders (2); tool hire and self-storage firms (2); accountant (1); animal rescue (1); art gallery or art shop (1) |
 | [Dingley](https://independentsonly.com/in/dingley-northamptonshire) | 1 | caterer (1) |
 | [Dodford](https://independentsonly.com/in/dodford-northamptonshire) | 2 | computer or phone repair (1); printer (1) |
 | [Doncaster](https://independentsonly.com/in/doncaster-northamptonshire) | 1 | nursery or childminder (1) |
@@ -115,7 +123,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Dover](https://independentsonly.com/in/dover-northamptonshire) | 1 | mechanic (1) |
 | [Draughton](https://independentsonly.com/in/draughton-northamptonshire) | 1 | business consultant (1) |
 | [Duncote](https://independentsonly.com/in/duncote-northamptonshire) | 4 | builder (1); IT or software company (1); plumber (1); surveyor or engineer (1) |
-| [Earls Barton](https://independentsonly.com/in/earls-barton-northamptonshire) | 22 | business consultants (2); printers (2); animal rescue (1); builder (1); café (1) |
+| [Earls Barton](https://independentsonly.com/in/earls-barton-northamptonshire) | 21 | business consultants (2); printers (2); animal rescue (1); builder (1); café (1) |
 | [Earlstrees Industrial Estate](https://independentsonly.com/in/earlstrees-industrial-estate-northamptonshire) | 45 | mechanics (7); surveyors and engineers (7); business consultants (5); carpenters and joiners (3); furniture and kitchen shops (3) |
 | [East Carleton](https://independentsonly.com/in/east-carleton-northamptonshire) | 2 | café (1); financial adviser or mortgage broker (1) |
 | [East Farndon](https://independentsonly.com/in/east-farndon-northamptonshire) | 2 | gardener or landscaper (1); gift shop (1) |
@@ -133,9 +141,9 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Evesham](https://independentsonly.com/in/evesham-northamptonshire) | 1 | marketing agency (1) |
 | [Eydon](https://independentsonly.com/in/eydon-northamptonshire) | 1 | sports or outdoor shop (1) |
 | [Fair Oak](https://independentsonly.com/in/fair-oak-northamptonshire) | 1 | butcher (1) |
-| [Farthinghoe](https://independentsonly.com/in/farthinghoe-northamptonshire) | 4 | carpenter or joiner (1); caterer (1); computer or phone repair (1); marketing agency (1) |
+| [Farthinghoe](https://independentsonly.com/in/farthinghoe-northamptonshire) | 4 | carpenter or joiner (1); caterer (1); IT or software company (1); marketing agency (1) |
 | [Farthingstone](https://independentsonly.com/in/farthingstone-northamptonshire) | 1 | gardener or landscaper (1) |
-| [Finedon](https://independentsonly.com/in/finedon-northamptonshire) | 30 | mechanics (5); estate agents (3); surveyors and engineers (3); business consultants (2); driving instructors (2) |
+| [Finedon](https://independentsonly.com/in/finedon-northamptonshire) | 29 | mechanics (4); estate agents (3); surveyors and engineers (3); business consultants (2); driving instructors (2) |
 | [Flore](https://independentsonly.com/in/flore-northamptonshire) | 4 | accountant (1); builder (1); nursery or childminder (1); PR and communications agency (1) |
 | [Fotheringhay](https://independentsonly.com/in/fotheringhay-northamptonshire) | 2 | business consultant (1); convenience store or newsagent (1) |
 | [Geddington](https://independentsonly.com/in/geddington-northamptonshire) | 2 | business consultants (2) |
@@ -149,7 +157,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Grassmoor](https://independentsonly.com/in/grassmoor-northamptonshire) | 1 | cleaner (1) |
 | [Great Addington](https://independentsonly.com/in/great-addington-northamptonshire) | 2 | PR and communications agency (1); recruitment or HR firm (1) |
 | [Great Brington](https://independentsonly.com/in/great-brington-northamptonshire) | 2 | builder (1); photographer (1) |
-| [Great Doddington](https://independentsonly.com/in/great-doddington-northamptonshire) | 7 | hairdressers (2); business consultant (1); gym or fitness studio (1); IT or software company (1); jeweller (1) |
+| [Great Doddington](https://independentsonly.com/in/great-doddington-northamptonshire) | 6 | hairdressers (2); business consultant (1); gym or fitness studio (1); IT or software company (1); jeweller (1) |
 | [Great Hardwick](https://independentsonly.com/in/great-hardwick-northamptonshire) | 1 | pest control (1) |
 | [Great Harrowden](https://independentsonly.com/in/great-harrowden-northamptonshire) | 1 | caterer (1) |
 | [Great Houghton](https://independentsonly.com/in/great-houghton-northamptonshire) | 1 | tiler or flooring fitter (1) |
@@ -172,12 +180,12 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Harlestone](https://independentsonly.com/in/harlestone-northamptonshire) | 1 | event or wedding planner (1) |
 | [Harpole](https://independentsonly.com/in/harpole-northamptonshire) | 4 | builder (1); caterer (1); gym or fitness studio (1); gardener or landscaper (1) |
 | [Harrington Hall](https://independentsonly.com/in/harrington-hall-northamptonshire) | 1 | solicitor (1) |
-| [Hartwell](https://independentsonly.com/in/hartwell-northamptonshire) | 19 | cafés (2); pet shops (2); antiques shop (1); beauty salon (1); business consultant (1) |
+| [Hartwell](https://independentsonly.com/in/hartwell-northamptonshire) | 18 | cafés (2); antiques shop (1); beauty salon (1); business consultant (1); carpenter or joiner (1) |
 | [Haselbech](https://independentsonly.com/in/haselbech-northamptonshire) | 1 | pet shop (1) |
 | [Hayes](https://independentsonly.com/in/hayes-northamptonshire) | 1 | funeral director (1) |
 | [Heathencote](https://independentsonly.com/in/heathencote-northamptonshire) | 1 | event or wedding planner (1) |
-| [Helmdon](https://independentsonly.com/in/helmdon-northamptonshire) | 4 | surveyors and engineers (2); estate agent (1); hardware shop (1) |
-| [Hemel Hempstead](https://independentsonly.com/in/hemel-hempstead-northamptonshire) | 2 | beauty salon (1); maker or artist (1) |
+| [Helmdon](https://independentsonly.com/in/helmdon-northamptonshire) | 4 | electrician (1); estate agent (1); hardware shop (1); surveyor or engineer (1) |
+| [Hemel Hempstead](https://independentsonly.com/in/hemel-hempstead-northamptonshire) | 2 | beauty salon (1); cleaner (1) |
 | [High St](https://independentsonly.com/in/high-st-northamptonshire) | 1 | pub (1) |
 | [Higham Ferrers](https://independentsonly.com/in/higham-ferrers-northamptonshire) | 27 | estate agents (3); beauty salons (2); builders (2); plumbers (2); bakery (1) |
 | [Hinckley](https://independentsonly.com/in/hinckley-northamptonshire) | 2 | builder (1); sports or outdoor shop (1) |
@@ -188,16 +196,16 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Horton](https://independentsonly.com/in/horton-northamptonshire) | 1 | handyman (1) |
 | [Horton in Ribblesdale](https://independentsonly.com/in/horton-in-ribblesdale-northamptonshire) | 5 | accountant (1); business consultant (1); cleaner (1); estate agent (1); mechanic (1) |
 | [Hove](https://independentsonly.com/in/hove-northamptonshire) | 1 | tool or self-storage hire (1) |
-| [Irchester](https://independentsonly.com/in/irchester-northamptonshire) | 9 | business consultants (2); clothes shops (2); beauty salon (1); computer or phone repair (1); financial adviser or mortgage broker (1) |
+| [Irchester](https://independentsonly.com/in/irchester-northamptonshire) | 6 | clothes shops (2); beauty salon (1); financial adviser or mortgage broker (1); hairdresser (1); takeaway (1) |
 | [Irthingborough](https://independentsonly.com/in/irthingborough-northamptonshire) | 1 | cleaner (1) |
-| [Irthlingborough](https://independentsonly.com/in/irthlingborough-northamptonshire) | 31 | mechanics (3); nurseries and childminders (2); estate agents (2); marketing agencies (2); antiques shop (1) |
+| [Irthlingborough](https://independentsonly.com/in/irthlingborough-northamptonshire) | 30 | mechanics (3); nurseries and childminders (2); estate agents (2); marketing agencies (2); antiques shop (1) |
 | [Isham](https://independentsonly.com/in/isham-northamptonshire) | 4 | business consultants (2); IT or software company (1); mechanic (1) |
 | [Islip](https://independentsonly.com/in/islip-northamptonshire) | 4 | architect (1); marketing agency (1); mechanic (1); pub (1) |
 | [Jarrow](https://independentsonly.com/in/jarrow-northamptonshire) | 1 | event or wedding planner (1) |
-| [Kettering](https://independentsonly.com/in/kettering-northamptonshire) | 1,984 | beauty salons (152); mechanics (100); restaurants (80); hairdressers (74); business consultants (73) |
-| [Kettering Venture Park](https://independentsonly.com/in/kettering-venture-park-northamptonshire) | 14 | builders (2); business consultants (2); event and wedding planners (2); car dealer (1); carpenter or joiner (1) |
-| [Kilsby](https://independentsonly.com/in/kilsby-northamptonshire) | 6 | accountant (1); B&B (1); computer or phone repair (1); mechanic (1); plumber (1) |
-| [King's Cliffe](https://independentsonly.com/in/kings-cliffe-northamptonshire) | 4 | art gallery or art shop (1); barber (1); cleaner (1); therapist or counsellor (1) |
+| [Kettering](https://independentsonly.com/in/kettering-northamptonshire) | 1,940 | beauty salons (151); mechanics (100); restaurants (80); hairdressers (72); business consultants (64) |
+| [Kettering Venture Park](https://independentsonly.com/in/kettering-venture-park-northamptonshire) | 12 | business consultants (2); event and wedding planners (2); builder (1); carpenter or joiner (1); electrician (1) |
+| [Kilsby](https://independentsonly.com/in/kilsby-northamptonshire) | 7 | accountant (1); B&B (1); brewery or winery (1); computer or phone repair (1); mechanic (1) |
+| [King's Cliffe](https://independentsonly.com/in/kings-cliffe-northamptonshire) | 3 | art gallery or art shop (1); barber (1); therapist or counsellor (1) |
 | [Kings Cliffe](https://independentsonly.com/in/kings-cliffe-northamptonshire) | 2 | brewery or winery (1); tutor (1) |
 | [Kings Sutton](https://independentsonly.com/in/kings-sutton-northamptonshire) | 12 | pubs (2); beauty salon (1); business consultant (1); café (1); chimney sweep (1) |
 | [Kingsthorpe](https://independentsonly.com/in/kingsthorpe-northamptonshire) | 1 | bakery (1) |
@@ -215,11 +223,11 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Little Billing](https://independentsonly.com/in/little-billing-northamptonshire) | 1 | gym or fitness studio (1) |
 | [Little Brington](https://independentsonly.com/in/little-brington-northamptonshire) | 1 | nursery or childminder (1) |
 | [Little Cransley](https://independentsonly.com/in/little-cransley-northamptonshire) | 2 | business consultants (2) |
-| [Little Houghton](https://independentsonly.com/in/little-houghton-northamptonshire) | 8 | art gallery or art shop (1); B&B (1); cleaner (1); clothes shop (1); computer or phone repair (1) |
-| [Little Irchester](https://independentsonly.com/in/little-irchester-northamptonshire) | 25 | business consultants (5); computer and phone repairs (3); beauty salons (2); mechanics (2); bakery (1) |
+| [Little Houghton](https://independentsonly.com/in/little-houghton-northamptonshire) | 7 | art gallery or art shop (1); B&B (1); cleaner (1); clothes shop (1); computer or phone repair (1) |
+| [Little Irchester](https://independentsonly.com/in/little-irchester-northamptonshire) | 24 | business consultants (5); computer and phone repairs (3); beauty salons (2); bakery (1); clothes shop (1) |
 | [Littlehampton](https://independentsonly.com/in/littlehampton-northamptonshire) | 1 | mechanic (1) |
-| [Loddington](https://independentsonly.com/in/loddington-northamptonshire) | 6 | beauty salon (1); builder (1); business consultant (1); mechanic (1); printer (1) |
-| [Long Buckby](https://independentsonly.com/in/long-buckby-northamptonshire) | 24 | business consultants (3); clothes shops (3); mechanics (3); pet shops (2); surveyors and engineers (2) |
+| [Loddington](https://independentsonly.com/in/loddington-northamptonshire) | 6 | beauty salon (1); builder (1); business consultant (1); marketing agency (1); mechanic (1) |
+| [Long Buckby](https://independentsonly.com/in/long-buckby-northamptonshire) | 23 | business consultants (3); clothes shops (3); mechanics (2); pet shops (2); surveyors and engineers (2) |
 | [Long Buckby, Northampton](https://independentsonly.com/in/long-buckby-northampton-northamptonshire) | 1 | pub (1) |
 | [Lower Boddington](https://independentsonly.com/in/lower-boddington-northamptonshire) | 6 | event and wedding planners (2); accountant (1); clothes shop (1); IT or software company (1); jeweller (1) |
 | [Lower Harlestone](https://independentsonly.com/in/lower-harlestone-northamptonshire) | 2 | surveyor or engineer (1); therapist or counsellor (1) |
@@ -227,31 +235,30 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Lutterworth](https://independentsonly.com/in/lutterworth-northamptonshire) | 2 | design agency (1); event or wedding planner (1) |
 | [Lutton](https://independentsonly.com/in/lutton-northamptonshire) | 1 | financial adviser or mortgage broker (1) |
 | [Maidford](https://independentsonly.com/in/maidford-northamptonshire) | 2 | business consultant (1); nursery or childminder (1) |
-| [Maidwell](https://independentsonly.com/in/maidwell-northamptonshire) | 1 | pub (1) |
 | [Manchester](https://independentsonly.com/in/manchester-northamptonshire) | 2 | business consultant (1); hardware shop (1) |
 | [Mansfield](https://independentsonly.com/in/mansfield-northamptonshire) | 1 | solicitor (1) |
 | [Marston St Lawrence](https://independentsonly.com/in/marston-st-lawrence-northamptonshire) | 1 | pet shop (1) |
 | [Marston Trussell](https://independentsonly.com/in/marston-trussell-northamptonshire) | 16 | furniture and kitchen shops (2); bakery (1); B&B (1); builder (1); business consultant (1) |
-| [Mawsley](https://independentsonly.com/in/mawsley-northamptonshire) | 7 | accountant (1); business consultant (1); cleaner (1); computer or phone repair (1); design agency (1) |
+| [Mawsley](https://independentsonly.com/in/mawsley-northamptonshire) | 6 | accountant (1); business consultant (1); computer or phone repair (1); design agency (1); pet shop (1) |
 | [Mawsley, Kettering](https://independentsonly.com/in/mawsley-kettering-northamptonshire) | 1 | beauty salon (1) |
 | [Middleton](https://independentsonly.com/in/middleton-northamptonshire) | 1 | tool or self-storage hire (1) |
-| [Middleton Cheney](https://independentsonly.com/in/middleton-cheney-northamptonshire) | 27 | business consultants (4); mechanics (3); beauty salons (2); event and wedding planners (2); pest control firms (2) |
+| [Middleton Cheney](https://independentsonly.com/in/middleton-cheney-northamptonshire) | 26 | business consultants (3); mechanics (3); beauty salons (2); event and wedding planners (2); pest control firms (2) |
 | [Milton Bridge](https://independentsonly.com/in/milton-bridge-northamptonshire) | 1 | photographer (1) |
 | [Milton Malsor](https://independentsonly.com/in/milton-malsor-northamptonshire) | 6 | architect (1); business consultant (1); estate agent (1); event or wedding planner (1); recruitment or HR firm (1) |
 | [Mobberley](https://independentsonly.com/in/mobberley-northamptonshire) | 1 | recruitment or HR firm (1) |
 | [Moreton Pinkney](https://independentsonly.com/in/moreton-pinkney-northamptonshire) | 2 | carpenter or joiner (1); mechanic (1) |
 | [Moulton](https://independentsonly.com/in/moulton-northamptonshire) | 7 | beauty salon (1); computer or phone repair (1); electrician (1); riding school or livery (1); gym or fitness studio (1) |
-| [Moulton Park](https://independentsonly.com/in/moulton-park-northamptonshire) | 16 | business consultants (2); architect (1); builder (1); carpenter or joiner (1); cleaner (1) |
+| [Moulton Park](https://independentsonly.com/in/moulton-park-northamptonshire) | 14 | cleaners (2); architect (1); business consultant (1); carpenter or joiner (1); dentist (1) |
 | [Moulton St Michael](https://independentsonly.com/in/moulton-st-michael-northamptonshire) | 7 | business consultant (1); car dealer (1); clothes shop (1); electrician (1); gym or fitness studio (1) |
 | [Naseby](https://independentsonly.com/in/naseby-northamptonshire) | 1 | hotel (1) |
 | [Nassington](https://independentsonly.com/in/nassington-northamptonshire) | 6 | nursery or childminder (1); event or wedding planner (1); hotel (1); locksmith (1); printer (1) |
 | [Near Banbury](https://independentsonly.com/in/near-banbury-northamptonshire) | 1 | photographer (1) |
-| [Nether Heyford](https://independentsonly.com/in/nether-heyford-northamptonshire) | 17 | business consultants (2); surveyors and engineers (2); antiques shop (1); beauty salon (1); campsite (1) |
+| [Nether Heyford](https://independentsonly.com/in/nether-heyford-northamptonshire) | 16 | business consultants (2); surveyors and engineers (2); antiques shop (1); beauty salon (1); campsite (1) |
 | [Newnham](https://independentsonly.com/in/newnham-northamptonshire) | 1 | mechanic (1) |
 | [Newton](https://independentsonly.com/in/newton-northamptonshire) | 2 | art gallery or art shop (1); gardener or landscaper (1) |
 | [Newtownabbey](https://independentsonly.com/in/newtownabbey-northamptonshire) | 1 | pet shop (1) |
 | [Nobottle](https://independentsonly.com/in/nobottle-northamptonshire) | 3 | business consultant (1); estate agent (1); IT or software company (1) |
-| [Northampton](https://independentsonly.com/in/northampton-northamptonshire) | 5,740 | beauty salons (418); restaurants (299); business consultants (293); mechanics (285); gyms and fitness studios (177) |
+| [Northampton](https://independentsonly.com/in/northampton-northamptonshire) | 5,550 | beauty salons (404); restaurants (289); mechanics (279); business consultants (263); gyms and fitness studios (171) |
 | [Northamton](https://independentsonly.com/in/northamton-northamptonshire) | 1 | beauty salon (1) |
 | [Northants](https://independentsonly.com/in/northants-northamptonshire) | 13 | beauty salons (2); electronics and TV shops (2); gyms and fitness studios (2); café (1); car dealer (1) |
 | [Norwich](https://independentsonly.com/in/norwich-northamptonshire) | 1 | plumber (1) |
@@ -260,14 +267,14 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Nr, Ringstead](https://independentsonly.com/in/nr-ringstead-northamptonshire) | 1 | café (1) |
 | [Nuneaton](https://independentsonly.com/in/nuneaton-northamptonshire) | 2 | ice cream parlour (1); restaurant (1) |
 | [Old](https://independentsonly.com/in/old-northamptonshire) | 1 | funeral director (1) |
-| [Old Stratford](https://independentsonly.com/in/old-stratford-northamptonshire) | 15 | mechanics (3); therapists and counsellors (2); builder (1); carpenter or joiner (1); design agency (1) |
+| [Old Stratford](https://independentsonly.com/in/old-stratford-northamptonshire) | 12 | mechanics (3); builder (1); carpenter or joiner (1); design agency (1); event or wedding planner (1) |
 | [Orlingbury](https://independentsonly.com/in/orlingbury-northamptonshire) | 1 | cleaner (1) |
 | [Oswestry](https://independentsonly.com/in/oswestry-northamptonshire) | 1 | roofer (1) |
-| [Oundle](https://independentsonly.com/in/oundle-northamptonshire) | 31 | business consultants (6); galleries and art shops (2); cafés (2); hotels (2); marketing agencies (2) |
+| [Oundle](https://independentsonly.com/in/oundle-northamptonshire) | 28 | business consultants (5); galleries and art shops (2); cafés (2); marketing agencies (2); pest control firms (2) |
 | [Overstone](https://independentsonly.com/in/overstone-northamptonshire) | 6 | art gallery or art shop (1); builder (1); campsite (1); convenience store or newsagent (1); plumber (1) |
 | [Oxford](https://independentsonly.com/in/oxford-northamptonshire) | 1 | clothes shop (1) |
 | [Pattishall](https://independentsonly.com/in/pattishall-northamptonshire) | 2 | business consultant (1); dentist (1) |
-| [Paulerspury](https://independentsonly.com/in/paulerspury-northamptonshire) | 23 | marketing agencies (4); mechanics (4); business consultants (3); computer and phone repairs (2); beauty salon (1) |
+| [Paulerspury](https://independentsonly.com/in/paulerspury-northamptonshire) | 22 | marketing agencies (4); mechanics (4); business consultants (2); computer and phone repairs (2); beauty salon (1) |
 | [Penistone](https://independentsonly.com/in/penistone-northamptonshire) | 1 | café (1) |
 | [Piddington](https://independentsonly.com/in/piddington-northamptonshire) | 2 | florist (1); hairdresser (1) |
 | [Pipewell](https://independentsonly.com/in/pipewell-northamptonshire) | 2 | bakery (1); riding school or livery (1) |
@@ -283,25 +290,23 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Raunds](https://independentsonly.com/in/raunds-northamptonshire) | 49 | mechanics (7); IT and software companies (3); builders (2); business consultants (2); carpenters and joiners (2) |
 | [Ravenstone](https://independentsonly.com/in/ravenstone-northamptonshire) | 1 | architect (1) |
 | [Ringstead](https://independentsonly.com/in/ringstead-northamptonshire) | 8 | beauty salon (1); builder (1); café (1); carpenter or joiner (1); hairdresser (1) |
-| [Roade](https://independentsonly.com/in/roade-northamptonshire) | 7 | art gallery or art shop (1); beauty salon (1); electrician (1); gym or fitness studio (1); marketing agency (1) |
+| [Roade](https://independentsonly.com/in/roade-northamptonshire) | 6 | art gallery or art shop (1); electrician (1); gym or fitness studio (1); marketing agency (1); mechanic (1) |
 | [Rochester](https://independentsonly.com/in/rochester-northamptonshire) | 1 | cleaner (1) |
 | [Rockingham](https://independentsonly.com/in/rockingham-northamptonshire) | 2 | business consultant (1); photographer (1) |
 | [Romford](https://independentsonly.com/in/romford-northamptonshire) | 1 | plumber (1) |
 | [Rotherham](https://independentsonly.com/in/rotherham-northamptonshire) | 1 | sports or outdoor shop (1) |
 | [Rothersthorpe](https://independentsonly.com/in/rothersthorpe-northamptonshire) | 5 | pet shops (2); caterer (1); IT or software company (1); surveyor or engineer (1) |
-| [Rothwell](https://independentsonly.com/in/rothwell-northamptonshire) | 24 | furniture and kitchen shops (2); marketing agencies (2); art gallery or art shop (1); bakery (1); beauty salon (1) |
+| [Rothwell](https://independentsonly.com/in/rothwell-northamptonshire) | 23 | furniture and kitchen shops (2); marketing agencies (2); art gallery or art shop (1); bakery (1); beauty salon (1) |
 | [Rothwell, Kettering](https://independentsonly.com/in/rothwell-kettering-northamptonshire) | 1 | clothes shop (1) |
-| [Rugby](https://independentsonly.com/in/rugby-northamptonshire) | 82 | business consultants (5); beauty salons (4); pet shops (4); pubs (4); tutors (4) |
-| [Rushden](https://independentsonly.com/in/rushden-northamptonshire) | 686 | beauty salons (45); mechanics (40); hairdressers (29); business consultants (27); restaurants (26) |
+| [Rushden](https://independentsonly.com/in/rushden-northamptonshire) | 665 | beauty salons (42); mechanics (40); hairdressers (27); restaurants (26); business consultants (21) |
 | [Rushden Lakes](https://independentsonly.com/in/rushden-lakes-northamptonshire) | 1 | bar (1) |
 | [Rushton](https://independentsonly.com/in/rushton-northamptonshire) | 1 | tool or self-storage hire (1) |
 | [S14](https://independentsonly.com/in/s14-northamptonshire) | 1 | plumber (1) |
-| [Saffron Walden](https://independentsonly.com/in/saffron-walden-northamptonshire) | 1 | accountant (1) |
 | [Scaldwell](https://independentsonly.com/in/scaldwell-northamptonshire) | 8 | bakery (1); builder (1); business consultant (1); estate agent (1); financial adviser or mortgage broker (1) |
 | [Sedgeford](https://independentsonly.com/in/sedgeford-northamptonshire) | 1 | B&B (1) |
 | [Shutlanger](https://independentsonly.com/in/shutlanger-northamptonshire) | 2 | caterer (1); marketing agency (1) |
 | [Sibbertoft](https://independentsonly.com/in/sibbertoft-northamptonshire) | 5 | gardeners and landscapers (2); clothes shop (1); therapist or counsellor (1); tool or self-storage hire (1) |
-| [Silverstone](https://independentsonly.com/in/silverstone-northamptonshire) | 34 | mechanics (4); computer and phone repairs (3); marketing agencies (3); surveyors and engineers (3); B&Bs (2) |
+| [Silverstone](https://independentsonly.com/in/silverstone-northamptonshire) | 33 | mechanics (4); computer and phone repairs (3); marketing agencies (3); B&Bs (2); business consultants (2) |
 | [Skegness](https://independentsonly.com/in/skegness-northamptonshire) | 1 | marketing agency (1) |
 | [South Wales](https://independentsonly.com/in/south-wales-northamptonshire) | 1 | roofer (1) |
 | [Southam](https://independentsonly.com/in/southam-northamptonshire) | 1 | mechanic (1) |
@@ -313,21 +318,21 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Stanford on Avon](https://independentsonly.com/in/stanford-on-avon-northamptonshire) | 1 | tiler or flooring fitter (1) |
 | [Stanion](https://independentsonly.com/in/stanion-northamptonshire) | 4 | bakery (1); barber (1); driving instructor (1); hardware shop (1) |
 | [Stannington](https://independentsonly.com/in/stannington-northamptonshire) | 1 | brewery or winery (1) |
-| [Stanwick](https://independentsonly.com/in/stanwick-northamptonshire) | 2 | business consultant (1); hotel (1) |
+| [Stanwick](https://independentsonly.com/in/stanwick-northamptonshire) | 1 | business consultant (1) |
 | [Stanwick-St-John](https://independentsonly.com/in/stanwick-st-john-northamptonshire) | 5 | business consultants (2); architect (1); nursery or childminder (1); electronics or TV shop (1) |
 | [Staverton](https://independentsonly.com/in/staverton-northamptonshire) | 12 | builders (2); business consultants (2); hotels (2); B&B (1); café (1) |
 | [Steane](https://independentsonly.com/in/steane-northamptonshire) | 2 | business consultant (1); tutor (1) |
 | [Stoke Bruerne](https://independentsonly.com/in/stoke-bruerne-northamptonshire) | 4 | gardeners and landscapers (2); holiday let (1); therapist or counsellor (1) |
 | [Stonton Wyville](https://independentsonly.com/in/stonton-wyville-northamptonshire) | 1 | pet shop (1) |
 | [Strixton](https://independentsonly.com/in/strixton-northamptonshire) | 7 | recruitment and HR firms (2); business consultant (1); computer or phone repair (1); gardener or landscaper (1); PR and communications agency (1) |
-| [Sudborough](https://independentsonly.com/in/sudborough-northamptonshire) | 1 | business consultant (1) |
+| [Sudborough](https://independentsonly.com/in/sudborough-northamptonshire) | 1 | security and alarm firm (1) |
 | [Sulby Lodge](https://independentsonly.com/in/sulby-lodge-northamptonshire) | 1 | gardener or landscaper (1) |
 | [Sulgrave](https://independentsonly.com/in/sulgrave-northamptonshire) | 4 | accountant (1); B&B (1); computer or phone repair (1); IT or software company (1) |
 | [Swan Valley](https://independentsonly.com/in/swan-valley-northamptonshire) | 1 | estate agent (1) |
 | [Swansea](https://independentsonly.com/in/swansea-northamptonshire) | 2 | antiques shop (1); insurance broker (1) |
 | [Swindon](https://independentsonly.com/in/swindon-northamptonshire) | 1 | marketing agency (1) |
 | [Syresham](https://independentsonly.com/in/syresham-northamptonshire) | 2 | hairdresser (1); recruitment or HR firm (1) |
-| [Sywell](https://independentsonly.com/in/sywell-northamptonshire) | 20 | business consultants (3); cafés (2); garden centres (2); beauty salon (1); car dealer (1) |
+| [Sywell](https://independentsonly.com/in/sywell-northamptonshire) | 20 | business consultants (2); cafés (2); garden centres (2); beauty salon (1); car dealer (1) |
 | [Tansor](https://independentsonly.com/in/tansor-northamptonshire) | 1 | business consultant (1) |
 | [Teeton](https://independentsonly.com/in/teeton-northamptonshire) | 4 | accountants (2); estate agent (1); printer (1) |
 | [The Causeway, Great Billing](https://independentsonly.com/in/the-causeway-great-billing-northamptonshire) | 2 | roofers (2) |
@@ -335,12 +340,12 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Thetford](https://independentsonly.com/in/thetford-northamptonshire) | 1 | B&B (1) |
 | [Thornby](https://independentsonly.com/in/thornby-northamptonshire) | 2 | beauty salon (1); business consultant (1) |
 | [Thorpe Waterville](https://independentsonly.com/in/thorpe-waterville-northamptonshire) | 1 | accountant (1) |
-| [Thrapston](https://independentsonly.com/in/thrapston-northamptonshire) | 35 | business consultants (6); hairdressers (3); nurseries and childminders (2); clothes shops (2); estate agents (2) |
+| [Thrapston](https://independentsonly.com/in/thrapston-northamptonshire) | 33 | business consultants (6); hairdressers (3); clothes shops (2); estate agents (2); pet shops (2) |
 | [Thrapston Northants](https://independentsonly.com/in/thrapston-northants-northamptonshire) | 1 | design agency (1) |
 | [Thrapston, Kettering](https://independentsonly.com/in/thrapston-kettering-northamptonshire) | 1 | marketing agency (1) |
 | [Tiffield](https://independentsonly.com/in/tiffield-northamptonshire) | 1 | tool or self-storage hire (1) |
 | [Titchmarsh](https://independentsonly.com/in/titchmarsh-northamptonshire) | 1 | event or wedding planner (1) |
-| [Towcester](https://independentsonly.com/in/towcester-northamptonshire) | 620 | beauty salons (44); mechanics (32); business consultants (27); pubs (26); gyms and fitness studios (22) |
+| [Towcester](https://independentsonly.com/in/towcester-northamptonshire) | 598 | beauty salons (44); mechanics (31); business consultants (25); pubs (24); gyms and fitness studios (22) |
 | [Towcester Northants](https://independentsonly.com/in/towcester-northants-northamptonshire) | 1 | mechanic (1) |
 | [Truro](https://independentsonly.com/in/truro-northamptonshire) | 1 | beauty salon (1) |
 | [Tusmore](https://independentsonly.com/in/tusmore-northamptonshire) | 3 | accountant (1); gardener or landscaper (1); tool or self-storage hire (1) |
@@ -351,26 +356,26 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Upper Harlestone](https://independentsonly.com/in/upper-harlestone-northamptonshire) | 1 | art gallery or art shop (1) |
 | [Upper Heyford](https://independentsonly.com/in/upper-heyford-northamptonshire) | 1 | furniture or kitchen shop (1) |
 | [Upper Stowe](https://independentsonly.com/in/upper-stowe-northamptonshire) | 3 | clothes shops (2); gift shop (1) |
-| [Upton](https://independentsonly.com/in/upton-northamptonshire) | 42 | mechanics (5); beauty salons (3); business consultants (3); car dealers (3); gardeners and landscapers (2) |
+| [Upton](https://independentsonly.com/in/upton-northamptonshire) | 40 | mechanics (5); beauty salons (3); car dealers (3); business consultants (2); gardeners and landscapers (2) |
 | [Wadenhoe](https://independentsonly.com/in/wadenhoe-northamptonshire) | 1 | pub (1) |
-| [Walgrave](https://independentsonly.com/in/walgrave-northamptonshire) | 3 | computer or phone repair (1); holiday let (1); IT or software company (1) |
-| [Wansford](https://independentsonly.com/in/wansford-northamptonshire) | 7 | builder (1); gardener or landscaper (1); hotel (1); mechanic (1); pharmacy (1) |
+| [Walgrave](https://independentsonly.com/in/walgrave-northamptonshire) | 3 | IT and software companies (2); holiday let (1) |
+| [Wansford](https://independentsonly.com/in/wansford-northamptonshire) | 6 | builder (1); gardener or landscaper (1); hotel (1); mechanic (1); pharmacy (1) |
 | [Wappenham](https://independentsonly.com/in/wappenham-northamptonshire) | 5 | beauty salon (1); caterer (1); furniture or kitchen shop (1); mechanic (1); therapist or counsellor (1) |
 | [Warkton](https://independentsonly.com/in/warkton-northamptonshire) | 1 | marketing agency (1) |
 | [Warkworth](https://independentsonly.com/in/warkworth-northamptonshire) | 1 | gym or fitness studio (1) |
 | [Warmington](https://independentsonly.com/in/warmington-northamptonshire) | 10 | financial advisers and mortgage brokers (2); hotels (2); B&B (1); café (1); nursery or childminder (1) |
 | [Warwickshire](https://independentsonly.com/in/warwickshire-northamptonshire) | 1 | beauty salon (1) |
-| [Watford](https://independentsonly.com/in/watford-northamptonshire) | 4 | computer or phone repair (1); furniture or kitchen shop (1); gardener or landscaper (1); hotel (1) |
+| [Watford](https://independentsonly.com/in/watford-northamptonshire) | 2 | furniture or kitchen shop (1); gardener or landscaper (1) |
 | [Watford Gap](https://independentsonly.com/in/watford-gap-northamptonshire) | 1 | mechanic (1) |
 | [Weedon](https://independentsonly.com/in/weedon-northamptonshire) | 5 | builder (1); clothes shop (1); electronics or TV shop (1); mechanic (1); surveyor or engineer (1) |
 | [Weedon Bec](https://independentsonly.com/in/weedon-bec-northamptonshire) | 9 | builder (1); business consultant (1); cleaner (1); computer or phone repair (1); electronics or TV shop (1) |
-| [Weedon Beck](https://independentsonly.com/in/weedon-beck-northamptonshire) | 19 | business consultants (5); car dealers (2); B&B (1); butcher (1); clothes shop (1) |
+| [Weedon Beck](https://independentsonly.com/in/weedon-beck-northamptonshire) | 18 | business consultants (5); car dealers (2); B&B (1); butcher (1); computer or phone repair (1) |
 | [Weekley](https://independentsonly.com/in/weekley-northamptonshire) | 1 | gardener or landscaper (1) |
-| [Weldon](https://independentsonly.com/in/weldon-northamptonshire) | 37 | mechanics (6); beauty salons (3); business consultants (3); builders (2); surveyors and engineers (2) |
+| [Weldon](https://independentsonly.com/in/weldon-northamptonshire) | 36 | mechanics (6); beauty salons (3); builders (2); business consultants (2); surveyors and engineers (2) |
 | [Welford](https://independentsonly.com/in/welford-northamptonshire) | 10 | cafés (2); business consultant (1); gym or fitness studio (1); gardener or landscaper (1); marketing agency (1) |
 | [Welingborough](https://independentsonly.com/in/welingborough-northamptonshire) | 1 | event or wedding planner (1) |
 | [Welling](https://independentsonly.com/in/welling-northamptonshire) | 1 | financial adviser or mortgage broker (1) |
-| [Wellingborough](https://independentsonly.com/in/wellingborough-northamptonshire) | 1,527 | mechanics (113); beauty salons (93); business consultants (73); restaurants (64); hairdressers (50) |
+| [Wellingborough](https://independentsonly.com/in/wellingborough-northamptonshire) | 1,492 | mechanics (110); beauty salons (92); restaurants (64); business consultants (63); hairdressers (50) |
 | [Wellingbrough](https://independentsonly.com/in/wellingbrough-northamptonshire) | 1 | painter and decorator (1) |
 | [Welton le Wold](https://independentsonly.com/in/welton-le-wold-northamptonshire) | 1 | tool or self-storage hire (1) |
 | [West Haddon](https://independentsonly.com/in/west-haddon-northamptonshire) | 20 | holiday lets (2); antiques shop (1); B&B (1); business consultant (1); café (1) |
@@ -384,7 +389,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Whittlebury, Towcester](https://independentsonly.com/in/whittlebury-towcester-northamptonshire) | 1 | estate agent (1) |
 | [Wicken](https://independentsonly.com/in/wicken-northamptonshire) | 3 | builder (1); estate agent (1); gardener or landscaper (1) |
 | [Wilbarston](https://independentsonly.com/in/wilbarston-northamptonshire) | 3 | carpenter or joiner (1); estate agent (1); tour or experience (1) |
-| [Wilby](https://independentsonly.com/in/wilby-northamptonshire) | 45 | mechanics (9); business consultants (4); design agencies (3); marketing agencies (3); sports and outdoor shops (3) |
+| [Wilby](https://independentsonly.com/in/wilby-northamptonshire) | 44 | mechanics (9); business consultants (4); design agencies (3); marketing agencies (3); sports and outdoor shops (3) |
 | [Willoughby on the Wolds](https://independentsonly.com/in/willoughby-on-the-wolds-northamptonshire) | 1 | photographer (1) |
 | [Winchester](https://independentsonly.com/in/winchester-northamptonshire) | 1 | dentist (1) |
 | [Wirral](https://independentsonly.com/in/wirral-northamptonshire) | 1 | restaurant (1) |
@@ -395,12 +400,10 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Woodford Halse](https://independentsonly.com/in/woodford-halse-northamptonshire) | 18 | beauty salons (2); clothes shops (2); event and wedding planners (2); mechanics (2); accountant (1) |
 | [Woodford Halse, Daventry](https://independentsonly.com/in/woodford-halse-daventry-northamptonshire) | 1 | gift shop (1) |
 | [Woodnewton](https://independentsonly.com/in/woodnewton-northamptonshire) | 2 | gardener or landscaper (1); plumber (1) |
-| [Wootton Fitzpaine](https://independentsonly.com/in/wootton-fitzpaine-northamptonshire) | 24 | accountants (3); financial advisers and mortgage brokers (3); beauty salons (2); gyms and fitness studios (2); IT and software companies (2) |
+| [Wootton Fitzpaine](https://independentsonly.com/in/wootton-fitzpaine-northamptonshire) | 22 | financial advisers and mortgage brokers (3); accountants (2); beauty salons (2); gyms and fitness studios (2); IT and software companies (2) |
 | [Wootton, Northampton](https://independentsonly.com/in/wootton-northampton-northamptonshire) | 1 | gym or fitness studio (1) |
 | [Yardley Gobion](https://independentsonly.com/in/yardley-gobion-northamptonshire) | 2 | cleaner (1); driving instructor (1) |
 | [Yardley Hastings](https://independentsonly.com/in/yardley-hastings-northamptonshire) | 2 | garden centre (1); surveyor or engineer (1) |
 | [Yarwell](https://independentsonly.com/in/yarwell-northamptonshire) | 1 | furniture or kitchen shop (1) |
 | [Yelvertoft](https://independentsonly.com/in/yelvertoft-northamptonshire) | 2 | hairdresser (1); marketing agency (1) |
 | [York](https://independentsonly.com/in/york-northamptonshire) | 2 | caterer (1); mechanic (1) |
-
-Figures: Independents Only (https://independentsonly.com/figures), CC BY 4.0. Contains business location data © Overture Maps Foundation (CDLA Permissive 2.0). Updated 21 November 2026.

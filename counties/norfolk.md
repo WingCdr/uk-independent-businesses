@@ -1,19 +1,27 @@
 # Independent businesses in Norfolk
 
-19,753 independent, owner-run businesses across 672 towns and villages in Norfolk, from [Independents Only](https://independentsonly.com/county/norfolk), the UK search engine that lists only independent businesses. No chains or franchises: every listing is checked against more than 21,000 chain and franchise brands, and nobody can pay to rank higher.
+19,047 independent, owner-run businesses across 668 towns and villages in Norfolk, from [Independents Only](https://independentsonly.com/county/norfolk), the UK search engine that lists only independent businesses. No chains or franchises: every listing is checked against more than 21,000 chain and franchise brands, and nobody can pay to rank higher.
 
-Browse them all: **[Norfolk on Independents Only](https://independentsonly.com/county/norfolk)**
+Browse them all: **[Norfolk on Independents Only](https://independentsonly.com/county/norfolk)** · Data: [`data/businesses/norfolk.csv`](../data/businesses/norfolk.csv)
 
 ## The most independent towns in Norfolk
 
-The Indie Index ranks each town by the share of its shops, cafés, pubs, restaurants, salons and places to stay that aren't chains. The rankings are updated every week, so they live on the site: **[the most independent towns in Norfolk](https://independentsonly.com/indie-index/region/norfolk)**. [How it's worked out](https://independentsonly.com/indie-index/method)
+From the [Indie Index](https://independentsonly.com/indie-index), the share of each town's shops, cafés, pubs, salons and places to stay that aren't chains:
+
+1. [Attleborough](https://independentsonly.com/indie-index/attleborough-norfolk): 91.2% independent (38 of 1,188 UK towns)
+2. [Harleston](https://independentsonly.com/indie-index/harleston-norfolk): 89.9% independent (63 of 1,188 UK towns)
+3. [Holt](https://independentsonly.com/indie-index/holt-norfolk): 89.2% independent (77 of 1,188 UK towns)
+4. [Wells-next-the-Sea](https://independentsonly.com/indie-index/wells-next-the-sea-norfolk): 87.2% independent (144 of 1,188 UK towns)
+5. [North Walsham](https://independentsonly.com/indie-index/north-walsham-norfolk): 85.8% independent (199 of 1,188 UK towns)
+
+[How it's worked out](https://independentsonly.com/indie-index/method)
 
 ## Every town, A to Z
 
 | Town | Independent businesses | Most common kinds |
 |---|---|---|
 | [A134, Thetford](https://independentsonly.com/in/a134-thetford-norfolk) | 1 | café (1) |
-| [Acle](https://independentsonly.com/in/acle-norfolk) | 33 | marketing agencies (3); computer and phone repairs (2); event and wedding planners (2); furniture and kitchen shops (2); pubs (2) |
+| [Acle](https://independentsonly.com/in/acle-norfolk) | 31 | marketing agencies (3); computer and phone repairs (2); event and wedding planners (2); furniture and kitchen shops (2); pubs (2) |
 | [Alburgh](https://independentsonly.com/in/alburgh-norfolk) | 2 | nursery or childminder (1); furniture or kitchen shop (1) |
 | [Alby Hill](https://independentsonly.com/in/alby-hill-norfolk) | 2 | nursery or childminder (1); marketing agency (1) |
 | [Aldborough](https://independentsonly.com/in/aldborough-norfolk) | 2 | antiques shop (1); estate agent (1) |
@@ -26,19 +34,18 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Arminghall](https://independentsonly.com/in/arminghall-norfolk) | 1 | surveyor or engineer (1) |
 | [Ascot](https://independentsonly.com/in/ascot-norfolk) | 1 | IT or software company (1) |
 | [Ashill](https://independentsonly.com/in/ashill-norfolk) | 4 | driving instructor (1); gym or fitness studio (1); florist (1); tool or self-storage hire (1) |
-| [Ashmanhaugh](https://independentsonly.com/in/ashmanhaugh-norfolk) | 1 | business consultant (1) |
 | [Ashwellthorpe](https://independentsonly.com/in/ashwellthorpe-norfolk) | 3 | financial adviser or mortgage broker (1); garden centre (1); surveyor or engineer (1) |
 | [Ashwicken](https://independentsonly.com/in/ashwicken-norfolk) | 1 | tutor (1) |
 | [Attleborogh](https://independentsonly.com/in/attleborogh-norfolk) | 1 | restaurant (1) |
-| [Attleborough](https://independentsonly.com/in/attleborough-norfolk) | 306 | business consultants (19); mechanics (19); builders (14); cafés (11); restaurants (11) |
+| [Attleborough](https://independentsonly.com/in/attleborough-norfolk) | 301 | business consultants (18); mechanics (18); builders (14); cafés (11); restaurants (11) |
 | [Attlebridge](https://independentsonly.com/in/attlebridge-norfolk) | 1 | carpenter or joiner (1) |
 | [Aylmerton](https://independentsonly.com/in/aylmerton-norfolk) | 1 | cleaner (1) |
-| [Aylsham](https://independentsonly.com/in/aylsham-norfolk) | 51 | holiday lets (4); business consultants (3); event and wedding planners (3); mechanics (3); pubs (3) |
+| [Aylsham](https://independentsonly.com/in/aylsham-norfolk) | 50 | holiday lets (4); event and wedding planners (3); mechanics (3); pubs (3); business consultants (2) |
 | [Bacton](https://independentsonly.com/in/bacton-norfolk) | 14 | holiday lets (3); animal rescue (1); B&B (1); electrician (1); florist (1) |
 | [Banham](https://independentsonly.com/in/banham-norfolk) | 15 | mechanics (4); tutors (2); B&B (1); brewery or winery (1); carpenter or joiner (1) |
 | [Banningham](https://independentsonly.com/in/banningham-norfolk) | 1 | architect (1) |
 | [Barcelona](https://independentsonly.com/in/barcelona-norfolk) | 1 | IT or software company (1) |
-| [Barford St John](https://independentsonly.com/in/barford-st-john-norfolk) | 5 | business consultant (1); car dealer (1); nursery or childminder (1); driving instructor (1); plumber (1) |
+| [Barford St John](https://independentsonly.com/in/barford-st-john-norfolk) | 5 | car dealer (1); nursery or childminder (1); driving instructor (1); electrician (1); plumber (1) |
 | [Barmouth](https://independentsonly.com/in/barmouth-norfolk) | 1 | clothes shop (1) |
 | [Barney](https://independentsonly.com/in/barney-norfolk) | 1 | garden centre (1) |
 | [Barnham Broom](https://independentsonly.com/in/barnham-broom-norfolk) | 2 | PR and communications agency (1); roofer (1) |
@@ -51,19 +58,18 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Beachamwell](https://independentsonly.com/in/beachamwell-norfolk) | 1 | architect (1) |
 | [Beacon Park](https://independentsonly.com/in/beacon-park-norfolk) | 13 | business consultants (4); builder (1); car dealer (1); computer or phone repair (1); estate agent (1) |
 | [Bedingham Green](https://independentsonly.com/in/bedingham-green-norfolk) | 1 | roofer (1) |
-| [Beeston Regis](https://independentsonly.com/in/beeston-regis-norfolk) | 5 | builder (1); business consultant (1); campsite (1); garden centre (1); hairdresser (1) |
+| [Beeston Regis](https://independentsonly.com/in/beeston-regis-norfolk) | 4 | builder (1); business consultant (1); campsite (1); garden centre (1) |
 | [Beeston St Lawrence](https://independentsonly.com/in/beeston-st-lawrence-norfolk) | 6 | architect (1); art gallery or art shop (1); carpenter or joiner (1); clothes shop (1); convenience store or newsagent (1) |
 | [Beetley](https://independentsonly.com/in/beetley-norfolk) | 5 | builder (1); car dealer (1); nursery or childminder (1); driving instructor (1); plumber (1) |
 | [Beighton](https://independentsonly.com/in/beighton-norfolk) | 1 | business consultant (1) |
 | [Belton](https://independentsonly.com/in/belton-norfolk) | 6 | business consultant (1); driving instructor (1); event or wedding planner (1); furniture or kitchen shop (1); gift shop (1) |
 | [Bergh Apton](https://independentsonly.com/in/bergh-apton-norfolk) | 5 | mechanics (2); electrician (1); gardener or landscaper (1); hardware shop (1) |
 | [Bessingham](https://independentsonly.com/in/bessingham-norfolk) | 1 | business consultant (1) |
-| [Besthorpe](https://independentsonly.com/in/besthorpe-norfolk) | 18 | mechanics (4); gyms and fitness studios (2); pet shops (2); brewery or winery (1); car dealer (1) |
+| [Besthorpe](https://independentsonly.com/in/besthorpe-norfolk) | 19 | mechanics (4); gyms and fitness studios (2); pet shops (2); brewery or winery (1); car dealer (1) |
 | [Beverley](https://independentsonly.com/in/beverley-norfolk) | 1 | gym or fitness studio (1) |
 | [Bexwell](https://independentsonly.com/in/bexwell-norfolk) | 1 | builder (1) |
 | [Billockby](https://independentsonly.com/in/billockby-norfolk) | 1 | driving instructor (1) |
 | [Binham](https://independentsonly.com/in/binham-norfolk) | 1 | IT or software company (1) |
-| [Bintree](https://independentsonly.com/in/bintree-norfolk) | 1 | window and door specialist (1) |
 | [Birmingham](https://independentsonly.com/in/birmingham-norfolk) | 1 | business consultant (1) |
 | [Blackborough End](https://independentsonly.com/in/blackborough-end-norfolk) | 3 | business consultant (1); riding school or livery (1); tool or self-storage hire (1) |
 | [Blakeney](https://independentsonly.com/in/blakeney-norfolk) | 5 | builder (1); business consultant (1); deli (1); hotel (1); plumber (1) |
@@ -81,14 +87,14 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Bradfield St George](https://independentsonly.com/in/bradfield-st-george-norfolk) | 1 | toy shop (1) |
 | [Bradwell](https://independentsonly.com/in/bradwell-norfolk) | 1 | hotel (1) |
 | [Bradwell, Great Yarmouth](https://independentsonly.com/in/bradwell-great-yarmouth-norfolk) | 1 | design agency (1) |
-| [Bradwell-on-Sea](https://independentsonly.com/in/bradwell-on-sea-norfolk) | 22 | business consultants (2); convenience stores and newsagents (2); pet shops (2); plumbers (2); antiques shop (1) |
+| [Bradwell-on-Sea](https://independentsonly.com/in/bradwell-on-sea-norfolk) | 21 | business consultants (2); pet shops (2); plumbers (2); antiques shop (1); art gallery or art shop (1) |
 | [Bramerton](https://independentsonly.com/in/bramerton-norfolk) | 2 | business consultant (1); nursery or childminder (1) |
 | [Brampton](https://independentsonly.com/in/brampton-norfolk) | 2 | mechanic (1); tutor (1) |
 | [Brancaster](https://independentsonly.com/in/brancaster-norfolk) | 2 | architect (1); business consultant (1) |
 | [Brancaster Staithe](https://independentsonly.com/in/brancaster-staithe-norfolk) | 1 | pub (1) |
 | [Brandon Parva](https://independentsonly.com/in/brandon-parva-norfolk) | 1 | gardener or landscaper (1) |
 | [Breckles](https://independentsonly.com/in/breckles-norfolk) | 1 | business consultant (1) |
-| [Bressingham](https://independentsonly.com/in/bressingham-norfolk) | 17 | mechanics (3); garden centres (2); pubs (2); architect (1); B&B (1) |
+| [Bressingham](https://independentsonly.com/in/bressingham-norfolk) | 16 | garden centres (2); mechanics (2); pubs (2); architect (1); B&B (1) |
 | [Bressingham Diss Norfolk](https://independentsonly.com/in/bressingham-diss-norfolk-norfolk) | 1 | solicitor (1) |
 | [Bressingham, Diss](https://independentsonly.com/in/bressingham-diss-norfolk) | 1 | B&B (1) |
 | [Bridgham](https://independentsonly.com/in/bridgham-norfolk) | 1 | marketing agency (1) |
@@ -96,28 +102,28 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Briston](https://independentsonly.com/in/briston-norfolk) | 9 | business consultant (1); carpenter or joiner (1); cleaner (1); design agency (1); event or wedding planner (1) |
 | [Broadland](https://independentsonly.com/in/broadland-norfolk) | 1 | marketing agency (1) |
 | [Brockdish](https://independentsonly.com/in/brockdish-norfolk) | 3 | B&B (1); carpenter or joiner (1); video or audio production company (1) |
-| [Brooke](https://independentsonly.com/in/brooke-norfolk) | 19 | mechanics (3); butchers (2); printers (2); art gallery or art shop (1); builder (1) |
+| [Brooke](https://independentsonly.com/in/brooke-norfolk) | 18 | mechanics (3); butchers (2); printers (2); art gallery or art shop (1); builder (1) |
 | [Brookville](https://independentsonly.com/in/brookville-norfolk) | 1 | business consultant (1) |
 | [Broom](https://independentsonly.com/in/broom-norfolk) | 2 | caterer (1); florist (1) |
 | [Browston Green](https://independentsonly.com/in/browston-green-norfolk) | 1 | gardener or landscaper (1) |
-| [Brundall](https://independentsonly.com/in/brundall-norfolk) | 18 | mechanics (3); business consultants (2); riding schools and liveries (2); restaurants (2); computer or phone repair (1) |
-| [Bungay](https://independentsonly.com/in/bungay-norfolk) | 89 | builders (7); mechanics (7); beauty salons (6); cafés (6); gyms and fitness studios (6) |
+| [Brundall](https://independentsonly.com/in/brundall-norfolk) | 16 | riding schools and liveries (2); mechanics (2); restaurants (2); business consultant (1); computer or phone repair (1) |
+| [Bungay](https://independentsonly.com/in/bungay-norfolk) | 85 | mechanics (7); beauty salons (6); builders (6); cafés (6); gyms and fitness studios (5) |
 | [Bunwell](https://independentsonly.com/in/bunwell-norfolk) | 1 | marketing agency (1) |
 | [Burgh Castle](https://independentsonly.com/in/burgh-castle-norfolk) | 2 | campsite (1); hotel (1) |
 | [Burgh next Aylsham](https://independentsonly.com/in/burgh-next-aylsham-norfolk) | 1 | builder (1) |
 | [Burgh St Peter](https://independentsonly.com/in/burgh-st-peter-norfolk) | 2 | campsite (1); carpenter or joiner (1) |
-| [Burnham Deepdale](https://independentsonly.com/in/burnham-deepdale-norfolk) | 4 | clothes shops (2); café (1); convenience store or newsagent (1) |
+| [Burnham Deepdale](https://independentsonly.com/in/burnham-deepdale-norfolk) | 4 | clothes shops (2); café (1); mechanic (1) |
 | [Burnham Market](https://independentsonly.com/in/burnham-market-norfolk) | 23 | clothes shops (3); campsites (2); hotels (2); pubs (2); antiques shop (1) |
-| [Burnham Thorpe](https://independentsonly.com/in/burnham-thorpe-norfolk) | 2 | brewery or winery (1); pub (1) |
+| [Burnham Thorpe](https://independentsonly.com/in/burnham-thorpe-norfolk) | 1 | brewery or winery (1) |
 | [Burston](https://independentsonly.com/in/burston-norfolk) | 3 | pet shops (2); recruitment or HR firm (1) |
-| [Buxton](https://independentsonly.com/in/buxton-norfolk) | 5 | car dealer (1); computer or phone repair (1); gardener or landscaper (1); plumber (1); pub (1) |
+| [Buxton](https://independentsonly.com/in/buxton-norfolk) | 5 | car dealer (1); gardener or landscaper (1); IT or software company (1); plumber (1); pub (1) |
 | [Caister on Sea](https://independentsonly.com/in/caister-on-sea-norfolk) | 3 | builder (1); event or wedding planner (1); music shop (1) |
-| [Caister St Edmund](https://independentsonly.com/in/caister-st-edmund-norfolk) | 2 | furniture or kitchen shop (1); gardener or landscaper (1) |
+| [Caister St Edmund](https://independentsonly.com/in/caister-st-edmund-norfolk) | 1 | gardener or landscaper (1) |
 | [Caister-on-Sea](https://independentsonly.com/in/caister-on-sea-norfolk) | 22 | cleaners (2); hotels (2); takeaways (2); barber (1); beauty salon (1) |
 | [Caistor on Sea](https://independentsonly.com/in/caistor-on-sea-norfolk) | 1 | physiotherapist (1) |
 | [California](https://independentsonly.com/in/california-norfolk) | 1 | holiday let (1) |
 | [Calthorpe](https://independentsonly.com/in/calthorpe-norfolk) | 1 | builder (1) |
-| [Cambridge](https://independentsonly.com/in/cambridge-norfolk) | 2 | car dealer (1); travel agent (1) |
+| [Cambridge](https://independentsonly.com/in/cambridge-norfolk) | 1 | mechanic (1) |
 | [Cambridgeshire](https://independentsonly.com/in/cambridgeshire-norfolk) | 1 | carpenter or joiner (1) |
 | [Cantley](https://independentsonly.com/in/cantley-norfolk) | 2 | computer or phone repair (1); physiotherapist (1) |
 | [Carbrooke](https://independentsonly.com/in/carbrooke-norfolk) | 2 | builder (1); therapist or counsellor (1) |
@@ -140,7 +146,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Colkirk](https://independentsonly.com/in/colkirk-norfolk) | 2 | architect (1); bakery (1) |
 | [Colney](https://independentsonly.com/in/colney-norfolk) | 2 | design agency (1); PR and communications agency (1) |
 | [Coltishall](https://independentsonly.com/in/coltishall-norfolk) | 17 | hairdressers (2); hotels (2); mechanics (2); café (1); caterer (1) |
-| [Coltishall Airfield](https://independentsonly.com/in/coltishall-airfield-norfolk) | 2 | estate agent (1); handyman (1) |
+| [Coltishall Airfield](https://independentsonly.com/in/coltishall-airfield-norfolk) | 2 | handymen (2) |
 | [Colton](https://independentsonly.com/in/colton-norfolk) | 1 | plumber (1) |
 | [Congham](https://independentsonly.com/in/congham-norfolk) | 4 | architect (1); B&B (1); furniture or kitchen shop (1); security and alarm firm (1) |
 | [Corpusty](https://independentsonly.com/in/corpusty-norfolk) | 1 | furniture or kitchen shop (1) |
@@ -148,40 +154,40 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Coulton](https://independentsonly.com/in/coulton-norfolk) | 3 | driving instructor (1); gardener or landscaper (1); hotel (1) |
 | [Coventry](https://independentsonly.com/in/coventry-norfolk) | 1 | electrician (1) |
 | [Coxford](https://independentsonly.com/in/coxford-norfolk) | 1 | beauty salon (1) |
-| [Cranworth](https://independentsonly.com/in/cranworth-norfolk) | 3 | builder (1); holiday let (1); pet shop (1) |
+| [Cranworth](https://independentsonly.com/in/cranworth-norfolk) | 3 | builder (1); riding school or livery (1); pet shop (1) |
 | [Crimplesham](https://independentsonly.com/in/crimplesham-norfolk) | 2 | gardener or landscaper (1); pet shop (1) |
 | [Cringleford](https://independentsonly.com/in/cringleford-norfolk) | 2 | cleaner (1); recruitment or HR firm (1) |
-| [Cromer](https://independentsonly.com/in/cromer-norfolk) | 349 | cafés (36); restaurants (30); holiday lets (23); hotels (22); campsites (14) |
+| [Cromer](https://independentsonly.com/in/cromer-norfolk) | 338 | cafés (35); restaurants (29); holiday lets (22); hotels (19); beauty salons (13) |
 | [Crostwick](https://independentsonly.com/in/crostwick-norfolk) | 1 | estate agent (1) |
-| [Croxton](https://independentsonly.com/in/croxton-norfolk) | 2 | furniture or kitchen shop (1); toy shop (1) |
+| [Croxton](https://independentsonly.com/in/croxton-norfolk) | 1 | furniture or kitchen shop (1) |
 | [Croydon](https://independentsonly.com/in/croydon-norfolk) | 1 | beauty salon (1) |
 | [Denton](https://independentsonly.com/in/denton-norfolk) | 1 | pet shop (1) |
 | [Denver](https://independentsonly.com/in/denver-norfolk) | 1 | printer (1) |
 | [Denver, Downham Market](https://independentsonly.com/in/denver-downham-market-norfolk) | 1 | beauty salon (1) |
-| [Deopham](https://independentsonly.com/in/deopham-norfolk) | 2 | computer or phone repair (1); restaurant (1) |
-| [Dereham](https://independentsonly.com/in/dereham-norfolk) | 575 | beauty salons (50); mechanics (32); business consultants (26); hairdressers (25); restaurants (20) |
+| [Deopham](https://independentsonly.com/in/deopham-norfolk) | 2 | IT or software company (1); restaurant (1) |
+| [Dereham](https://independentsonly.com/in/dereham-norfolk) | 563 | beauty salons (47); mechanics (31); hairdressers (25); business consultants (21); restaurants (20) |
 | [Derehan](https://independentsonly.com/in/derehan-norfolk) | 1 | tutor (1) |
 | [Dersingham](https://independentsonly.com/in/dersingham-norfolk) | 15 | estate agents (3); therapists and counsellors (2); architect (1); art gallery or art shop (1); builder (1) |
 | [Dickleburgh](https://independentsonly.com/in/dickleburgh-norfolk) | 1 | clothes shop (1) |
-| [Diss](https://independentsonly.com/in/diss-norfolk) | 533 | mechanics (31); beauty salons (28); pubs (22); hairdressers (20); restaurants (18) |
+| [Diss](https://independentsonly.com/in/diss-norfolk) | 523 | mechanics (30); beauty salons (27); pubs (22); hairdressers (19); furniture and kitchen shops (17) |
 | [Ditchingham](https://independentsonly.com/in/ditchingham-norfolk) | 4 | bar (1); business consultant (1); marketing agency (1); pet shop (1) |
-| [Docking](https://independentsonly.com/in/docking-norfolk) | 5 | builder (1); cleaner (1); gardener or landscaper (1); IT or software company (1); jeweller (1) |
+| [Docking](https://independentsonly.com/in/docking-norfolk) | 4 | builder (1); cleaner (1); gardener or landscaper (1); IT or software company (1) |
 | [Douglas](https://independentsonly.com/in/douglas-norfolk) | 1 | solicitor (1) |
-| [Downham Market](https://independentsonly.com/in/downham-market-norfolk) | 316 | mechanics (25); beauty salons (22); restaurants (15); hairdressers (14); business consultants (11) |
+| [Downham Market](https://independentsonly.com/in/downham-market-norfolk) | 300 | mechanics (24); beauty salons (21); hairdressers (14); restaurants (12); business consultants (10) |
 | [Drayton](https://independentsonly.com/in/drayton-norfolk) | 2 | financial adviser or mortgage broker (1); printer (1) |
 | [Drayton St Leonard](https://independentsonly.com/in/drayton-st-leonard-norfolk) | 17 | gyms and fitness studios (3); plumbers (2); accountant (1); bar (1); beauty salon (1) |
 | [Dunston](https://independentsonly.com/in/dunston-norfolk) | 2 | gym or fitness studio (1); hotel (1) |
 | [Earsham](https://independentsonly.com/in/earsham-norfolk) | 5 | galleries and art shops (2); caterer (1); ice cream parlour (1); printer (1) |
 | [East Carleton](https://independentsonly.com/in/east-carleton-norfolk) | 2 | gardener or landscaper (1); pet shop (1) |
-| [East Dereham](https://independentsonly.com/in/east-dereham-norfolk) | 89 | mechanics (8); builders (5); business consultants (5); beauty salons (4); furniture and kitchen shops (4) |
+| [East Dereham](https://independentsonly.com/in/east-dereham-norfolk) | 86 | mechanics (8); builders (5); business consultants (5); beauty salons (4); furniture and kitchen shops (4) |
 | [East Harling](https://independentsonly.com/in/east-harling-norfolk) | 12 | beauty salon (1); B&B (1); builder (1); business consultant (1); butcher (1) |
-| [East Lexham](https://independentsonly.com/in/east-lexham-norfolk) | 4 | caterer (1); gardener or landscaper (1); insurance broker (1); marketing agency (1) |
+| [East Lexham](https://independentsonly.com/in/east-lexham-norfolk) | 4 | caterer (1); gardener or landscaper (1); insurance broker (1); printer (1) |
 | [East Runton](https://independentsonly.com/in/east-runton-norfolk) | 3 | bar (1); beauty salon (1); campsite (1) |
 | [East Ruston](https://independentsonly.com/in/east-ruston-norfolk) | 3 | business consultant (1); holiday let (1); PR and communications agency (1) |
-| [East Tuddenham](https://independentsonly.com/in/east-tuddenham-norfolk) | 2 | business consultant (1); mechanic (1) |
+| [East Tuddenham](https://independentsonly.com/in/east-tuddenham-norfolk) | 1 | business consultant (1) |
 | [East Winch](https://independentsonly.com/in/east-winch-norfolk) | 1 | locksmith (1) |
 | [East Wretham](https://independentsonly.com/in/east-wretham-norfolk) | 2 | pet shops (2) |
-| [Easton on the Hill](https://independentsonly.com/in/easton-on-the-hill-norfolk) | 2 | car dealer (1); skip hire or rubbish clearance (1) |
+| [Easton on the Hill](https://independentsonly.com/in/easton-on-the-hill-norfolk) | 1 | car dealer (1) |
 | [Eaton](https://independentsonly.com/in/eaton-norfolk) | 1 | surveyor or engineer (1) |
 | [Eccles](https://independentsonly.com/in/eccles-norfolk) | 1 | holiday let (1) |
 | [Eccles on Sea](https://independentsonly.com/in/eccles-on-sea-norfolk) | 1 | builder (1) |
@@ -195,14 +201,13 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Erpingham](https://independentsonly.com/in/erpingham-norfolk) | 25 | holiday lets (3); restaurants (3); B&Bs (2); business consultants (2); campsites (2) |
 | [Etling Green](https://independentsonly.com/in/etling-green-norfolk) | 3 | business consultants (2); cleaner (1) |
 | [Euston](https://independentsonly.com/in/euston-norfolk) | 1 | pet shop (1) |
-| [Fakenham](https://independentsonly.com/in/fakenham-norfolk) | 410 | mechanics (24); beauty salons (22); holiday lets (16); builders (13); hairdressers (12) |
-| [Fakenham Norfolk](https://independentsonly.com/in/fakenham-norfolk-norfolk) | 1 | pet shop (1) |
+| [Fakenham](https://independentsonly.com/in/fakenham-norfolk) | 401 | mechanics (24); beauty salons (21); holiday lets (16); builders (12); hairdressers (12) |
+| [Fakenham Norfolk](https://independentsonly.com/in/fakenham-norfolk-norfolk) | 1 | carpenter or joiner (1) |
 | [Faversham](https://independentsonly.com/in/faversham-norfolk) | 2 | computer or phone repair (1); therapist or counsellor (1) |
 | [Felmingham](https://independentsonly.com/in/felmingham-norfolk) | 1 | interior designer (1) |
 | [Felthorpe](https://independentsonly.com/in/felthorpe-norfolk) | 5 | mechanics (2); builder (1); business consultant (1); financial adviser or mortgage broker (1) |
 | [Feltwell](https://independentsonly.com/in/feltwell-norfolk) | 13 | plumbers (2); bar (1); beauty salon (1); builder (1); business consultant (1) |
 | [Fersfield](https://independentsonly.com/in/fersfield-norfolk) | 1 | marketing agency (1) |
-| [Filby](https://independentsonly.com/in/filby-norfolk) | 1 | nursery or childminder (1) |
 | [Flordon](https://independentsonly.com/in/flordon-norfolk) | 2 | florist (1); gardener or landscaper (1) |
 | [Forncett St Mary](https://independentsonly.com/in/forncett-st-mary-norfolk) | 2 | hotel (1); mechanic (1) |
 | [Forncett St Peter](https://independentsonly.com/in/forncett-st-peter-norfolk) | 3 | business consultant (1); estate agent (1); plumber (1) |
@@ -233,7 +238,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Great Bircham](https://independentsonly.com/in/great-bircham-norfolk) | 1 | B&B (1) |
 | [Great Cressingham](https://independentsonly.com/in/great-cressingham-norfolk) | 3 | hotel (1); pet shop (1); therapist or counsellor (1) |
 | [Great Dunham](https://independentsonly.com/in/great-dunham-norfolk) | 2 | business consultant (1); deli (1) |
-| [Great Ellingham](https://independentsonly.com/in/great-ellingham-norfolk) | 11 | builders (2); business consultant (1); nursery or childminder (1); design agency (1); driving instructor (1) |
+| [Great Ellingham](https://independentsonly.com/in/great-ellingham-norfolk) | 11 | builders (2); nursery or childminder (1); design agency (1); driving instructor (1); electrician (1) |
 | [Great Fransham](https://independentsonly.com/in/great-fransham-norfolk) | 1 | tutor (1) |
 | [Great Hardwick](https://independentsonly.com/in/great-hardwick-norfolk) | 2 | florist (1); photographer (1) |
 | [Great Hockham](https://independentsonly.com/in/great-hockham-norfolk) | 4 | computer or phone repair (1); garden centre (1); mechanic (1); pest control (1) |
@@ -244,7 +249,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Great Snoring](https://independentsonly.com/in/great-snoring-norfolk) | 2 | business consultant (1); gardener or landscaper (1) |
 | [Great Walsingham](https://independentsonly.com/in/great-walsingham-norfolk) | 1 | travel agent (1) |
 | [Great Witchingham](https://independentsonly.com/in/great-witchingham-norfolk) | 2 | bakery (1); furniture or kitchen shop (1) |
-| [Great Yarmouth](https://independentsonly.com/in/great-yarmouth-norfolk) | 1,927 | restaurants (126); beauty salons (113); mechanics (90); hotels (88); cafés (80) |
+| [Great Yarmouth](https://independentsonly.com/in/great-yarmouth-norfolk) | 1,881 | restaurants (121); beauty salons (109); mechanics (92); hotels (83); cafés (79) |
 | [Great Yarmouth Norfolk](https://independentsonly.com/in/great-yarmouth-norfolk-norfolk) | 1 | plumber (1) |
 | [Gresham](https://independentsonly.com/in/gresham-norfolk) | 1 | nursery or childminder (1) |
 | [Gressenhall](https://independentsonly.com/in/gressenhall-norfolk) | 2 | florist (1); marketing agency (1) |
@@ -268,21 +273,21 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Hardingham](https://independentsonly.com/in/hardingham-norfolk) | 2 | chimney sweep (1); holiday let (1) |
 | [Hardwick](https://independentsonly.com/in/hardwick-norfolk) | 1 | hotel (1) |
 | [Hargham](https://independentsonly.com/in/hargham-norfolk) | 1 | florist (1) |
-| [Harleston](https://independentsonly.com/in/harleston-norfolk) | 181 | restaurants (12); cafés (11); beauty salons (9); business consultants (8); hairdressers (8) |
+| [Harleston](https://independentsonly.com/in/harleston-norfolk) | 177 | restaurants (12); cafés (11); beauty salons (9); hairdressers (8); business consultants (7) |
 | [Harling Road](https://independentsonly.com/in/harling-road-norfolk) | 11 | mechanics (2); brewery or winery (1); electrician (1); riding school or livery (1); furniture or kitchen shop (1) |
 | [Harpley](https://independentsonly.com/in/harpley-norfolk) | 3 | surveyors and engineers (2); driving instructor (1) |
-| [Heacham](https://independentsonly.com/in/heacham-norfolk) | 15 | business consultants (3); gardeners and landscapers (2); mechanics (2); architect (1); clothes shop (1) |
+| [Heacham](https://independentsonly.com/in/heacham-norfolk) | 14 | business consultants (3); gardeners and landscapers (2); mechanics (2); architect (1); clothes shop (1) |
 | [Heckingham](https://independentsonly.com/in/heckingham-norfolk) | 2 | carpenter or joiner (1); design agency (1) |
 | [Heckmondwike](https://independentsonly.com/in/heckmondwike-norfolk) | 1 | taxi or minicab (1) |
 | [Hedenham](https://independentsonly.com/in/hedenham-norfolk) | 1 | nursery or childminder (1) |
 | [Helhoughton](https://independentsonly.com/in/helhoughton-norfolk) | 1 | therapist or counsellor (1) |
-| [Hellesdon](https://independentsonly.com/in/hellesdon-norfolk) | 40 | mechanics (10); business consultants (4); marketing agencies (4); IT and software companies (3); financial advisers and mortgage brokers (2) |
-| [Hempnall](https://independentsonly.com/in/hempnall-norfolk) | 16 | garden centres (2); pet shops (2); antiques shop (1); architect (1); bar (1) |
+| [Hellesdon](https://independentsonly.com/in/hellesdon-norfolk) | 38 | mechanics (10); business consultants (4); marketing agencies (4); IT and software companies (3); financial advisers and mortgage brokers (2) |
+| [Hempnall](https://independentsonly.com/in/hempnall-norfolk) | 15 | garden centres (2); pet shops (2); antiques shop (1); architect (1); bar (1) |
 | [Hempton](https://independentsonly.com/in/hempton-norfolk) | 4 | bakery (1); B&B (1); financial adviser or mortgage broker (1); takeaway (1) |
-| [Hemsby](https://independentsonly.com/in/hemsby-norfolk) | 23 | campsites (4); hotels (4); beauty salon (1); B&B (1); business consultant (1) |
-| [Hethel](https://independentsonly.com/in/hethel-norfolk) | 15 | builders (2); riding schools and liveries (2); pubs (2); business consultant (1); café (1) |
-| [Hethersett](https://independentsonly.com/in/hethersett-norfolk) | 29 | surveyors and engineers (3); builders (2); business consultants (2); financial advisers and mortgage brokers (2); funeral directors (2) |
-| [Hevingham](https://independentsonly.com/in/hevingham-norfolk) | 7 | art gallery or art shop (1); business consultant (1); car dealer (1); clothes shop (1); convenience store or newsagent (1) |
+| [Hemsby](https://independentsonly.com/in/hemsby-norfolk) | 19 | campsites (3); hotels (2); beauty salon (1); B&B (1); business consultant (1) |
+| [Hethel](https://independentsonly.com/in/hethel-norfolk) | 13 | builders (2); riding schools and liveries (2); pubs (2); business consultant (1); campsite (1) |
+| [Hethersett](https://independentsonly.com/in/hethersett-norfolk) | 29 | surveyors and engineers (3); builders (2); financial advisers and mortgage brokers (2); funeral directors (2); marketing agencies (2) |
+| [Hevingham](https://independentsonly.com/in/hevingham-norfolk) | 6 | car dealer (1); carpenter or joiner (1); clothes shop (1); convenience store or newsagent (1); gardener or landscaper (1) |
 | [Heydon](https://independentsonly.com/in/heydon-norfolk) | 3 | antiques shop (1); driving instructor (1); pub (1) |
 | [Heywood](https://independentsonly.com/in/heywood-norfolk) | 1 | IT or software company (1) |
 | [Hickling](https://independentsonly.com/in/hickling-norfolk) | 3 | animal rescue (1); holiday let (1); mechanic (1) |
@@ -298,7 +303,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Hockwold](https://independentsonly.com/in/hockwold-norfolk) | 1 | pet shop (1) |
 | [Hockwold cum Wilton](https://independentsonly.com/in/hockwold-cum-wilton-norfolk) | 6 | business consultant (1); nursery or childminder (1); gym or fitness studio (1); pest control (1); pub (1) |
 | [Holme Hale](https://independentsonly.com/in/holme-hale-norfolk) | 2 | art gallery or art shop (1); furniture or kitchen shop (1) |
-| [Holt](https://independentsonly.com/in/holt-norfolk) | 336 | holiday lets (31); hotels (23); clothes shops (22); galleries and art shops (14); beauty salons (13) |
+| [Holt](https://independentsonly.com/in/holt-norfolk) | 331 | holiday lets (29); hotels (23); clothes shops (22); galleries and art shops (14); beauty salons (13) |
 | [Honing](https://independentsonly.com/in/honing-norfolk) | 2 | electrician (1); physiotherapist (1) |
 | [Honingham](https://independentsonly.com/in/honingham-norfolk) | 1 | beauty salon (1) |
 | [Hopton on Sea](https://independentsonly.com/in/hopton-on-sea-norfolk) | 2 | driving instructor (1); electrician (1) |
@@ -310,23 +315,23 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Houghton St Giles](https://independentsonly.com/in/houghton-st-giles-norfolk) | 1 | gardener or landscaper (1) |
 | [Hoveton](https://independentsonly.com/in/hoveton-norfolk) | 34 | galleries and art shops (5); mechanics (4); clothes shops (2); financial advisers and mortgage brokers (2); gardeners and landscapers (2) |
 | [Hull](https://independentsonly.com/in/hull-norfolk) | 1 | mechanic (1) |
-| [Hunstanton](https://independentsonly.com/in/hunstanton-norfolk) | 217 | cafés (16); holiday lets (16); B&Bs (15); hotels (15); bars (10) |
+| [Hunstanton](https://independentsonly.com/in/hunstanton-norfolk) | 211 | cafés (15); holiday lets (15); B&Bs (14); hotels (14); beauty salons (10) |
 | [Hunworth](https://independentsonly.com/in/hunworth-norfolk) | 1 | business consultant (1) |
 | [Ingham](https://independentsonly.com/in/ingham-norfolk) | 4 | business consultant (1); garden centre (1); pet shop (1); roofer (1) |
 | [Ingoldisthorpe](https://independentsonly.com/in/ingoldisthorpe-norfolk) | 3 | business consultant (1); electronics or TV shop (1); gardener or landscaper (1) |
-| [Ipswich](https://independentsonly.com/in/ipswich-norfolk) | 4 | builder (1); furniture or kitchen shop (1); tailor (1); window and door specialist (1) |
+| [Ipswich](https://independentsonly.com/in/ipswich-norfolk) | 3 | builder (1); furniture or kitchen shop (1); tailor (1) |
 | [Irstead](https://independentsonly.com/in/irstead-norfolk) | 1 | driving instructor (1) |
 | [Itteringham](https://independentsonly.com/in/itteringham-norfolk) | 1 | art gallery or art shop (1) |
 | [Kelling](https://independentsonly.com/in/kelling-norfolk) | 1 | architect (1) |
-| [Kenninghall](https://independentsonly.com/in/kenninghall-norfolk) | 6 | art gallery or art shop (1); beauty salon (1); cleaner (1); design agency (1); gardener or landscaper (1) |
+| [Kenninghall](https://independentsonly.com/in/kenninghall-norfolk) | 6 | art gallery or art shop (1); cleaner (1); design agency (1); gardener or landscaper (1); hairdresser (1) |
 | [Kettering](https://independentsonly.com/in/kettering-norfolk) | 1 | art gallery or art shop (1) |
 | [Ketteringham](https://independentsonly.com/in/ketteringham-norfolk) | 4 | financial advisers and mortgage brokers (2); café (1); nursery or childminder (1) |
 | [Kilbirnie](https://independentsonly.com/in/kilbirnie-norfolk) | 1 | pest control (1) |
 | [Kilverstone](https://independentsonly.com/in/kilverstone-norfolk) | 2 | accountant (1); business consultant (1) |
-| [King's Lynn](https://independentsonly.com/in/kings-lynn-norfolk) | 1,780 | beauty salons (98); mechanics (95); restaurants (66); pubs (63); builders (61) |
+| [King's Lynn](https://independentsonly.com/in/kings-lynn-norfolk) | 1,727 | mechanics (94); beauty salons (93); restaurants (65); builders (60); pubs (59) |
 | [King's Lynn and West Norfolk](https://independentsonly.com/in/kings-lynn-and-west-norfolk-norfolk) | 9 | B&B (1); car dealer (1); riding school or livery (1); event or wedding planner (1); gym or fitness studio (1) |
-| [Kings Lynn](https://independentsonly.com/in/kings-lynn-norfolk) | 52 | beauty salons (4); clothes shops (3); tutors (3); architects (2); builders (2) |
-| [King’S Lynn](https://independentsonly.com/in/king-s-lynn-norfolk) | 1 | PR and communications agency (1) |
+| [Kings Lynn](https://independentsonly.com/in/kings-lynn-norfolk) | 51 | beauty salons (4); cleaners (3); clothes shops (3); tutors (3); architects (2) |
+| [King’S Lynn](https://independentsonly.com/in/kings-lynn-norfolk) | 1 | PR and communications agency (1) |
 | [Kirby Bedon](https://independentsonly.com/in/kirby-bedon-norfolk) | 3 | B&B (1); estate agent (1); garden centre (1) |
 | [Kirby Cane](https://independentsonly.com/in/kirby-cane-norfolk) | 2 | B&B (1); builder (1) |
 | [Kirstead Green](https://independentsonly.com/in/kirstead-green-norfolk) | 1 | garden centre (1) |
@@ -335,7 +340,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Larling](https://independentsonly.com/in/larling-norfolk) | 1 | upholsterer (1) |
 | [Leek](https://independentsonly.com/in/leek-norfolk) | 1 | art gallery or art shop (1) |
 | [Leicester](https://independentsonly.com/in/leicester-norfolk) | 1 | roofer (1) |
-| [Lenwade](https://independentsonly.com/in/lenwade-norfolk) | 16 | mechanics (3); business consultants (2); B&B (1); builder (1); café (1) |
+| [Lenwade](https://independentsonly.com/in/lenwade-norfolk) | 14 | mechanics (2); B&B (1); builder (1); business consultant (1); café (1) |
 | [Lessingham](https://independentsonly.com/in/lessingham-norfolk) | 3 | holiday lets (2); hotel (1) |
 | [Letheringsett](https://independentsonly.com/in/letheringsett-norfolk) | 1 | accountant (1) |
 | [Lichfield](https://independentsonly.com/in/lichfield-norfolk) | 1 | skip hire or rubbish clearance (1) |
@@ -346,7 +351,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Little Cressingham](https://independentsonly.com/in/little-cressingham-norfolk) | 1 | carpenter or joiner (1) |
 | [Little Dunham](https://independentsonly.com/in/little-dunham-norfolk) | 1 | gardener or landscaper (1) |
 | [Little Ellingham](https://independentsonly.com/in/little-ellingham-norfolk) | 1 | financial adviser or mortgage broker (1) |
-| [Little Fransham](https://independentsonly.com/in/little-fransham-norfolk) | 2 | mechanic (1); pub (1) |
+| [Little Fransham](https://independentsonly.com/in/little-fransham-norfolk) | 1 | mechanic (1) |
 | [Little Massingham](https://independentsonly.com/in/little-massingham-norfolk) | 2 | beauty salon (1); event or wedding planner (1) |
 | [Little Melton](https://independentsonly.com/in/little-melton-norfolk) | 17 | event and wedding planners (2); financial advisers and mortgage brokers (2); animal rescue (1); business consultant (1); butcher (1) |
 | [Little Plumstead](https://independentsonly.com/in/little-plumstead-norfolk) | 3 | business consultant (1); event or wedding planner (1); financial adviser or mortgage broker (1) |
@@ -356,14 +361,14 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Loanhead](https://independentsonly.com/in/loanhead-norfolk) | 1 | mechanic (1) |
 | [Loddon](https://independentsonly.com/in/loddon-norfolk) | 18 | mechanics (3); architect (1); builder (1); campsite (1); nursery or childminder (1) |
 | [Long Stratton](https://independentsonly.com/in/long-stratton-norfolk) | 36 | builders (4); gardeners and landscapers (3); computer and phone repairs (2); electricians (2); estate agents (2) |
-| [Ludham](https://independentsonly.com/in/ludham-norfolk) | 14 | holiday lets (3); business consultant (1); campsite (1); car dealer (1); design agency (1) |
+| [Ludham](https://independentsonly.com/in/ludham-norfolk) | 13 | holiday lets (3); campsite (1); car dealer (1); carpenter or joiner (1); design agency (1) |
 | [Ludham Bridge](https://independentsonly.com/in/ludham-bridge-norfolk) | 1 | photographer (1) |
 | [Lynford](https://independentsonly.com/in/lynford-norfolk) | 1 | hotel (1) |
 | [Lyng](https://independentsonly.com/in/lyng-norfolk) | 1 | business consultant (1) |
 | [Magdalen](https://independentsonly.com/in/magdalen-norfolk) | 2 | B&B (1); clothes shop (1) |
 | [Marham](https://independentsonly.com/in/marham-norfolk) | 3 | nursery or childminder (1); clothes shop (1); hairdresser (1) |
 | [Marlingford](https://independentsonly.com/in/marlingford-norfolk) | 1 | window and door specialist (1) |
-| [Marsham](https://independentsonly.com/in/marsham-norfolk) | 4 | art gallery or art shop (1); business consultant (1); holiday let (1); pet shop (1) |
+| [Marsham](https://independentsonly.com/in/marsham-norfolk) | 3 | art gallery or art shop (1); handyman (1); pet shop (1) |
 | [Marshland Smeeth](https://independentsonly.com/in/marshland-smeeth-norfolk) | 1 | bar (1) |
 | [Marshland St James](https://independentsonly.com/in/marshland-st-james-norfolk) | 1 | marketing agency (1) |
 | [Martham](https://independentsonly.com/in/martham-norfolk) | 19 | restaurants (3); business consultants (2); campsites (2); butcher (1); caterer (1) |
@@ -372,7 +377,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Mattishall, Dereham](https://independentsonly.com/in/mattishall-dereham-norfolk) | 2 | estate agent (1); maker or artist (1) |
 | [Mautby](https://independentsonly.com/in/mautby-norfolk) | 2 | butcher (1); pet shop (1) |
 | [Melton Constable](https://independentsonly.com/in/melton-constable-norfolk) | 53 | holiday lets (6); hotels (4); mechanics (4); pet shops (4); restaurants (4) |
-| [Merton](https://independentsonly.com/in/merton-norfolk) | 1 | PR and communications agency (1) |
+| [Merton](https://independentsonly.com/in/merton-norfolk) | 1 | bookshop (1) |
 | [Metfield](https://independentsonly.com/in/metfield-norfolk) | 1 | gardener or landscaper (1) |
 | [Methwold](https://independentsonly.com/in/methwold-norfolk) | 7 | gardeners and landscapers (2); B&B (1); butcher (1); garden centre (1); mechanic (1) |
 | [Methwold Hythe](https://independentsonly.com/in/methwold-hythe-norfolk) | 2 | pet shop (1); tool or self-storage hire (1) |
@@ -386,12 +391,12 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Morston](https://independentsonly.com/in/morston-norfolk) | 1 | gardener or landscaper (1) |
 | [Moulton St Michael](https://independentsonly.com/in/moulton-st-michael-norfolk) | 3 | computer or phone repair (1); furniture or kitchen shop (1); window and door specialist (1) |
 | [Mulbarton](https://independentsonly.com/in/mulbarton-norfolk) | 6 | business consultant (1); carpenter or joiner (1); computer or phone repair (1); driving instructor (1); marketing agency (1) |
-| [Mundesley](https://independentsonly.com/in/mundesley-norfolk) | 15 | campsites (4); holiday lets (3); gift shops (2); accountant (1); B&B (1) |
+| [Mundesley](https://independentsonly.com/in/mundesley-norfolk) | 14 | campsites (4); holiday lets (3); gift shops (2); accountant (1); estate agent (1) |
 | [Mundford](https://independentsonly.com/in/mundford-norfolk) | 2 | design agency (1); pet shop (1) |
-| [Narborough](https://independentsonly.com/in/narborough-norfolk) | 16 | beauty salons (3); hotels (2); business consultant (1); car dealer (1); nursery or childminder (1) |
+| [Narborough](https://independentsonly.com/in/narborough-norfolk) | 14 | beauty salons (3); business consultant (1); car dealer (1); nursery or childminder (1); computer or phone repair (1) |
 | [Near Downham Market](https://independentsonly.com/in/near-downham-market-norfolk) | 1 | beauty salon (1) |
 | [Neatishead](https://independentsonly.com/in/neatishead-norfolk) | 2 | clothes shop (1); guest house (1) |
-| [Necton](https://independentsonly.com/in/necton-norfolk) | 12 | builders (2); holiday lets (2); brewery or winery (1); business consultant (1); campsite (1) |
+| [Necton](https://independentsonly.com/in/necton-norfolk) | 11 | builders (2); holiday lets (2); brewery or winery (1); business consultant (1); car dealer (1) |
 | [Needham](https://independentsonly.com/in/needham-norfolk) | 2 | gardener or landscaper (1); tool or self-storage hire (1) |
 | [New Buckenham](https://independentsonly.com/in/new-buckenham-norfolk) | 4 | clothes shop (1); furniture or kitchen shop (1); gardener or landscaper (1); mechanic (1) |
 | [Newton Flotman](https://independentsonly.com/in/newton-flotman-norfolk) | 3 | locksmith (1); mechanic (1); roofer (1) |
@@ -406,22 +411,22 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [North Runcton](https://independentsonly.com/in/north-runcton-norfolk) | 2 | gardener or landscaper (1); surveyor or engineer (1) |
 | [North Tawton](https://independentsonly.com/in/north-tawton-norfolk) | 1 | gardener or landscaper (1) |
 | [North Tuddenham](https://independentsonly.com/in/north-tuddenham-norfolk) | 3 | riding school or livery (1); marketing agency (1); tailor (1) |
-| [North Walsham](https://independentsonly.com/in/north-walsham-norfolk) | 338 | mechanics (27); beauty salons (20); hairdressers (11); pubs (11); business consultants (10) |
+| [North Walsham](https://independentsonly.com/in/north-walsham-norfolk) | 334 | mechanics (26); beauty salons (19); hairdressers (11); cafés (10); nurseries and childminders (10) |
 | [North Walsham, Norwich](https://independentsonly.com/in/north-walsham-norwich-norfolk) | 1 | gardener or landscaper (1) |
 | [North Wootton](https://independentsonly.com/in/north-wootton-norfolk) | 4 | nursery or childminder (1); driving instructor (1); hairdresser (1); tailor (1) |
-| [Northrepps](https://independentsonly.com/in/northrepps-norfolk) | 5 | B&B (1); business consultant (1); campsite (1); car dealer (1); plumber (1) |
+| [Northrepps](https://independentsonly.com/in/northrepps-norfolk) | 5 | B&B (1); business consultant (1); campsite (1); mechanic (1); plumber (1) |
 | [Northwold](https://independentsonly.com/in/northwold-norfolk) | 3 | photographer (1); solicitor (1); window and door specialist (1) |
 | [Norton Subcourse](https://independentsonly.com/in/norton-subcourse-norfolk) | 2 | mechanics (2) |
-| [Norwich](https://independentsonly.com/in/norwich-norfolk) | 7,499 | beauty salons (488); mechanics (377); restaurants (337); business consultants (306); hairdressers (243) |
-| [Norwich,Hellesdon](https://independentsonly.com/in/norwich-hellesdon-norfolk) | 1 | beauty salon (1) |
+| [Norwich](https://independentsonly.com/in/norwich-norfolk) | 7,300 | beauty salons (470); mechanics (371); restaurants (327); business consultants (263); hairdressers (235) |
+| [Norwich Hellesdon](https://independentsonly.com/in/norwich-hellesdon-norfolk) | 1 | beauty salon (1) |
 | [Nottingham](https://independentsonly.com/in/nottingham-norfolk) | 1 | beauty salon (1) |
 | [Nr31 6An](https://independentsonly.com/in/nr31-6an-norfolk) | 1 | takeaway (1) |
 | [Nr86Yf](https://independentsonly.com/in/nr86yf-norfolk) | 1 | plumber (1) |
-| [Old Buckenham](https://independentsonly.com/in/old-buckenham-norfolk) | 22 | beauty salons (2); business consultants (2); plumbers (2); accountant (1); B&B (1) |
+| [Old Buckenham](https://independentsonly.com/in/old-buckenham-norfolk) | 22 | beauty salons (2); plumbers (2); accountant (1); B&B (1); builder (1) |
 | [Old Catton](https://independentsonly.com/in/old-catton-norfolk) | 1 | caterer (1) |
 | [Ormesby](https://independentsonly.com/in/ormesby-norfolk) | 5 | carpenter or joiner (1); furniture or kitchen shop (1); gardener or landscaper (1); hotel (1); pet shop (1) |
 | [Oulton Park](https://independentsonly.com/in/oulton-park-norfolk) | 3 | electronics or TV shop (1); gardener or landscaper (1); roofer (1) |
-| [Outwell](https://independentsonly.com/in/outwell-norfolk) | 20 | mechanics (3); clothes shops (2); pet shops (2); business consultant (1); carpenter or joiner (1) |
+| [Outwell](https://independentsonly.com/in/outwell-norfolk) | 20 | mechanics (3); clothes shops (2); pet shops (2); builder (1); carpenter or joiner (1) |
 | [Outwell, Wisbech](https://independentsonly.com/in/outwell-wisbech-norfolk) | 1 | financial adviser or mortgage broker (1) |
 | [Overstrand](https://independentsonly.com/in/overstrand-norfolk) | 3 | campsite (1); design agency (1); holiday let (1) |
 | [Ovington](https://independentsonly.com/in/ovington-norfolk) | 4 | café (1); marketing agency (1); pet shop (1); tool or self-storage hire (1) |
@@ -433,7 +438,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Peterborough](https://independentsonly.com/in/peterborough-norfolk) | 1 | surveyor or engineer (1) |
 | [Peterstone](https://independentsonly.com/in/peterstone-norfolk) | 1 | design agency (1) |
 | [Plumstead](https://independentsonly.com/in/plumstead-norfolk) | 1 | surveyor or engineer (1) |
-| [Poringland](https://independentsonly.com/in/poringland-norfolk) | 27 | bars (2); car dealers (2); estate agents (2); mechanics (2); accountant (1) |
+| [Poringland](https://independentsonly.com/in/poringland-norfolk) | 26 | car dealers (2); estate agents (2); mechanics (2); accountant (1); bar (1) |
 | [Portsmouth](https://independentsonly.com/in/portsmouth-norfolk) | 4 | beauty salon (1); builder (1); hairdresser (1); security and alarm firm (1) |
 | [Postwick](https://independentsonly.com/in/postwick-norfolk) | 1 | driving instructor (1) |
 | [Pott Row](https://independentsonly.com/in/pott-row-norfolk) | 2 | nursery or childminder (1); cleaner (1) |
@@ -442,12 +447,12 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Pulham Market](https://independentsonly.com/in/pulham-market-norfolk) | 14 | builders (2); B&B (1); nursery or childminder (1); convenience store or newsagent (1); deli (1) |
 | [Pulham St Mary](https://independentsonly.com/in/pulham-st-mary-norfolk) | 3 | convenience store or newsagent (1); furniture or kitchen shop (1); hairdresser (1) |
 | [Queen's Square](https://independentsonly.com/in/queens-square-norfolk) | 1 | clothes shop (1) |
-| [Rackheath](https://independentsonly.com/in/rackheath-norfolk) | 33 | beauty salons (5); mechanics (4); business consultants (3); cafés (2); carpenters and joiners (2) |
+| [Rackheath](https://independentsonly.com/in/rackheath-norfolk) | 32 | beauty salons (5); mechanics (4); business consultants (3); cafés (2); carpenters and joiners (2) |
 | [Rackheath, Norwich](https://independentsonly.com/in/rackheath-norwich-norfolk) | 1 | tutor (1) |
 | [Raveningham](https://independentsonly.com/in/raveningham-norfolk) | 3 | antiques shop (1); clothes shop (1); gardener or landscaper (1) |
 | [Redenhall](https://independentsonly.com/in/redenhall-norfolk) | 1 | photographer (1) |
 | [Reedham](https://independentsonly.com/in/reedham-norfolk) | 2 | beauty salon (1); pet shop (1) |
-| [Reepham](https://independentsonly.com/in/reepham-norfolk) | 24 | accountants (3); bike shops (2); bookshops (2); clothes shops (2); marketing agencies (2) |
+| [Reepham](https://independentsonly.com/in/reepham-norfolk) | 22 | accountants (3); bookshops (2); clothes shops (2); marketing agencies (2); antiques shop (1) |
 | [Repps With Bastwick](https://independentsonly.com/in/repps-with-bastwick-norfolk) | 5 | cleaner (1); holiday let (1); hotel (1); marketing agency (1); pet shop (1) |
 | [Reymerston](https://independentsonly.com/in/reymerston-norfolk) | 5 | architect (1); business consultant (1); gardener or landscaper (1); pet shop (1); surveyor or engineer (1) |
 | [Riddlesworth Stud](https://independentsonly.com/in/riddlesworth-stud-norfolk) | 1 | plumber (1) |
@@ -460,12 +465,12 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Romford](https://independentsonly.com/in/romford-norfolk) | 1 | gym or fitness studio (1) |
 | [Rotherham](https://independentsonly.com/in/rotherham-norfolk) | 1 | car dealer (1) |
 | [Roughton](https://independentsonly.com/in/roughton-norfolk) | 4 | nursery or childminder (1); clothes shop (1); hotel (1); pet shop (1) |
-| [Roydon](https://independentsonly.com/in/roydon-norfolk) | 14 | photographers (3); mechanics (2); accountant (1); bike shop (1); builder (1) |
+| [Roydon](https://independentsonly.com/in/roydon-norfolk) | 13 | builders (2); mechanics (2); photographers (2); accountant (1); bike shop (1) |
 | [Rugby](https://independentsonly.com/in/rugby-norfolk) | 1 | beauty salon (1) |
 | [Runcton Holme](https://independentsonly.com/in/runcton-holme-norfolk) | 3 | bookshop (1); business consultant (1); photographer (1) |
 | [Runhall](https://independentsonly.com/in/runhall-norfolk) | 1 | pet shop (1) |
-| [Runham](https://independentsonly.com/in/runham-norfolk) | 4 | financial adviser or mortgage broker (1); garden centre (1); gardener or landscaper (1); surveyor or engineer (1) |
-| [Rushall](https://independentsonly.com/in/rushall-norfolk) | 7 | beauty salon (1); campsite (1); car dealer (1); gym or fitness studio (1); gardener or landscaper (1) |
+| [Runham](https://independentsonly.com/in/runham-norfolk) | 3 | financial adviser or mortgage broker (1); gardener or landscaper (1); surveyor or engineer (1) |
+| [Rushall](https://independentsonly.com/in/rushall-norfolk) | 6 | beauty salon (1); campsite (1); gym or fitness studio (1); gardener or landscaper (1); IT or software company (1) |
 | [Rushford](https://independentsonly.com/in/rushford-norfolk) | 1 | holiday let (1) |
 | [Saddle Bow](https://independentsonly.com/in/saddle-bow-norfolk) | 3 | business consultant (1); electrician (1); mechanic (1) |
 | [Saham Hills](https://independentsonly.com/in/saham-hills-norfolk) | 1 | plumber (1) |
@@ -480,13 +485,13 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Saxthorpe](https://independentsonly.com/in/saxthorpe-norfolk) | 4 | bakery (1); cleaner (1); estate agent (1); therapist or counsellor (1) |
 | [Scarning](https://independentsonly.com/in/scarning-norfolk) | 11 | mechanics (2); café (1); car dealer (1); nursery or childminder (1); garden centre (1) |
 | [Sco Ruston](https://independentsonly.com/in/sco-ruston-norfolk) | 1 | marketing agency (1) |
-| [Scole](https://independentsonly.com/in/scole-norfolk) | 8 | business consultants (3); electricians (2); car dealer (1); interior designer (1); mechanic (1) |
+| [Scole](https://independentsonly.com/in/scole-norfolk) | 7 | business consultants (3); electricians (2); car dealer (1); mechanic (1) |
 | [Scottow](https://independentsonly.com/in/scottow-norfolk) | 1 | accountant (1) |
-| [Scoulton](https://independentsonly.com/in/scoulton-norfolk) | 1 | business consultant (1) |
+| [Scoulton](https://independentsonly.com/in/scoulton-norfolk) | 1 | security and alarm firm (1) |
 | [Scratby](https://independentsonly.com/in/scratby-norfolk) | 2 | photographer (1); restaurant (1) |
 | [Sculthorpe](https://independentsonly.com/in/sculthorpe-norfolk) | 4 | painter and decorator (1); driving instructor (1); gardener or landscaper (1); holiday let (1) |
 | [Scunthorpe](https://independentsonly.com/in/scunthorpe-norfolk) | 1 | clothes shop (1) |
-| [Sea Palling](https://independentsonly.com/in/sea-palling-norfolk) | 20 | holiday lets (8); campsites (3); bar (1); B&B (1); business consultant (1) |
+| [Sea Palling](https://independentsonly.com/in/sea-palling-norfolk) | 19 | holiday lets (8); campsites (3); bar (1); B&B (1); business consultant (1) |
 | [Sea Puling](https://independentsonly.com/in/sea-puling-norfolk) | 1 | café (1) |
 | [Sedgeford](https://independentsonly.com/in/sedgeford-norfolk) | 2 | driving instructor (1); holiday let (1) |
 | [Setchey](https://independentsonly.com/in/setchey-norfolk) | 3 | builder (1); event or wedding planner (1); mechanic (1) |
@@ -495,7 +500,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Shaftesbury](https://independentsonly.com/in/shaftesbury-norfolk) | 1 | gift shop (1) |
 | [Sharrington](https://independentsonly.com/in/sharrington-norfolk) | 1 | hotel (1) |
 | [Shelfanger](https://independentsonly.com/in/shelfanger-norfolk) | 1 | marketing agency (1) |
-| [Sheringham](https://independentsonly.com/in/sheringham-norfolk) | 263 | B&Bs (20); holiday lets (20); restaurants (16); business consultants (13); cafés (12) |
+| [Sheringham](https://independentsonly.com/in/sheringham-norfolk) | 257 | B&Bs (20); holiday lets (20); restaurants (16); business consultants (12); cafés (12) |
 | [Shernborne](https://independentsonly.com/in/shernborne-norfolk) | 1 | gardener or landscaper (1) |
 | [Shimpling](https://independentsonly.com/in/shimpling-norfolk) | 1 | photographer (1) |
 | [Shipdham](https://independentsonly.com/in/shipdham-norfolk) | 10 | business consultants (2); nursery or childminder (1); driving instructor (1); riding school or livery (1); event or wedding planner (1) |
@@ -516,7 +521,7 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [South Lopham](https://independentsonly.com/in/south-lopham-norfolk) | 2 | business consultant (1); marketing agency (1) |
 | [South Norfolk](https://independentsonly.com/in/south-norfolk-norfolk) | 2 | café (1); caterer (1) |
 | [South Walsham](https://independentsonly.com/in/south-walsham-norfolk) | 2 | riding school or livery (1); event or wedding planner (1) |
-| [South Wootton](https://independentsonly.com/in/south-wootton-norfolk) | 17 | business consultants (3); architects (2); beauty salons (2); bar (1); car dealer (1) |
+| [South Wootton](https://independentsonly.com/in/south-wootton-norfolk) | 16 | architects (2); beauty salons (2); bar (1); business consultant (1); car dealer (1) |
 | [Southburgh](https://independentsonly.com/in/southburgh-norfolk) | 2 | roofers (2) |
 | [Southery](https://independentsonly.com/in/southery-norfolk) | 3 | car dealer (1); gardener or landscaper (1); skip hire or rubbish clearance (1) |
 | [Southrepps](https://independentsonly.com/in/southrepps-norfolk) | 2 | florist (1); tutor (1) |
@@ -543,15 +548,15 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Stowbridge](https://independentsonly.com/in/stowbridge-norfolk) | 3 | animal rescue (1); architect (1); gardener or landscaper (1) |
 | [Stowmarket](https://independentsonly.com/in/stowmarket-norfolk) | 2 | car dealer (1); mechanic (1) |
 | [Stradsett](https://independentsonly.com/in/stradsett-norfolk) | 1 | interior designer (1) |
-| [Stratton Strawless](https://independentsonly.com/in/stratton-strawless-norfolk) | 18 | builders (3); gardeners and landscapers (3); mechanics (2); business consultant (1); campsite (1) |
+| [Stratton Strawless](https://independentsonly.com/in/stratton-strawless-norfolk) | 17 | builders (3); gardeners and landscapers (2); mechanics (2); business consultant (1); campsite (1) |
 | [Strumpshaw](https://independentsonly.com/in/strumpshaw-norfolk) | 2 | plumber (1); tutor (1) |
 | [Sudbury](https://independentsonly.com/in/sudbury-norfolk) | 1 | beauty salon (1) |
-| [Suffield](https://independentsonly.com/in/suffield-norfolk) | 2 | computer or phone repair (1); mechanic (1) |
+| [Suffield](https://independentsonly.com/in/suffield-norfolk) | 2 | IT or software company (1); mechanic (1) |
 | [Suffolk](https://independentsonly.com/in/suffolk-norfolk) | 2 | B&B (1); printer (1) |
 | [Surlingham](https://independentsonly.com/in/surlingham-norfolk) | 15 | builders (2); marketing agencies (2); restaurants (2); architect (1); bakery (1) |
 | [Sustead](https://independentsonly.com/in/sustead-norfolk) | 3 | convenience store or newsagent (1); deli (1); plumber (1) |
 | [Suton](https://independentsonly.com/in/suton-norfolk) | 4 | bakery (1); builder (1); business consultant (1); hairdresser (1) |
-| [Swaffham](https://independentsonly.com/in/swaffham-norfolk) | 247 | beauty salons (18); mechanics (13); pet shops (12); business consultants (10); hairdressers (10) |
+| [Swaffham](https://independentsonly.com/in/swaffham-norfolk) | 243 | beauty salons (18); mechanics (13); pet shops (12); hairdressers (9); cafés (8) |
 | [Swafield](https://independentsonly.com/in/swafield-norfolk) | 2 | hardware shop (1); mechanic (1) |
 | [Swainsthorpe](https://independentsonly.com/in/swainsthorpe-norfolk) | 2 | accountant (1); furniture or kitchen shop (1) |
 | [Swannington](https://independentsonly.com/in/swannington-norfolk) | 1 | builder (1) |
@@ -561,13 +566,13 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Swardeston](https://independentsonly.com/in/swardeston-norfolk) | 2 | bakery (1); entertainer, DJ or musician (1) |
 | [Syderstone](https://independentsonly.com/in/syderstone-norfolk) | 6 | builders (2); electrician (1); mechanic (1); pub (1); tool or self-storage hire (1) |
 | [Tasburgh](https://independentsonly.com/in/tasburgh-norfolk) | 4 | gardener or landscaper (1); marketing agency (1); music shop (1); surveyor or engineer (1) |
-| [Taverham](https://independentsonly.com/in/taverham-norfolk) | 23 | electricians (4); beauty salons (3); driving instructors (3); recruitment and HR firms (2); nursery or childminder (1) |
+| [Taverham](https://independentsonly.com/in/taverham-norfolk) | 22 | electricians (4); beauty salons (3); driving instructors (3); recruitment and HR firms (2); funeral director (1) |
 | [Taverham Norwich](https://independentsonly.com/in/taverham-norwich-norfolk) | 1 | marketing agency (1) |
 | [Taverham, Norwich](https://independentsonly.com/in/taverham-norwich-norfolk) | 1 | electrician (1) |
-| [Terrington St Clement](https://independentsonly.com/in/terrington-st-clement-norfolk) | 17 | garden centres (2); art gallery or art shop (1); bakery (1); builder (1); business consultant (1) |
+| [Terrington St Clement](https://independentsonly.com/in/terrington-st-clement-norfolk) | 16 | garden centres (2); art gallery or art shop (1); bakery (1); builder (1); business consultant (1) |
 | [Terrington St John](https://independentsonly.com/in/terrington-st-john-norfolk) | 6 | campsite (1); driving instructor (1); riding school or livery (1); gym or fitness studio (1); maker or artist (1) |
 | [Tharston](https://independentsonly.com/in/tharston-norfolk) | 11 | mechanics (3); surveyors and engineers (2); business consultant (1); campsite (1); car dealer (1) |
-| [Thetford](https://independentsonly.com/in/thetford-norfolk) | 789 | mechanics (55); beauty salons (47); business consultants (34); hairdressers (30); restaurants (28) |
+| [Thetford](https://independentsonly.com/in/thetford-norfolk) | 767 | mechanics (53); beauty salons (47); hairdressers (30); business consultants (29); restaurants (26) |
 | [Thompson](https://independentsonly.com/in/thompson-norfolk) | 4 | business consultant (1); handyman (1); hotel (1); pet shop (1) |
 | [Thornham](https://independentsonly.com/in/thornham-norfolk) | 2 | beauty salon (1); travel agent (1) |
 | [Thornham Magna](https://independentsonly.com/in/thornham-magna-norfolk) | 2 | convenience store or newsagent (1); restaurant (1) |
@@ -582,11 +587,11 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Thuxton](https://independentsonly.com/in/thuxton-norfolk) | 1 | business consultant (1) |
 | [Thwaite St Mary](https://independentsonly.com/in/thwaite-st-mary-norfolk) | 1 | builder (1) |
 | [Tibenham](https://independentsonly.com/in/tibenham-norfolk) | 5 | mechanics (2); builder (1); café (1); pub (1) |
-| [Tilney All Saints](https://independentsonly.com/in/tilney-all-saints-norfolk) | 4 | architect (1); convenience store or newsagent (1); furniture or kitchen shop (1); mechanic (1) |
+| [Tilney All Saints](https://independentsonly.com/in/tilney-all-saints-norfolk) | 4 | architect (1); furniture or kitchen shop (1); mechanic (1); removals firm (1) |
 | [Tilney St Lawrence](https://independentsonly.com/in/tilney-st-lawrence-norfolk) | 2 | cleaner (1); restaurant (1) |
 | [Tipps End](https://independentsonly.com/in/tipps-end-norfolk) | 1 | beauty salon (1) |
 | [Titchwell](https://independentsonly.com/in/titchwell-norfolk) | 2 | business consultant (1); optician (1) |
-| [Tittleshall](https://independentsonly.com/in/tittleshall-norfolk) | 2 | antiques shop (1); architect (1) |
+| [Tittleshall](https://independentsonly.com/in/tittleshall-norfolk) | 1 | architect (1) |
 | [Tivetshall](https://independentsonly.com/in/tivetshall-norfolk) | 6 | painter and decorator (1); dentist (1); hotel (1); marketing agency (1); mechanic (1) |
 | [Tivetshall St Margaret](https://independentsonly.com/in/tivetshall-st-margaret-norfolk) | 1 | clothes shop (1) |
 | [Tivetshall St Mary](https://independentsonly.com/in/tivetshall-st-mary-norfolk) | 1 | hotel (1) |
@@ -605,24 +610,24 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Wacton](https://independentsonly.com/in/wacton-norfolk) | 1 | antiques shop (1) |
 | [Walcott](https://independentsonly.com/in/walcott-norfolk) | 3 | B&B (1); hotel (1); pet shop (1) |
 | [Wallington](https://independentsonly.com/in/wallington-norfolk) | 1 | mechanic (1) |
-| [Walpole Highway](https://independentsonly.com/in/walpole-highway-norfolk) | 6 | business consultant (1); car dealer (1); caterer (1); driving instructor (1); mechanic (1) |
+| [Walpole Highway](https://independentsonly.com/in/walpole-highway-norfolk) | 5 | business consultant (1); caterer (1); driving instructor (1); mechanic (1); plumber (1) |
 | [Walpole St Andrew](https://independentsonly.com/in/walpole-st-andrew-norfolk) | 5 | builder (1); carpenter or joiner (1); gardener or landscaper (1); tool or self-storage hire (1); toy shop (1) |
 | [Walpole St Peter](https://independentsonly.com/in/walpole-st-peter-norfolk) | 2 | bar (1); business consultant (1) |
 | [Walsham](https://independentsonly.com/in/walsham-norfolk) | 1 | window and door specialist (1) |
 | [Walsingham](https://independentsonly.com/in/walsingham-norfolk) | 19 | holiday lets (3); B&Bs (2); cafés (2); mechanics (2); campsite (1) |
 | [Walsoken](https://independentsonly.com/in/walsoken-norfolk) | 1 | riding school or livery (1) |
 | [Waltham Abbey](https://independentsonly.com/in/waltham-abbey-norfolk) | 1 | architect (1) |
-| [Walton Highway](https://independentsonly.com/in/walton-highway-norfolk) | 6 | garden centres (2); car dealer (1); riding school or livery (1); event or wedding planner (1); furniture or kitchen shop (1) |
+| [Walton Highway](https://independentsonly.com/in/walton-highway-norfolk) | 4 | riding school or livery (1); event or wedding planner (1); furniture or kitchen shop (1); garden centre (1) |
 | [Warham](https://independentsonly.com/in/warham-norfolk) | 1 | campsite (1) |
 | [Watlington](https://independentsonly.com/in/watlington-norfolk) | 2 | builder (1); painter and decorator (1) |
-| [Watton](https://independentsonly.com/in/watton-norfolk) | 20 | estate agents (4); gyms and fitness studios (2); pet shops (2); plumbers (2); beauty salon (1) |
-| [Watton at Stone](https://independentsonly.com/in/watton-at-stone-norfolk) | 34 | restaurants (3); builders (2); business consultants (2); computer and phone repairs (2); event and wedding planners (2) |
+| [Watton](https://independentsonly.com/in/watton-norfolk) | 20 | estate agents (2); gyms and fitness studios (2); pet shops (2); plumbers (2); beauty salon (1) |
+| [Watton at Stone](https://independentsonly.com/in/watton-at-stone-norfolk) | 34 | restaurants (3); business consultants (2); computer and phone repairs (2); event and wedding planners (2); marketing agencies (2) |
 | [Weeting](https://independentsonly.com/in/weeting-norfolk) | 6 | builders (2); bookshop (1); business consultant (1); mechanic (1); pet shop (1) |
 | [Welborne](https://independentsonly.com/in/welborne-norfolk) | 1 | plumber (1) |
 | [Wellingham](https://independentsonly.com/in/wellingham-norfolk) | 1 | hotel (1) |
 | [Wells next the Sea](https://independentsonly.com/in/wells-next-the-sea-norfolk) | 7 | campsites (3); holiday let (1); marketing agency (1); pet shop (1); tour or experience (1) |
 | [Wells next the Seas](https://independentsonly.com/in/wells-next-the-seas-norfolk) | 1 | gardener or landscaper (1) |
-| [Wells-next-the-Sea](https://independentsonly.com/in/wells-next-the-sea-norfolk) | 153 | holiday lets (21); B&Bs (11); cafés (9); hotels (8); builders (7) |
+| [Wells-next-the-Sea](https://independentsonly.com/in/wells-next-the-sea-norfolk) | 152 | holiday lets (20); B&Bs (11); cafés (9); hotels (8); builders (7) |
 | [Welney](https://independentsonly.com/in/welney-norfolk) | 7 | B&B (1); clothes shop (1); gardener or landscaper (1); mechanic (1); photographer (1) |
 | [Wendling](https://independentsonly.com/in/wendling-norfolk) | 2 | accountant (1); sports or outdoor shop (1) |
 | [Wereham](https://independentsonly.com/in/wereham-norfolk) | 2 | deli (1); mechanic (1) |
@@ -658,7 +663,6 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Winscombe](https://independentsonly.com/in/winscombe-norfolk) | 1 | plumber (1) |
 | [Winterton on Sea](https://independentsonly.com/in/winterton-on-sea-norfolk) | 1 | surveyor or engineer (1) |
 | [Winterton-on-Sea](https://independentsonly.com/in/winterton-on-sea-norfolk) | 2 | hotel (1); restaurant (1) |
-| [Wisbech](https://independentsonly.com/in/wisbech-norfolk) | 224 | beauty salons (19); mechanics (19); pet shops (16); nurseries and childminders (6); hotels (6) |
 | [Witham](https://independentsonly.com/in/witham-norfolk) | 1 | business consultant (1) |
 | [Witton](https://independentsonly.com/in/witton-norfolk) | 1 | holiday let (1) |
 | [Witton Bridge](https://independentsonly.com/in/witton-bridge-norfolk) | 1 | gardener or landscaper (1) |
@@ -671,18 +675,16 @@ The Indie Index ranks each town by the share of its shops, cafés, pubs, restaur
 | [Woodrising](https://independentsonly.com/in/woodrising-norfolk) | 1 | animal rescue (1) |
 | [Woodton](https://independentsonly.com/in/woodton-norfolk) | 5 | convenience store or newsagent (1); financial adviser or mortgage broker (1); sports or outdoor shop (1); surveyor or engineer (1); tutor (1) |
 | [Wormegay](https://independentsonly.com/in/wormegay-norfolk) | 1 | mechanic (1) |
-| [Worstead](https://independentsonly.com/in/worstead-norfolk) | 4 | nursery or childminder (1); computer or phone repair (1); holiday let (1); IT or software company (1) |
+| [Worstead](https://independentsonly.com/in/worstead-norfolk) | 3 | computer or phone repair (1); holiday let (1); IT or software company (1) |
 | [Wortwell](https://independentsonly.com/in/wortwell-norfolk) | 1 | car dealer (1) |
 | [Wramplingham](https://independentsonly.com/in/wramplingham-norfolk) | 1 | B&B (1) |
 | [Wreningham](https://independentsonly.com/in/wreningham-norfolk) | 4 | computer or phone repair (1); electronics or TV shop (1); gardener or landscaper (1); marketing agency (1) |
 | [Wretton](https://independentsonly.com/in/wretton-norfolk) | 3 | computer or phone repair (1); driving instructor (1); furniture or kitchen shop (1) |
-| [Wretton, King's Lynn](https://independentsonly.com/in/wretton-kings-lynn-norfolk) | 1 | estate agent (1) |
+| [Wretton, King's Lynn](https://independentsonly.com/in/wretton-kings-lynn-norfolk) | 1 | handyman (1) |
 | [Wrington](https://independentsonly.com/in/wrington-norfolk) | 1 | roofer (1) |
 | [Wroxham](https://independentsonly.com/in/wroxham-norfolk) | 16 | restaurants (5); barber (1); B&B (1); brewery or winery (1); caterer (1) |
 | [Www.Sinktopsnorfolk.Co.Uk](https://independentsonly.com/in/www-sinktopsnorfolk-co-uk-norfolk) | 1 | furniture or kitchen shop (1) |
-| [Wymondham](https://independentsonly.com/in/wymondham-norfolk) | 425 | beauty salons (39); business consultants (26); mechanics (19); pet shops (18); restaurants (13) |
+| [Wymondham](https://independentsonly.com/in/wymondham-norfolk) | 421 | beauty salons (37); business consultants (23); mechanics (19); pet shops (18); restaurants (13) |
 | [Wymonham](https://independentsonly.com/in/wymonham-norfolk) | 1 | gym or fitness studio (1) |
 | [Yaxham](https://independentsonly.com/in/yaxham-norfolk) | 2 | B&B (1); holiday let (1) |
 | [Yelverton](https://independentsonly.com/in/yelverton-norfolk) | 1 | printer (1) |
-
-Figures: Independents Only (https://independentsonly.com/figures), CC BY 4.0. Contains business location data © Overture Maps Foundation (CDLA Permissive 2.0). Updated 21 November 2026.
